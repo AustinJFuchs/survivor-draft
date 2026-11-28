@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-27T21:45:09.483Z",
+  "syncedAt": "2026-11-28T20:39:56.239Z",
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Survivor_51",
     "survivorWiki": "https://survivor.fandom.com/wiki/Survivor_51"
@@ -1852,8 +1852,7 @@
         "episode": 9,
         "day": 17,
         "votesAgainst": 0,
-        "voters": [],
-        "votedForText": "None"
+        "voters": []
       },
       {
         "episode": 10,
@@ -1984,8 +1983,7 @@
         "episode": 9,
         "day": 17,
         "votesAgainst": 0,
-        "voters": [],
-        "votedForText": "None"
+        "voters": []
       },
       {
         "episode": 10,
@@ -2126,8 +2124,7 @@
         "episode": 9,
         "day": 17,
         "votesAgainst": 0,
-        "voters": [],
-        "votedForText": "None"
+        "voters": []
       },
       {
         "episode": 10,
@@ -2255,8 +2252,7 @@
         "episode": 9,
         "day": 17,
         "votesAgainst": 0,
-        "voters": [],
-        "votedForText": "None"
+        "voters": []
       },
       {
         "episode": 10,
@@ -2383,8 +2379,7 @@
         "episode": 9,
         "day": 17,
         "votesAgainst": 0,
-        "voters": [],
-        "votedForText": "None"
+        "voters": []
       },
       {
         "episode": 10,
@@ -2515,8 +2510,7 @@
         "episode": 9,
         "day": 17,
         "votesAgainst": 0,
-        "voters": [],
-        "votedForText": "None"
+        "voters": []
       },
       {
         "episode": 10,
@@ -2641,8 +2635,7 @@
         "episode": 9,
         "day": 17,
         "votesAgainst": 0,
-        "voters": [],
-        "votedForText": "None"
+        "voters": []
       },
       {
         "episode": 10,
@@ -2770,8 +2763,7 @@
         "episode": 9,
         "day": 17,
         "votesAgainst": 0,
-        "voters": [],
-        "votedForText": "None"
+        "voters": []
       },
       {
         "episode": 10,
@@ -2902,8 +2894,7 @@
         "episode": 9,
         "day": 17,
         "votesAgainst": 0,
-        "voters": [],
-        "votedForText": "None"
+        "voters": []
       },
       {
         "episode": 10,
@@ -3058,7 +3049,7 @@
         "day": 17,
         "votesAgainst": 0,
         "voters": [],
-        "votedForText": "Eliminated"
+        "votedForText": "Coin flip"
       },
       {
         "episode": 10,
