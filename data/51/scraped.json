@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-02T11:28:21.966Z",
+  "syncedAt": "2026-12-03T15:24:36.067Z",
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Survivor_51",
     "survivorWiki": "https://survivor.fandom.com/wiki/Survivor_51"
@@ -288,7 +288,9 @@
       "number": 11,
       "title": "My Fangs Feel A Little Sharp Today",
       "airDate": "2026-12-02",
-      "aired": true
+      "aired": true,
+      "rewardWinners": "Sharonda [Devin, Jelly]",
+      "immunityWinners": "Sharonda"
     },
     {
       "number": 12,
@@ -422,6 +424,15 @@
       "placementText": "12th voted out 5th jury member",
       "juryMember": true,
       "episode": 10
+    },
+    {
+      "order": 15,
+      "contestantSlug": "cristian-chavez",
+      "day": 21,
+      "kind": "voted-out",
+      "placementText": "13th voted out 6th jury member",
+      "juryMember": true,
+      "episode": 11
     }
   ],
   "milestones": {
@@ -455,7 +466,8 @@
       "danny-kilby": 11,
       "lewis-kelly": 10,
       "maggie-nestor": 9,
-      "carter-krull": 8
+      "carter-krull": 8,
+      "cristian-chavez": 7
     },
     "mergeEpisode": 7
   },
@@ -693,6 +705,7 @@
       "votesAgainst": 6,
       "daysLasted": "19/26",
       "birthdate": "2001-05-20",
+      "bio": "After losing both of his closest allies by Day 6, Carter chose to mutiny from Savu to Toka. After the merge, Carter attempted to cobble together a majority alliance. However, they quickly found their numbers decimated by the game's twists. After betraying Maggie Nestor and Thien An Nguyen to try and appease the majority alliance, Carter found himself voted out in 8th place for being the largest physical threat remaining.",
       "threeWords": [
         "adventurous",
         "competitive",
@@ -759,7 +772,8 @@
     },
     "cristian-chavez": {
       "challengeWins": 5,
-      "votesAgainst": 1,
+      "votesAgainst": 5,
+      "daysLasted": "21/26",
       "birthdate": "2000-05-10",
       "threeWords": [
         "fun",
@@ -936,7 +950,8 @@
       ],
       "trivia": [
         "Devin had the first confessional of Survivor 51.",
-        "Devin is the first castaway whose sole vote caused the elimination of two other castaways in a single Tribal Council."
+        "Devin is the first castaway whose sole vote caused the elimination of two other castaways in a single Tribal Council.",
+        "Devin is the first victim of the Safety Without Choice advantage."
       ],
       "pageUrl": "https://survivor.fandom.com/wiki/Devin_Way",
       "photos": [
@@ -996,6 +1011,10 @@
           "question": "Why will you be the Sole Survivor?",
           "answer": "I'm an emotionally intelligent person who can form close bonds in a short amount of time and will adapt to whatever a person needs in order to maintain trust. I'm able to read people successfully and convince others to shift their perspectives as needed, all while having enough self-awareness and control to know when to lead or when to follow. I can also be in touch with my own feelings and self-regulate so that the stress and anxiety I face will not hold me back from making tough game decisions."
         }
+      ],
+      "trivia": [
+        "Eric is the highest-placing man from the original Savu tribe.",
+        "He is also the highest-placing man from the post-expansion Dina tribe."
       ],
       "pageUrl": "https://survivor.fandom.com/wiki/Eric_Macksoud",
       "photos": [
@@ -1134,7 +1153,7 @@
       "votesAgainst": 1,
       "daysLasted": "15/26",
       "birthdate": "1977-04-05",
-      "bio": "Beginning the game on the Savu tribe, Kristin used her calm demeanor and crisis-management experience to build strong relationships, particularly with Sharonda Cox and Cristian Chavez. During the Double Duo twist after the merge, Kristin paired with Danny Kilby, hoping to reduce her threat level. Although the majority targeted Devin Way and Jelly Loblack, Jelly's successful idol play and Cristian's successful Shot in the Dark left Kristin and Kilby vulnerable after her own Shot in the Dark failed. Consequently, Devin's lone surviving vote eliminated both Kristin and Kilby, making them the season's first two jury members. She placed 12th.",
+      "bio": "Beginning the game on the Savu tribe, Kristin used her calm demeanor and crisis-management experience to build strong relationships. During the Double Duo twist after the merge, Kristin paired with Danny Kilby, hoping to reduce her threat level. Although the majority targeted Devin Way and Jelly Loblack, Jelly's successful idol play and Cristian Chavez's successful Shot in the Dark left Kristin and Kilby vulnerable after her own Shot in the Dark failed. Consequently, Devin's lone surviving vote eliminated both Kristin and Kilby, making them the season's first two jury members. She placed 12th.",
       "threeWords": [
         "determined",
         "joyful"
@@ -1318,6 +1337,7 @@
       "challengeWins": 6,
       "votesAgainst": 7,
       "daysLasted": "18/26",
+      "bio": "A member of Toka, Maggie indirectly contributed to the early elimination of Linnea Capobianco after giving extra votes to her allies Danny Kilby and Lewis Kelly. After the merge, Maggie remained a steadfast member of the Salt Alliance. However, after targeting Devin Way, Sharonda Cox was successfully able to turn Maggie's alliance against her, blindsiding her in 9th place.",
       "threeWords": [
         "joyful",
         "intentional",
@@ -1434,7 +1454,7 @@
       "votesAgainst": 2,
       "daysLasted": "12/26",
       "birthdate": "1998-12-31",
-      "bio": "Ori began on the Savu tribe, where his calm personality and physical strength made him a valuable tribemate. He formed a close alliance with Sharonda Cox while maintaining connections with Devin Way and Jelly Loblack through their Day 1 Helicopter Alliance. Following the tribe swap, Ori remained on Savu and reunited with Devin and Jelly, successfully working with them to eliminate the outsiders. However, after a series of Immunity Challenge losses left Savu with only three members, Ori found himself on the bottom as Devin and Jelly prioritized their stronger partnership. Despite attempting to turn them against each other, Ori failed to shift the target away from him. His Shot in the Dark play was unsuccessful, resulting in his 2–0 elimination, placing 14th.",
+      "bio": "Ori began on the Savu tribe, where his calm personality and physical strength made him a valuable tribemate. He formed a close alliance with Sharonda Cox while maintaining connections with Devin Way and Jelly Loblack through their Day 1 Helicopter Alliance. Following the tribe swap, Ori remained on Savu and reunited with Devin and Jelly, successfully working with them to eliminate the outsiders. However, after a series of Immunity Challenge losses left Savu with only three members, Ori found himself on the bottom. Despite attempting to turn Devin and Jelly against each other, Ori failed to shift the target away from him. His Shot in the Dark play was unsuccessful, resulting in his 2–0 elimination, placing 14th.",
       "threeWords": [
         "consistent",
         "anamoly [sic]",
@@ -1617,7 +1637,7 @@
       ]
     },
     "sharonda-cox": {
-      "challengeWins": 5,
+      "challengeWins": 6,
       "birthdate": "1991-09-30",
       "threeWords": [
         "charismatic",
@@ -1667,7 +1687,9 @@
         }
       ],
       "trivia": [
-        "Sharonda is the highest-placing woman from the original Savu tribe."
+        "Sharonda is the highest-placing woman from the original Savu tribe.",
+        "She is also the highest-placing woman from the post-expansion Dina tribe.",
+        "Sharonda is the first castaway to obtain, and by extension the first to use, the Safety Without Choice advantage."
       ],
       "pageUrl": "https://survivor.fandom.com/wiki/Sharonda_Cox",
       "photos": [
@@ -1679,7 +1701,7 @@
     },
     "thien-an-nguyen": {
       "challengeWins": 7,
-      "votesAgainst": 2,
+      "votesAgainst": 4,
       "birthdate": "2001-08-22",
       "threeWords": [
         "quick-witted",
@@ -1741,136 +1763,6 @@
     }
   },
   "votes": {
-    "cristian-chavez": [
-      {
-        "episode": 1,
-        "day": 3,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "6–2"
-      },
-      {
-        "episode": 2,
-        "day": 5,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "6–4",
-        "votedFor": "ana-sani"
-      },
-      {
-        "episode": 3,
-        "day": 6,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "Quit"
-      },
-      {
-        "episode": 3,
-        "day": 7,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "6–5"
-      },
-      {
-        "episode": 4,
-        "day": 9,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "4–1"
-      },
-      {
-        "episode": 5,
-        "day": 10,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "3–1"
-      },
-      {
-        "episode": 5,
-        "day": 10,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "4–4",
-        "votedFor": "lewis-kelly"
-      },
-      {
-        "episode": 5,
-        "day": 10,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "4–4",
-        "votedFor": "lewis-kelly"
-      },
-      {
-        "episode": 5,
-        "day": 10,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "4–4",
-        "votedFor": "lewis-kelly"
-      },
-      {
-        "episode": 5,
-        "day": 10,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "4–4",
-        "votedFor": "lewis-kelly"
-      },
-      {
-        "episode": 5,
-        "day": 10,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "Consensus",
-        "votedFor": "linnea-capobianco"
-      },
-      {
-        "episode": 6,
-        "day": 12,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "2–0"
-      },
-      {
-        "episode": 7,
-        "day": 14,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "9–4",
-        "votedFor": "brady-booker"
-      },
-      {
-        "episode": 8,
-        "day": 15,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "1–0–0",
-        "votedForText": "None"
-      },
-      {
-        "episode": 9,
-        "day": 17,
-        "votesAgainst": 0,
-        "voters": []
-      },
-      {
-        "episode": 10,
-        "day": 18,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "7–1–1",
-        "votedFor": "maggie-nestor"
-      },
-      {
-        "episode": 10,
-        "day": 19,
-        "votesAgainst": 0,
-        "voters": [],
-        "tally": "5–2–1",
-        "votedFor": "thien-an-nguyen"
-      }
-    ],
     "devin-way": [
       {
         "episode": 1,
@@ -2002,6 +1894,25 @@
         "voters": [],
         "tally": "5–2–1",
         "votedFor": "carter-krull"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 2,
+        "voters": [
+          "devin-way",
+          "devin-way"
+        ],
+        "tally": "4–2",
+        "votedFor": "devin-way"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "devin-way"
       }
     ],
     "eric-macksoud": [
@@ -2141,6 +2052,22 @@
         "voters": [],
         "tally": "5–2–1",
         "votedFor": "carter-krull"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedForText": "None"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedForText": "None"
       }
     ],
     "jelly-loblack": [
@@ -2271,6 +2198,22 @@
         "voters": [],
         "tally": "5–2–1",
         "votedFor": "carter-krull"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "cristian-chavez"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "thien-an-nguyen"
       }
     ],
     "mike-pinsky": [
@@ -2398,6 +2341,22 @@
         ],
         "tally": "5–2–1",
         "votedFor": "carter-krull"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "cristian-chavez"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "cristian-chavez"
       }
     ],
     "sharonda-cox": [
@@ -2527,6 +2486,22 @@
         "voters": [],
         "tally": "5–2–1",
         "votedFor": "carter-krull"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "cristian-chavez"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "cristian-chavez"
       }
     ],
     "thien-an-nguyen": [
@@ -2655,6 +2630,180 @@
         ],
         "tally": "5–2–1",
         "votedFor": "mike-pinsky"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 3,
+        "voters": [
+          "cristian-chavez",
+          "jelly-loblack",
+          "cristian-chavez"
+        ],
+        "tally": "4–2",
+        "votedFor": "cristian-chavez"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "cristian-chavez"
+      }
+    ],
+    "cristian-chavez": [
+      {
+        "episode": 1,
+        "day": 3,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "6–2"
+      },
+      {
+        "episode": 2,
+        "day": 5,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "6–4",
+        "votedFor": "ana-sani"
+      },
+      {
+        "episode": 3,
+        "day": 6,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "Quit"
+      },
+      {
+        "episode": 3,
+        "day": 7,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "6–5"
+      },
+      {
+        "episode": 4,
+        "day": 9,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–1"
+      },
+      {
+        "episode": 5,
+        "day": 10,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "3–1"
+      },
+      {
+        "episode": 5,
+        "day": 10,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–4",
+        "votedFor": "lewis-kelly"
+      },
+      {
+        "episode": 5,
+        "day": 10,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–4",
+        "votedFor": "lewis-kelly"
+      },
+      {
+        "episode": 5,
+        "day": 10,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–4",
+        "votedFor": "lewis-kelly"
+      },
+      {
+        "episode": 5,
+        "day": 10,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–4",
+        "votedFor": "lewis-kelly"
+      },
+      {
+        "episode": 5,
+        "day": 10,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "Consensus",
+        "votedFor": "linnea-capobianco"
+      },
+      {
+        "episode": 6,
+        "day": 12,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "2–0"
+      },
+      {
+        "episode": 7,
+        "day": 14,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "9–4",
+        "votedFor": "brady-booker"
+      },
+      {
+        "episode": 8,
+        "day": 15,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "1–0–0",
+        "votedForText": "None"
+      },
+      {
+        "episode": 9,
+        "day": 17,
+        "votesAgainst": 0,
+        "voters": []
+      },
+      {
+        "episode": 10,
+        "day": 18,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "7–1–1",
+        "votedFor": "maggie-nestor"
+      },
+      {
+        "episode": 10,
+        "day": 19,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "5–2–1",
+        "votedFor": "thien-an-nguyen"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 7,
+        "voters": [
+          "jelly-loblack",
+          "mike-pinsky",
+          "sharonda-cox",
+          "thien-an-nguyen",
+          "mike-pinsky",
+          "sharonda-cox",
+          "thien-an-nguyen"
+        ],
+        "tally": "4–2",
+        "votedFor": "thien-an-nguyen"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "thien-an-nguyen"
       }
     ],
     "carter-krull": [
@@ -2786,6 +2935,20 @@
         ],
         "tally": "5–2–1",
         "votedFor": "thien-an-nguyen"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "maggie-nestor": [
@@ -2901,12 +3064,12 @@
         "day": 18,
         "votesAgainst": 7,
         "voters": [
-          "cristian-chavez",
           "devin-way",
           "eric-macksoud",
           "jelly-loblack",
           "mike-pinsky",
           "sharonda-cox",
+          "cristian-chavez",
           "carter-krull"
         ],
         "tally": "7–1–1",
@@ -2918,6 +3081,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "lewis-kelly": [
@@ -2963,21 +3140,21 @@
         "day": 10,
         "votesAgainst": 16,
         "voters": [
-          "cristian-chavez",
           "eric-macksoud",
           "sharonda-cox",
+          "cristian-chavez",
           "linnea-capobianco",
-          "cristian-chavez",
           "eric-macksoud",
           "sharonda-cox",
+          "cristian-chavez",
           "linnea-capobianco",
-          "cristian-chavez",
           "eric-macksoud",
           "sharonda-cox",
+          "cristian-chavez",
           "linnea-capobianco",
-          "cristian-chavez",
           "eric-macksoud",
           "sharonda-cox",
+          "cristian-chavez",
           "linnea-capobianco"
         ],
         "tally": "3–1"
@@ -3064,6 +3241,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "danny-kilby": [
@@ -3200,6 +3391,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "kristin-flickinger": [
@@ -3323,6 +3528,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "brady-booker": [
@@ -3417,12 +3636,12 @@
         "day": 14,
         "votesAgainst": 9,
         "voters": [
-          "cristian-chavez",
           "devin-way",
           "eric-macksoud",
           "jelly-loblack",
           "mike-pinsky",
           "sharonda-cox",
+          "cristian-chavez",
           "maggie-nestor",
           "danny-kilby",
           "kristin-flickinger"
@@ -3456,6 +3675,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "ori-jean-charles": [
@@ -3583,6 +3816,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "linnea-capobianco": [
@@ -3635,9 +3882,9 @@
           "danny-kilby",
           "lewis-kelly",
           "danny-kilby",
-          "cristian-chavez",
           "eric-macksoud",
           "sharonda-cox",
+          "cristian-chavez",
           "danny-kilby"
         ],
         "tally": "3–1"
@@ -3722,6 +3969,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "alexis-levine": [
@@ -3851,6 +4112,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "jenna-doore": [
@@ -3982,6 +4257,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "patt-cannaday": [
@@ -4111,6 +4400,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "rob-antonson": [
@@ -4233,6 +4536,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "ana-sani": [
@@ -4248,9 +4565,9 @@
         "day": 5,
         "votesAgainst": 6,
         "voters": [
-          "cristian-chavez",
           "eric-macksoud",
           "sharonda-cox",
+          "cristian-chavez",
           "kristin-flickinger",
           "linnea-capobianco",
           "alexis-levine"
@@ -4361,6 +4678,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "aaliyah-puglia": [
@@ -4489,6 +4820,20 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "5–2–1"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 11,
+        "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ]
   },

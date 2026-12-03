@@ -1,112 +1,112 @@
 {
   "austin": {
     "drafterId": "austin",
-    "nickname": "Counselor and Cattleman",
-    "summary": "Austin, drafting fifth from the tail of the snake, you swung boom-or-bust and got both. Jenna at pick #6 ranks 17 of 21 — that one stung, and a 2 draft GPA tells the story. But Eric at pick #16 ranks 1 of 21, and that's a steal, period. You sit rank 3 of 5 with 43 counted points, out of contention with 19 points still on the table and the leader at 63. Ep 3 brought +8, Ep 6 only +2. Pride's still in play.",
+    "nickname": "Barnyard Therapy Collective",
+    "summary": "Austin, drafting fifth, you built a team with a livestock farmer, a counselor, a photographer and an entrepreneur — and somehow that's 44 counted points and rank 3 of 5. The math has closed the door: you're eliminated from contention with 18 points still on the table and the leader sitting at 65. But Ep 3 gave you +8, Ep 11 only gave you +1, and one torch of yours is still burning. That counts for something.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Eric, your sixteenth-pick mental health counselor, leads all 21 players with 17 pts and is the one name of your four still in the game."
+        "text": "Eric at pick #16 is the steal of this entire draft — 18 pts, rank 1 of 21, and still in the game, exactly the kind of emotionally fluent player who makes friends in every camp he walks into."
       },
       {
         "label": "Cause for concern",
-        "text": "Jenna went 4th voted out in Ep 4 for 4 pts and a grade F, a brutal return on a pick #6, and Linnea followed one episode later with 6 pts."
+        "text": "Jenna at pick #6 was the reach that stung, going 4th out in Ep 4 for 4 pts and rank 17 of 21, with Linnea following at 6th voted out in Ep 5 for 6 pts — two early fires snuffed and a draft GPA of 2 to show for it."
       },
       {
         "label": "Watch for",
-        "text": "Those 19 points still on the table ride entirely on Eric — watch whether that charisma and emotional intelligence keep stacking him up at rank 1 of 21."
+        "text": "Eric is your last one standing out of 4, so every episode left is about how far that charisma carries him and how many of those 18 remaining points he can scoop up."
       }
     ],
-    "generatedAt": "2026-11-26T14:47:00.670Z",
+    "generatedAt": "2026-12-03T15:26:01.566Z",
     "model": "claude-opus-5",
-    "sourceHash": "ecbb66dd26c3"
+    "sourceHash": "346dda4878f7"
   },
   "kylie": {
     "drafterId": "kylie",
-    "nickname": "Chaos Hire Collective",
-    "summary": "Kylie, you took Aaliyah at pick #3 and watched her go home first — First Blood, and it stung. But then you landed Cristian at #8, and he's sitting at 17 pts, rank 1 of 21, the steal of this entire draft. You're rank 4 of 5 with 35 counted points, eliminated from contention with the leader at 63, but 19 points are still on the table and Cristian is still out there making noise. Ep 7 gave you +8. That's the fight in this team.",
+    "nickname": "The Chaotic Jury Club",
+    "summary": "Kylie, you drafted chaos on purpose — fun, chaotic, loud; wacky, chaotic, playful — and chaos cuts both ways. Aaliyah's torch went out first, you own First Blood, Torch Collector with 4 torches snuffed, and Jury Duty with 2 jurors. You sit 4th of 5 with 35 counted points while the leader has 65, and with 0 of 4 still in the game, there are 0 points still on the table. Ep 7's +8 was your night.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Cristian — fun, chaotic, loud, 17 pts and the number one scorer of all 21 castaways — has single-handedly kept this roster breathing."
+        "text": "Cristian went the deepest and scored the most for you — 17 points, rank 7 of 21, a solid C and a seat as the 6th jury member."
       },
       {
         "label": "Cause for concern",
-        "text": "Aaliyah went out first at Ep 1 with 0 pts and a grade of F, and a pick #3 that produces nothing is a hole you spend a whole season climbing out of."
+        "text": "Spending pick #3 on Aaliyah and watching her leave first in Ep 1 for 0 points, rank 21 of 21, is the grade F that defined this draft."
       },
       {
         "label": "Watch for",
-        "text": "With 1 of 4 still in the game and 19 points left on the table, every move Cristian makes is your whole story now."
+        "text": "Your steal Kilby — pick #18, rank 11, grade A — plus Cristian are sitting on that jury, so keep your eyes on how your two jurors shape the end of this game."
       }
     ],
-    "generatedAt": "2026-11-26T12:02:44.617Z",
+    "generatedAt": "2026-12-03T15:25:41.510Z",
     "model": "claude-opus-5",
-    "sourceHash": "2141fc7af77a"
+    "sourceHash": "a2064ab461ad"
   },
   "tami": {
     "drafterId": "tami",
     "nickname": "The Tovuto Trifecta",
-    "summary": "Tami, you had first pick and you built a Tovuto wall — Jelly, Mike and Sharonda all sitting at 17 pts, all ranked 1 of 21, all three still in the game. That's 54 counted points, rank 2 of 5, with the leader at 63 and 37 points still on the table. Ep 7 gave you +12, Ep 4 gave you +3, and your draft GPA is 2.4. You're right there.",
+    "summary": "Tami, you took the first pick and built a Tovuto fortress — Jelly, Mike, and Sharonda all sitting at 18 pts, all still in the game. You're rank 2 of 5 with 57 counted points, the leader has 65, and 34 points are still on the table. Your roster owns 4 necklaces and 3 idols and advantages found. Ep 7 gave you +12. Draft GPA 2.4 doesn't tell the story — the top of this board does.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Sharonda was the leftover at pick #21 and she's grading out an A with 17 pts, rank 1 of 21 — the steal of this entire draft."
+        "text": "Sharonda at pick #21 was the leftover nobody wanted and she's ranked 1 of 21 with 18 pts and an A — the steal of this entire draft."
       },
       {
         "label": "Cause for concern",
-        "text": "Patt went at pick #10 and finished 3rd voted out in Ep 3 with 3 pts, rank 18 of 21 and a grade of F, while Rob's 2 pts get dropped under the best-4 rule."
+        "text": "Patt at pick #10 was the reach, going out 3rd in Ep 3 with 3 pts and an F, and Rob's quit left 2 pts you're dropping under the best-4 rule."
       },
       {
         "label": "Watch for",
-        "text": "Your roster already owns Immunity Hoarder with 3 necklaces and Idol Whisperer with 2 found — keep that hardware coming from the Tovuto three."
+        "text": "Three players left, 4 necklaces and 3 advantages already banked — watch whether that immunity and idol muscle keeps Jelly, Mike, and Sharonda chewing into that 8-point gap."
       }
     ],
-    "generatedAt": "2026-11-26T12:02:28.498Z",
+    "generatedAt": "2026-12-03T15:25:19.804Z",
     "model": "claude-opus-5",
-    "sourceHash": "db839a115c1c"
+    "sourceHash": "4fa403ac56ba"
   },
   "taylor": {
     "drafterId": "taylor",
-    "nickname": "Crisis & Chaos Crew",
-    "summary": "Taylor, I've got to say it straight: your torches are all snuffed. Zero of 4 still in the game, 31 counted points, rank 5 of 5, and the leader sitting on 63. But what a ride — Ep 7 gave you a season-best +7, Ep 8 gave you +0, and your crew still hauled in two badges: Torch Collector with 4 torches snuffed and Idol Whisperer with 2 found. Loud, chaotic, unforgettable.",
+    "nickname": "Crisis Manager Chaos Squad",
+    "summary": "Taylor, I'm going to give it to you straight, because that's what family does: all four torches are out, your squad sits at rank 5 of 5 with 31 counted points, and the leader has 65. You drafted 2nd and built a wild lineup — a crisis manager, a trainer, a voice actress, a pro wrestler — but the draft GPA says 1.25. Episode 7 gave you +7 and a smile. Episode 8 gave you +0. That's Survivor.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Kristin Flickinger, the oldest player of the season, led your roster with 12 pts and outlasted everyone you drafted, going out 9th & 10th voted out as 1st & 2nd jury members."
+        "text": "Kristin Flickinger, your pick #2, led this roster with 12 pts and ranked 12 of 21, lasting all the way to 9th and 10th voted out as the 1st and 2nd jury members."
       },
       {
         "label": "Cause for concern",
-        "text": "Ana Sani went 2nd voted out in Ep 2 for just 1 pts at rank 20 of 21, and taking Kristin at pick #2 when she ranks 12 left your draft GPA at 1.25."
+        "text": "Ana Sani went out 2nd voted out in Ep 2 and finished with 1 pts, ranking 20 of 21 — that's a hole you never climbed out of."
       },
       {
         "label": "Watch for",
-        "text": "With 0 points still on the table, the only thing left to savor is Brady Booker — pick #19, ranks 13, grade A — the steal that proves you can find gold late."
+        "text": "You've got 0 points still on the table, so wear that Torch Collector badge with pride — 4 torches snuffed — and enjoy Brady at pick #19 ranking 13 as the true steal of this draft."
       }
     ],
-    "generatedAt": "2026-11-26T12:02:38.186Z",
+    "generatedAt": "2026-12-03T15:25:30.233Z",
     "model": "claude-opus-5",
-    "sourceHash": "ab84f2fdbf73"
+    "sourceHash": "f7a881759bc9"
   },
   "tim": {
     "drafterId": "tim",
-    "nickname": "The All-Tovuto Farmhands",
-    "summary": "Tim, you drafted an entire Tovuto household and it's paying rent. Rank 1 of 5, 63 counted points, and badges stacked to the rafters: Merge Machine, Wire-to-Wire, Jury Duty, Idol Whisperer. Every castaway you took made the merge, your roster found 2 idols and advantages, and Ep 7 handed you +16. Thien An at pick #17 was highway robbery. Two of four still breathing, 28 points still on the table. That's a draft.",
+    "nickname": "The Tovuto Farmhands",
+    "summary": "Tim, you drafted an entire tribe — all four from Tovuto — and you've led or co-led after every single elimination. Wire-to-Wire. Merge Machine. Every castaway you took reached the merge, and you sit at rank 1 of 5 with 65 counted points. Two of your four are still out there, two more are sitting on the jury, and 26 points remain on the table. That, Tim, is a draft board bending to your will.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Devin Way and Thien An are both sitting at 17 pts and tied at rank 1 of 21 — you don't have one engine, Tim, you have two."
+        "text": "Devin and Thien An are tied atop the entire pool at 18 pts apiece, rank 1 of 21, and both are still in the game — Thien An at pick #17 is highway robbery."
       },
       {
         "label": "Cause for concern",
-        "text": "Lewis at pick #4 was your reach, ranking 10 with 14 pts and a grade D before going out 3rd jury member in Ep 9, and your 2.75 draft GPA wears that."
+        "text": "Lewis at pick #4 was your reach — 14 pts, rank 10 of 21, grade D, gone as the 3rd jury member in Ep 9 — and a 2.75 draft GPA says the top of your board didn't pay like the bottom did."
       },
       {
         "label": "Watch for",
-        "text": "You've got 2 jurors already seated and 28 points still on the table — watch whether Devin and Thien An can keep splitting the top rank while that jury grows."
+        "text": "After a +16 in Ep 7 and only +2 in Ep 11, watch whether your two remaining Tovuto players can squeeze real value out of those 26 points still on the table."
       }
     ],
-    "generatedAt": "2026-11-26T12:02:52.121Z",
+    "generatedAt": "2026-12-03T15:25:51.013Z",
     "model": "claude-opus-5",
-    "sourceHash": "5dc1c6209957"
+    "sourceHash": "db42b9137a66"
   }
 }

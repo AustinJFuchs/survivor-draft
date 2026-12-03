@@ -481,5 +481,49 @@
     "generatedAt": "2026-11-26T14:47:17.300Z",
     "model": "claude-opus-5",
     "sourceHash": "2d21d32da957"
+  },
+  "11": {
+    "key": "11",
+    "episode": 11,
+    "eliminations": 15,
+    "headline": "Two drafts left standing, three torches already snuffed out",
+    "overview": "Eleven episodes in, this family draft has split into two leagues. Tim sits on 65 points with a 2.75 draft GPA and 26 on the table, while Tami's five-castaway haul — only her best 4 count — has 3 of 5 still in and a whopping 34 points available at 57. The finale math is brutal and beautiful: Tami wins 30 of 60 scenarios, Tim wins 30 of 60, and Austin, Kylie, and Taylor win zero. Austin has one left and 18 on the table but no path; Kylie and Taylor have nothing but badges and memories.",
+    "lines": [
+      {
+        "drafterId": "tim",
+        "text": "Wire-to-Wire is no accident — 65 points, a 2.75 GPA, and the Thien An steal at #17 that's now rank 1 has Tim one Tovuto winner away from clinching."
+      },
+      {
+        "drafterId": "tami",
+        "text": "Tami banked +6 behind Sharonda's immunity, and that leftover pick #21 turned into an 18-point rank-1 steal — 34 on the table is the biggest pile in the family."
+      },
+      {
+        "drafterId": "austin",
+        "text": "Eric is still breathing with 18 on the table, but at 44 points and a GPA of 2, Austin's Barnyard Therapy Collective is mathematically done."
+      },
+      {
+        "drafterId": "kylie",
+        "text": "Losing Cristian this week dropped Kylie to 0 of 4 remaining and 0 on the table — the Chaotic Jury Club is now all jury, no club."
+      },
+      {
+        "drafterId": "taylor",
+        "text": "A +0 week, 31 points, and a 1.25 draft GPA: the Crisis Manager Chaos Squad is the one crisis nobody managed."
+      }
+    ],
+    "awards": [
+      {
+        "label": "Draft of the week",
+        "drafterId": "tami",
+        "text": "Biggest weekly haul at +6, Sharonda wearing immunity, and 3 of 5 still in the game — the Trifecta is humming."
+      },
+      {
+        "label": "Ouch of the week",
+        "drafterId": "kylie",
+        "text": "Cristian goes out 13th as the 6th jury member, and just like that Kylie's entire roster is extinguished."
+      }
+    ],
+    "generatedAt": "2026-12-03T15:26:16.286Z",
+    "model": "claude-opus-5",
+    "sourceHash": "37eee45be0b3"
   }
 }

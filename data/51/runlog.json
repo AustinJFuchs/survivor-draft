@@ -1195,6 +1195,42 @@
         "State of the Draft written (Ep 10)"
       ],
       "episode": 10
+    },
+    {
+      "id": "2026-12-03T15:26:16.957Z",
+      "at": "2026-12-03T15:26:16.957Z",
+      "source": "pipeline",
+      "summary": "Ep 11 aired and Cristian was voted out. The voting table filled in, 7 castaways' wiki entries got touched up, and Claude rewrote 7 castaway profiles.",
+      "details": [
+        "Cristian voted out in Ep 11, first jury member",
+        "Vote records: 357 → 399",
+        "Bio updated for Carter",
+        "Trivia updated for Devin",
+        "Trivia updated for Eric",
+        "Bio updated for Kristin",
+        "Bio updated for Maggie",
+        "Bio updated for Ori",
+        "Trivia updated for Sharonda",
+        "Profile rewritten for Carter",
+        "Profile rewritten for Devin",
+        "Profile rewritten for Eric",
+        "Profile rewritten for Kristin",
+        "Profile rewritten for Maggie",
+        "Profile rewritten for Ori",
+        "Profile rewritten for Sharonda",
+        "Team summary refreshed for Austin",
+        "Team summary refreshed for Kylie",
+        "Team summary refreshed for Tami",
+        "Team summary refreshed for Taylor",
+        "Team summary refreshed for Tim",
+        "State of the Draft written (Ep 11)",
+        "5 game events added",
+        "1 game event removed",
+        "Tim: 1st → 1st, 63 → 65 pts",
+        "Tami: 2nd → 2nd, 54 → 57 pts",
+        "Austin: 3rd → 3rd, 43 → 44 pts"
+      ],
+      "episode": 11
     }
   ],
   "state": {
@@ -1347,6 +1383,12 @@
         "kind": "voted-out",
         "episode": 10,
         "jury": true
+      },
+      {
+        "slug": "cristian-chavez",
+        "kind": "voted-out",
+        "episode": 11,
+        "jury": true
       }
     ],
     "merged": [
@@ -1389,7 +1431,7 @@
       "mike-pinsky": "Tovuto",
       "devin-way": "Tovuto"
     },
-    "votes": 357,
+    "votes": 399,
     "extras": {
       "aaliyah-puglia": {
         "birthdate": "2001-04-21",
@@ -1428,6 +1470,7 @@
       },
       "carter-krull": {
         "birthdate": "2001-05-20",
+        "bio": "94f6b6a78ba6",
         "threeWords": "4a7fee5fc36a",
         "trivia": "f5503088e76e",
         "qa": "f412ab424734",
@@ -1454,7 +1497,7 @@
       "devin-way": {
         "birthdate": "1992-05-31",
         "threeWords": "e4f8afbfe0a9",
-        "trivia": "c52a78b4dec1",
+        "trivia": "89f5725f6b71",
         "qa": "84246fe05788",
         "photos": 1,
         "alliances": 0
@@ -1462,6 +1505,7 @@
       "eric-macksoud": {
         "birthdate": "1991-10-05",
         "threeWords": "5a210f3c4fef",
+        "trivia": "d11ab4335679",
         "qa": "e8c0d284f23c",
         "photos": 1,
         "alliances": 0
@@ -1484,7 +1528,7 @@
       },
       "kristin-flickinger": {
         "birthdate": "1977-04-05",
-        "bio": "28291b63e46b",
+        "bio": "6ee896bee7bb",
         "threeWords": "a729d1d36214",
         "trivia": "8f0897f21073",
         "qa": "289a2803c835",
@@ -1510,6 +1554,7 @@
         "alliances": 0
       },
       "maggie-nestor": {
+        "bio": "25be4e302966",
         "threeWords": "af5b396d7e6f",
         "trivia": "1690114a5392",
         "qa": "604032ca6694",
@@ -1525,7 +1570,7 @@
       },
       "ori-jean-charles": {
         "birthdate": "1998-12-31",
-        "bio": "45271abd00f8",
+        "bio": "ec1c8864d2fe",
         "threeWords": "672631b112b8",
         "trivia": "c95a6a554a70",
         "qa": "07619a424d17",
@@ -1552,7 +1597,7 @@
       "sharonda-cox": {
         "birthdate": "1991-09-30",
         "threeWords": "539670f32cc1",
-        "trivia": "cb974756456b",
+        "trivia": "533960bb8309",
         "qa": "7a7714f77f76",
         "photos": 1,
         "alliances": 0
@@ -1583,30 +1628,30 @@
       "alexis-levine": "a24ad41e9ce7",
       "ana-sani": "7071af320a76",
       "brady-booker": "68da5ea74d01",
-      "carter-krull": "3b4a09b04f28",
+      "carter-krull": "e46e2ff50c71",
       "cristian-chavez": "2c91d310c996",
       "danny-kilby": "b42ca527c7fb",
-      "devin-way": "8d2ea1b9d191",
-      "eric-macksoud": "3eae504f28f2",
+      "devin-way": "c72c49167687",
+      "eric-macksoud": "5a73e38a101c",
       "jelly-loblack": "d287fc5ca5c2",
       "jenna-doore": "583c76795c19",
-      "kristin-flickinger": "a14f316684d2",
+      "kristin-flickinger": "4c5709cbe759",
       "lewis-kelly": "73f0da62e84c",
       "linnea-capobianco": "5494357bebc1",
-      "maggie-nestor": "e3add46cf8f2",
+      "maggie-nestor": "b5d0f82a2775",
       "mike-pinsky": "3a8c4f0e1adc",
-      "ori-jean-charles": "709f253e9193",
+      "ori-jean-charles": "50fa16d8ea48",
       "patt-cannaday": "e0ca8ff270e1",
       "rob-antonson": "c4f687c69af9",
-      "sharonda-cox": "95316f274de3",
+      "sharonda-cox": "55e8cc49e2be",
       "thien-an-nguyen": "91ee5e518c09"
     },
     "teams": {
-      "austin": "16d4d3858b51",
-      "kylie": "83b2e39efb50",
-      "tami": "efaf485fe051",
-      "taylor": "bf52a3cbd7ed",
-      "tim": "cfa4f122fce6"
+      "austin": "3f0c31640054",
+      "kylie": "f5d50fbf2e87",
+      "tami": "4dc85b421554",
+      "taylor": "b6b0037395e2",
+      "tim": "6c4aaebf9f94"
     },
     "rundowns": {
       "0": "635052266722",
@@ -1619,16 +1664,18 @@
       "7": "c8d0ab9fad3c",
       "8": "d2ebc516b24a",
       "9": "bcdf930cdefa",
-      "10": "2dd9c2aa5aa9"
+      "10": "2dd9c2aa5aa9",
+      "11": "d9674d475a14"
     },
     "events": [
       "extra-vote-brady-booker-advantage-found-3",
       "extra-vote-cristian-chavez-advantage-found-8",
       "extra-vote-danny-kilby-advantage-played-5",
       "extra-vote-devin-way-advantage-found-3",
+      "extra-vote-jelly-loblack-advantage-played-11",
       "extra-vote-lewis-kelly-advantage-played-5",
       "extra-vote-maggie-nestor-advantage-found-5",
-      "hidden-immunity-idol-history-carter-krull-idol-played-10",
+      "hidden-immunity-idol-history-carter-krull-idol-played-11",
       "hidden-immunity-idol-history-jelly-loblack-idol-found-2",
       "hidden-immunity-idol-history-jelly-loblack-idol-played-8",
       "hidden-immunity-idol-history-kristin-flickinger-idol-found-6",
@@ -1637,9 +1684,12 @@
       "journey-cristian-chavez-journey-8",
       "journey-kristin-flickinger-journey-6",
       "journey-ori-jean-charles-journey-6",
+      "journey-sharonda-cox-journey-11",
       "journey-sharonda-cox-journey-6",
+      "safety-without-power-sharonda-cox-advantage-found-11",
       "shot-in-the-dark-aaliyah-puglia-shot-in-the-dark-1",
       "shot-in-the-dark-cristian-chavez-shot-in-the-dark-8",
+      "shot-in-the-dark-eric-macksoud-shot-in-the-dark-11",
       "shot-in-the-dark-jenna-doore-shot-in-the-dark-1",
       "shot-in-the-dark-kristin-flickinger-shot-in-the-dark-8",
       "shot-in-the-dark-ori-jean-charles-shot-in-the-dark-6"
@@ -1656,17 +1706,17 @@
     "standings": [
       {
         "drafterId": "tim",
-        "total": 63,
+        "total": 65,
         "rank": 1
       },
       {
         "drafterId": "tami",
-        "total": 54,
+        "total": 57,
         "rank": 2
       },
       {
         "drafterId": "austin",
-        "total": 43,
+        "total": 44,
         "rank": 3
       },
       {
@@ -1711,6 +1761,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-02T11:28:27.497Z",
-  "quietChecks": 7
+  "lastCheckedAt": "2026-12-03T15:26:16.957Z",
+  "quietChecks": 0
 }

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-02T11:28:24.579Z",
+  "syncedAt": "2026-12-03T15:24:40.137Z",
   "events": [
     {
       "id": "hidden-immunity-idol-history-rob-antonson-idol-found-1",
@@ -11,7 +11,7 @@
       },
       "extracted": "table",
       "episode": 1,
-      "detail": "Found at Savu camp · * Rob passed the idol to Carter before he quit the game.",
+      "detail": "Found at Savu camp · * Rob passed the idol to Carter before he quit the game",
       "contestantSlug": "rob-antonson"
     },
     {
@@ -278,7 +278,22 @@
       "contestantSlug": "cristian-chavez"
     },
     {
-      "id": "hidden-immunity-idol-history-carter-krull-idol-played-10",
+      "id": "safety-without-power-sharonda-cox-advantage-found-11",
+      "type": "advantage-found",
+      "contestant": "Sharonda Cox",
+      "source": {
+        "page": "Safety Without Power",
+        "url": "https://survivor.fandom.com/wiki/Safety_Without_Power"
+      },
+      "extracted": "table",
+      "episode": 11,
+      "day": 20,
+      "advantage": "Safety Without Power",
+      "detail": "Day 20 Journey",
+      "contestantSlug": "sharonda-cox"
+    },
+    {
+      "id": "hidden-immunity-idol-history-carter-krull-idol-played-11",
       "type": "idol-played",
       "contestant": "Carter Krull",
       "source": {
@@ -286,10 +301,53 @@
         "url": "https://survivor.fandom.com/wiki/Hidden_Immunity_Idol/History"
       },
       "extracted": "table",
-      "episode": 10,
-      "detail": "Eliminated while in possession in 5110",
+      "episode": 11,
+      "detail": "Eliminated while in possession in 5111",
       "advantage": "Hidden Immunity Idol",
       "contestantSlug": "carter-krull"
+    },
+    {
+      "id": "extra-vote-jelly-loblack-advantage-played-11",
+      "type": "advantage-played",
+      "contestant": "Jelly Loblack",
+      "source": {
+        "page": "Extra Vote",
+        "url": "https://survivor.fandom.com/wiki/Extra_Vote"
+      },
+      "extracted": "table",
+      "episode": 11,
+      "advantage": "Extra Vote",
+      "outcome": "success",
+      "target": "Cristian Chavez",
+      "detail": "4-2",
+      "contestantSlug": "jelly-loblack",
+      "targetSlug": "cristian-chavez"
+    },
+    {
+      "id": "shot-in-the-dark-eric-macksoud-shot-in-the-dark-11",
+      "type": "shot-in-the-dark",
+      "contestant": "Eric Macksoud",
+      "source": {
+        "page": "Shot in the Dark",
+        "url": "https://survivor.fandom.com/wiki/Shot_in_the_Dark"
+      },
+      "extracted": "table",
+      "episode": 11,
+      "outcome": "fail",
+      "detail": "Not Safe",
+      "contestantSlug": "eric-macksoud"
+    },
+    {
+      "id": "journey-sharonda-cox-journey-11",
+      "type": "journey",
+      "contestant": "Sharonda Cox",
+      "source": {
+        "page": "Journey",
+        "url": "https://survivor.fandom.com/wiki/Journey"
+      },
+      "extracted": "table",
+      "episode": 11,
+      "contestantSlug": "sharonda-cox"
     }
   ],
   "claude": {

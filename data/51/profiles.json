@@ -53,16 +53,16 @@
   },
   "carter-krull": {
     "slug": "carter-krull",
-    "summary": "Carter is a 24-year-old livestock farmer from Rock Rapids, Iowa, who calls himself adventurous, competitive, and determined. He's a builder by nature — epoxy river tables, a snow cone truck, a moving company started with a buddy. Survivor was on his bucket list, and he credits his parents for teaching him to chase things down.",
+    "summary": "Carter is a 24-year-old livestock farmer from Rock Rapids, Iowa, who calls himself adventurous, competitive and determined. He chases projects for the fun of them — a snow cone truck, a moving company, epoxy river tables — and credits his parents for teaching him to work hard and keep going.",
     "bullets": [
-      "Youngest man playing Survivor 51",
+      "Builds epoxy river tables, inspired by a grandpa who built his own house",
       "Co-founded a cross-country moving company named MOVE MOVE MOVE",
-      "Makes epoxy river tables, inspired by a grandpa who built his own house",
-      "Third player ever to accept a mutiny offer"
+      "Mutinied from Savu to Toka by Day 6; voted out in 8th",
+      "First player ever saved by someone else's Shot in the Dark"
     ],
-    "generatedAt": "2026-11-18T21:00:27.508Z",
+    "generatedAt": "2026-12-03T15:24:49.222Z",
     "model": "claude-opus-5",
-    "sourceHash": "f2a463bd7f7b"
+    "sourceHash": "7d0b1fce2bc2"
   },
   "cristian-chavez": {
     "slug": "cristian-chavez",
@@ -92,29 +92,29 @@
   },
   "devin-way": {
     "slug": "devin-way",
-    "summary": "Devin is a 33-year-old actor from Lufkin, Texas, now living in Los Angeles, who brings charm, play and fierce loyalty wherever he goes. He wants honesty from his allies and takes his inspiration from his grandmother, MoeMoe, the strongest fighter he knows. His motto: \"Ways Always Win.\"",
+    "summary": "Devin is a 33-year-old actor from Lufkin, Texas, now living in Los Angeles, and he's thrilled just to be here. Charming, playful, and loyal, he values honesty above all and takes his cues from his grandmother, MoeMoe, the toughest, most loving fighter he knows. His motto: \"Ways Always Win.\"",
     "bullets": [
-      "Seventh of 13 siblings, a fact most people never guess",
-      "Weekly Dungeons & Dragons player who believes you can always roll the dice",
-      "Loves line dancing, karaoke, spoken word and comics",
-      "Had the first confessional of Survivor 51"
+      "Number 7 of 13 siblings",
+      "Weekly Dungeons & Dragons player who believes in rolling the dice",
+      "Line dances, does spoken word, sings karaoke, reads comics",
+      "Had the very first confessional of Survivor 51"
     ],
-    "generatedAt": "2026-11-13T20:10:30.609Z",
+    "generatedAt": "2026-12-03T15:24:53.387Z",
     "model": "claude-opus-5",
-    "sourceHash": "02d5721cf686"
+    "sourceHash": "758509ab1a34"
   },
   "eric-macksoud": {
     "slug": "eric-macksoud",
-    "summary": "Eric is a mental health counselor who sees Survivor as a celebration of the human experience and a chance to test himself. He builds bonds fast, leans on emotional intelligence, and plans to be upfront about his feelings. Animated, charismatic, and genuinely curious about what makes people tick.",
+    "summary": "Eric is a mental health counselor from Rhode Island who sees Survivor as a celebration of what makes people tick. Animated and warm, he leans on emotional intelligence and quick, genuine bonds — the same skill that makes him fast friends in every community theater cast.",
     "bullets": [
-      "Community theater regular who makes close friends with every new cast",
-      "Trained in Muay Thai and swam competitively from age 8 through college",
-      "Passed his counseling licensing exam on the fourth try and still draws pride from it",
+      "Community theater regular who bonds fast with any new group",
+      "Trained in Muay Thai; competitive swimmer from age 8 through college",
+      "Passed his LMHC licensing exam on the fourth try and never quit",
       "Models his game on Domenick Abbate: charming, honest, calculated risks"
     ],
-    "generatedAt": "2026-09-27T17:22:36.856Z",
+    "generatedAt": "2026-12-03T15:24:56.846Z",
     "model": "claude-opus-5",
-    "sourceHash": "b575d6b2080e"
+    "sourceHash": "2685d318a1ab"
   },
   "jelly-loblack": {
     "slug": "jelly-loblack",
@@ -144,16 +144,16 @@
   },
   "kristin-flickinger": {
     "slug": "kristin-flickinger",
-    "summary": "Kristin has been applying to Survivor since season one, and she arrives with a crisis manager's calm and a mountain-girl's grit. She leads with warmth, builds real relationships, and finds strength in nature, family, and her own stubborn self-belief. Determined and joyful, she's the oldest player of the season.",
+    "summary": "Kristin has been applying to Survivor since season one, and she arrives with a crisis manager's calm and an Idaho kid's steadiness. She builds relationships rather than noise, draws strength from nature and community, and wants an ally who's up for a little mischief. Determined and joyful, in that order.",
     "bullets": [
       "Built an intergenerational cooking program for LGBTQ+ youth and seniors",
-      "Carries rocks in her bra, chosen by mood and the day's meetings",
-      "Grew up in the Idaho mountains, now lives in Santa Barbara",
-      "Wants an ally who'll get up to mischief with her"
+      "Carries rocks in her bra, chosen by mood and meeting",
+      "Oldest castaway of the season; eliminated 12th by a single vote",
+      "Decided long ago to be her own inspiration"
     ],
-    "generatedAt": "2026-11-16T22:39:46.095Z",
+    "generatedAt": "2026-12-03T15:25:00.531Z",
     "model": "claude-opus-5",
-    "sourceHash": "49dc3684efe4"
+    "sourceHash": "38e0e9dce925"
   },
   "lewis-kelly": {
     "slug": "lewis-kelly",
@@ -183,16 +183,16 @@
   },
   "maggie-nestor": {
     "slug": "maggie-nestor",
-    "summary": "Maggie is a 40-year-old farmer from West Virginia who has watched Survivor since she was 15. She describes herself as joyful, intentional, and redneck, and she's proudest of the life she and her husband built with their three kids. Her faith and her home state shape everything she does.",
+    "summary": "Maggie is a 40-year-old farmer from West Virginia who has waited 25 years for this chance. She calls herself joyful, intentional, and redneck, and she's happiest outdoors, with her husband, three kids, and faith at the center. On Toka, she played generously, handing out extra votes to her allies.",
     "bullets": [
-      "Farms, fishes, hunts, pole vaults, plays guitar, and teaches",
-      "First castaway to live in West Virginia during filming",
-      "Oldest member of the original Toka tribe",
-      "First to hold two Extra Votes, then gave both away at once"
+      "First Survivor castaway living in West Virginia during filming",
+      "First to hold two Extra Votes and give both away at once",
+      "Hobbies include pole vaulting, hunting, guitar, and teaching",
+      "Blindsided in 9th after Sharonda turned her alliance against her"
     ],
-    "generatedAt": "2026-10-24T16:22:37.758Z",
+    "generatedAt": "2026-12-03T15:25:03.711Z",
     "model": "claude-opus-5",
-    "sourceHash": "fde8f25d0fdb"
+    "sourceHash": "706783a55cb1"
   },
   "mike-pinsky": {
     "slug": "mike-pinsky",
@@ -209,16 +209,16 @@
   },
   "ori-jean-charles": {
     "slug": "ori-jean-charles",
-    "summary": "Ori is a 27-year-old personal trainer and former Division 1 football player from Spring Valley, New York. Everything he does points back to his family — especially his mom, who went without so her kids wouldn't have to. Calm, steady, and hardworking, he calls himself consistent, an anomaly, and a hustler.",
+    "summary": "Ori is a 27-year-old personal trainer from Spring Valley, New York, and a former Division I football player who transferred schools to be closer to his mom after her accident. Family is his whole reason for playing — he's the first in his family to earn a degree, and now everyone has one. Calm, steady, and hard-working.",
     "bullets": [
-      "Drove 8 hours home every weekend in college to help his family",
-      "First in his family to earn a degree — then added a master's",
-      "Was first chair violin in his 6th grade orchestra",
-      "Loves food, travel, and being the best-dressed person in the room"
+      "Drove 8 hours home every weekend while playing his best college football",
+      "First in his family to graduate college, then added a master's",
+      "Played violin and sat first chair in sixth grade orchestra",
+      "Loves food, travel, and being the best-dressed guy in the room"
     ],
-    "generatedAt": "2026-11-19T11:17:57.947Z",
+    "generatedAt": "2026-12-03T15:25:07.018Z",
     "model": "claude-opus-5",
-    "sourceHash": "d5a8da36d067"
+    "sourceHash": "91c20a79454f"
   },
   "patt-cannaday": {
     "slug": "patt-cannaday",
@@ -248,16 +248,16 @@
   },
   "sharonda-cox": {
     "slug": "sharonda-cox",
-    "summary": "Sharonda is an OB/GYN resident from Pompano Beach who grew up in a single-parent household and credits her grandparents for everything. She plays for her family and for kids who start out with less, and she's looking to meet a newer, more unapologetic version of herself.",
+    "summary": "Sharonda is an OB/GYN resident from Pompano Beach who credits her single-parent upbringing and her grandparents for everything she has. She wants to show kids from tough starts what's possible, and to meet a newer, more unapologetic version of herself. Warm, steady, and quietly proud of how far she's come.",
     "bullets": [
-      "Describes herself as charismatic, resilient and reliable",
-      "First chair in orchestra, played violin at Disney, and a NASA-loving science nerd",
-      "Identifies with Cirie, wants alliance partners who are loyal but adaptable",
-      "Highest-placing woman from the original Savu tribe"
+      "Identifies with Cirie — surprised by what she's able to accomplish",
+      "Was first chair violin in orchestra and played at Disney",
+      "Wants alliance partners who are loyal but can pivot five minutes before Tribal",
+      "First castaway to obtain and use the Safety Without Choice advantage"
     ],
-    "generatedAt": "2026-11-12T20:33:42.664Z",
+    "generatedAt": "2026-12-03T15:25:11.329Z",
     "model": "claude-opus-5",
-    "sourceHash": "82ab88986f21"
+    "sourceHash": "f6ea98550756"
   },
   "thien-an-nguyen": {
     "slug": "thien-an-nguyen",
