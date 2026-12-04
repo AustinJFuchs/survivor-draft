@@ -1231,6 +1231,17 @@
         "Austin: 3rd → 3rd, 43 → 44 pts"
       ],
       "episode": 11
+    },
+    {
+      "id": "2026-12-04T04:00:16.507Z",
+      "at": "2026-12-04T04:00:16.507Z",
+      "source": "pipeline",
+      "summary": "Jeff recapped Ep 11 and the State of the Draft was rewritten.",
+      "details": [
+        "Commentary written for Ep 11",
+        "State of the Draft rewritten (Ep 11)"
+      ],
+      "episode": 11
     }
   ],
   "state": {
@@ -1621,7 +1632,8 @@
       "7": "77f87991bd1d",
       "8": "b008847409dc",
       "9": "cd954a091f7e",
-      "10": "334a146c44d3"
+      "10": "334a146c44d3",
+      "11": "b7111ea92e7e"
     },
     "profiles": {
       "aaliyah-puglia": "7fd3165dee72",
@@ -1665,7 +1677,7 @@
       "8": "d2ebc516b24a",
       "9": "bcdf930cdefa",
       "10": "2dd9c2aa5aa9",
-      "11": "d9674d475a14"
+      "11": "7016014d7875"
     },
     "events": [
       "extra-vote-brady-booker-advantage-found-3",
@@ -1761,6 +1773,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-03T15:26:16.957Z",
+  "lastCheckedAt": "2026-12-04T04:00:16.507Z",
   "quietChecks": 0
 }

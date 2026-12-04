@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T15:24:40.137Z",
+  "syncedAt": "2026-12-04T03:59:36.508Z",
   "events": [
     {
       "id": "hidden-immunity-idol-history-rob-antonson-idol-found-1",
@@ -111,7 +111,7 @@
       "extracted": "table",
       "episode": 5,
       "advantage": "Extra Vote",
-      "detail": "Given to Toka representative for Double Tribal Council twist (must be given to member of Dina or Savu",
+      "detail": "Given to Toka representative for Double Tribal Council twist (must be given to member of Dina or Savu)",
       "contestantSlug": "maggie-nestor"
     },
     {
@@ -317,11 +317,11 @@
       "extracted": "table",
       "episode": 11,
       "advantage": "Extra Vote",
-      "outcome": "success",
-      "target": "Cristian Chavez",
+      "outcome": "fail",
+      "target": "Thien An Nguyen",
       "detail": "4-2",
       "contestantSlug": "jelly-loblack",
-      "targetSlug": "cristian-chavez"
+      "targetSlug": "thien-an-nguyen"
     },
     {
       "id": "shot-in-the-dark-eric-macksoud-shot-in-the-dark-11",
