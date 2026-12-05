@@ -486,44 +486,44 @@
     "key": "11",
     "episode": 11,
     "eliminations": 15,
-    "headline": "Two drafts left standing, thirty scenarios apiece, one coin flip",
-    "overview": "Family, after eleven episodes this draft has split clean in half. Tim sits on top with 65 points and a draft GPA of 2.75, two of four still in, 26 on the table. Tami's right behind at 57, the hottest score of the week at +6, three of five still breathing and 34 on the table — the biggest pile left in the game. Austin's 44 and Kylie's 35 and Taylor's 31 are all officially eliminated from contention. The finale math says it plain: Tami 30 of 60, Tim 30 of 60, everybody else zero.",
+    "headline": "Two drafts left standing, thirty scenarios each, zero room",
+    "overview": "Six castaways remain and the draft board has split in half. Tim sits at 65 points with 2 of 4 still in and 26 on the table, carrying Merge Machine, Wire-to-Wire and Jury Duty. Tami is right behind at 57, the only drafter with 3 of 5 alive and a whopping 34 on the table. Then the gap: Austin at 44 with one left, Kylie at 35 with none and 0 on the table, Taylor at 31 with nothing moving. The finale math is brutal and beautiful — Tami 30 of 60, Tim 30 of 60, everybody else 0.",
     "lines": [
       {
         "drafterId": "tim",
-        "text": "Wire-to-Wire is no accident — 65 points, a 2.75 GPA, and Thien An at #17 was the steal that built the lead, with a clinch waiting if Thien An or Devin wins."
+        "text": "Tim leads at 65 with a 2.75 draft GPA and the best steal on the board in Thien An at #17, and if Thien An or Devin wins, he clinches."
       },
       {
         "drafterId": "tami",
-        "text": "Leftover pick #21 turned into Sharonda, immunity winner and architect of the night, and that's how you post +6 and sit on 34 points still on the table."
+        "text": "Tami's leftover pick #21 Sharonda just ran the entire episode, and with 3 of 5 alive and 34 on the table she's got more runway than the leader."
       },
       {
         "drafterId": "austin",
-        "text": "Eric at #16 is still swinging with 18 points, but with 1 of 4 left and a 2 GPA, Austin's 44 is playing for pride now."
+        "text": "Austin got 18 points out of Eric at #16 and 16 from Carter, but at 44 and eliminated from contention, that's a great story with no ending."
       },
       {
         "drafterId": "kylie",
-        "text": "Cristian went out 4-2 as the sixth jury member and took Kylie's last torch with him — 0 of 4 remaining, 0 on the table."
+        "text": "Kylie's Chaotic Jury Club lived up to the name — Cristian's blindside banked 17 points and dropped her to 0 still in, 0 on the table."
       },
       {
         "drafterId": "taylor",
-        "text": "A +0 week to go with 31 points and a 1.25 GPA; reaching for Kristin at #2 never paid, and the Chaos Squad is all jury, no players."
+        "text": "Taylor posted +0 this episode because there was nobody left to score, and a 1.25 draft GPA is how you end up at 31."
       }
     ],
     "awards": [
       {
         "label": "Draft of the week",
         "drafterId": "tami",
-        "text": "A +6 episode powered by Sharonda's immunity and advantage mastery, and three of five still in the game."
+        "text": "Six points, an immunity necklace, a safety advantage ejection and a 4-2 blindside — Tami's Brain Trust authored the whole episode."
       },
       {
         "label": "Ouch of the week",
         "drafterId": "kylie",
-        "text": "Cristian's blindside banked 17 points and simultaneously zeroed out Kylie's entire finale."
+        "text": "Losing Cristian for a single point took Kylie from alive to 0 of 4 still in and officially out of contention."
       }
     ],
-    "generatedAt": "2026-12-04T04:00:15.883Z",
+    "generatedAt": "2026-12-05T21:02:38.356Z",
     "model": "claude-opus-5",
-    "sourceHash": "8d95b06cea73"
+    "sourceHash": "aebcab1b5531"
   }
 }

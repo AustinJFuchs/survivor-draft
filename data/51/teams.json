@@ -45,47 +45,47 @@
   },
   "tami": {
     "drafterId": "tami",
-    "nickname": "The Tovuto Trifecta",
-    "summary": "Tami, you took the first pick and built a Tovuto fortress — Jelly, Mike, and Sharonda all sitting at 18 pts, all still in the game. You're rank 2 of 5 with 57 counted points, the leader has 65, and 34 points are still on the table. Your roster owns 4 necklaces and 3 idols and advantages found. Ep 7 gave you +12. Draft GPA 2.4 doesn't tell the story — the top of this board does.",
+    "nickname": "Tovuto Brain Trust",
+    "summary": "Tami, you had the first pick and you built a Tovuto wall — Jelly, Mike, and Sharonda all sitting at 18 pts, all still out there. That's 57 counted points, rank 2 of 5, with the leader at 65 and 34 points still on the table. Your roster owns the hardware too: 4 necklaces and 3 idols and advantages found. Ep 7 gave you +12. You are absolutely in this thing.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Sharonda at pick #21 was the leftover nobody wanted and she's ranked 1 of 21 with 18 pts and an A — the steal of this entire draft."
+        "text": "Sharonda — the leftover at pick #21, ranked 1 of 21 with 18 pts and a grade A — is the steal of this entire draft, and she's got Jelly and Mike matching her stride for stride."
       },
       {
         "label": "Cause for concern",
-        "text": "Patt at pick #10 was the reach, going out 3rd in Ep 3 with 3 pts and an F, and Rob's quit left 2 pts you're dropping under the best-4 rule."
+        "text": "Patt at pick #10 came back 3 pts and a grade F after going 3rd voted out in Ep 3, and Rob's medical evacuation left you with 2 pts that the best-4 rule mercifully drops."
       },
       {
         "label": "Watch for",
-        "text": "Three players left, 4 necklaces and 3 advantages already banked — watch whether that immunity and idol muscle keeps Jelly, Mike, and Sharonda chewing into that 8-point gap."
+        "text": "Three players in the game, 34 points still on the table, and an eight-point gap to the leader — every immunity run and every advantage your trio digs up closes that distance."
       }
     ],
-    "generatedAt": "2026-12-03T15:25:19.804Z",
+    "generatedAt": "2026-12-05T21:02:18.222Z",
     "model": "claude-opus-5",
-    "sourceHash": "4fa403ac56ba"
+    "sourceHash": "cd124ed5f308"
   },
   "taylor": {
     "drafterId": "taylor",
-    "nickname": "Crisis Manager Chaos Squad",
-    "summary": "Taylor, I'm going to give it to you straight, because that's what family does: all four torches are out, your squad sits at rank 5 of 5 with 31 counted points, and the leader has 65. You drafted 2nd and built a wild lineup — a crisis manager, a trainer, a voice actress, a pro wrestler — but the draft GPA says 1.25. Episode 7 gave you +7 and a smile. Episode 8 gave you +0. That's Survivor.",
+    "nickname": "The Torch Collectors",
+    "summary": "Taylor, I'm not going to sugarcoat it — all four of your castaways have had their torches snuffed, and you're sitting at 31 counted points, rank 5 of 5, with the leader at 65 and nothing left on the table. But look closer: Ep 7 gave you a +7, Brady at pick #19 was a steal, and you earned the Torch Collector badge with 4 torches snuffed. Nobody collected more fire. That's a story, and you lived it.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Kristin Flickinger, your pick #2, led this roster with 12 pts and ranked 12 of 21, lasting all the way to 9th and 10th voted out as the 1st and 2nd jury members."
+        "text": "Kristin led your roster with 12 pts, rank 12 of 21, going out 9th & 10th voted out as 1st & 2nd jury members after applying since season one."
       },
       {
         "label": "Cause for concern",
-        "text": "Ana Sani went out 2nd voted out in Ep 2 and finished with 1 pts, ranking 20 of 21 — that's a hole you never climbed out of."
+        "text": "Ana's game ended on Day 5 in 20th place, 2nd voted out in Ep 2, leaving you just 1 pts and a rank of 20 of 21 from a pick #12."
       },
       {
         "label": "Watch for",
-        "text": "You've got 0 points still on the table, so wear that Torch Collector badge with pride — 4 torches snuffed — and enjoy Brady at pick #19 ranking 13 as the true steal of this draft."
+        "text": "With 0 of 4 still in the game, keep your eye on the jury — Kristin and Brady are in those seats, and the votes they cast will shape how this season ends."
       }
     ],
-    "generatedAt": "2026-12-03T15:25:30.233Z",
+    "generatedAt": "2026-12-05T21:02:25.044Z",
     "model": "claude-opus-5",
-    "sourceHash": "f7a881759bc9"
+    "sourceHash": "12bdb07e7e87"
   },
   "tim": {
     "drafterId": "tim",

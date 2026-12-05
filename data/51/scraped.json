@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T21:17:23.589Z",
+  "syncedAt": "2026-12-05T21:02:04.103Z",
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Survivor_51",
     "survivorWiki": "https://survivor.fandom.com/wiki/Survivor_51"
@@ -321,9 +321,9 @@
     {
       "order": 3,
       "contestantSlug": "rob-antonson",
-      "day": 6,
-      "kind": "quit",
-      "placementText": "Quit",
+      "day": 38,
+      "kind": "medevac",
+      "placementText": "Medically Evacuated",
       "juryMember": false,
       "episode": 3
     },
@@ -377,7 +377,7 @@
       "contestantSlug": "brady-booker",
       "day": 14,
       "kind": "voted-out",
-      "placementText": "8th voted out Withdrew from jury",
+      "placementText": "8th voted out Quit from jury",
       "juryMember": false,
       "episode": 7
     },
