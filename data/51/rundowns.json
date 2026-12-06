@@ -486,44 +486,44 @@
     "key": "11",
     "episode": 11,
     "eliminations": 15,
-    "headline": "Two drafts left standing, thirty scenarios each, zero room",
-    "overview": "Six castaways remain and the draft board has split in half. Tim sits at 65 points with 2 of 4 still in and 26 on the table, carrying Merge Machine, Wire-to-Wire and Jury Duty. Tami is right behind at 57, the only drafter with 3 of 5 alive and a whopping 34 on the table. Then the gap: Austin at 44 with one left, Kylie at 35 with none and 0 on the table, Taylor at 31 with nothing moving. The finale math is brutal and beautiful — Tami 30 of 60, Tim 30 of 60, everybody else 0.",
+    "headline": "Two drafts left standing, thirty scenarios each, one torch to claim",
+    "overview": "Family, the finale is a two-horse race. Tim leads at 65 points with 26 on the table and two of four still breathing, while Tami sits at 57 with three of five alive and a whopping 34 points still out there — 30 of 60 scenarios apiece, dead even. Behind them, the math has spoken: Austin at 44 with one survivor and 18 on the table, Kylie at 35 with zero in and zero available, Taylor at 31 with a goose egg this week. Four drafters took Tovuto shares; only two built a finale.",
     "lines": [
       {
         "drafterId": "tim",
-        "text": "Tim leads at 65 with a 2.75 draft GPA and the best steal on the board in Thien An at #17, and if Thien An or Devin wins, he clinches."
+        "text": "Tim's 65 points, 2.75 GPA, and three badges are built on the Thien An steal at #17 — but Lewis at #4 for rank 10 is the reach that keeps this from being a runaway."
       },
       {
         "drafterId": "tami",
-        "text": "Tami's leftover pick #21 Sharonda just ran the entire episode, and with 3 of 5 alive and 34 on the table she's got more runway than the leader."
+        "text": "Tami's leftover pick #21, Sharonda, won immunity, ran Tribal, and is now one of three live castaways giving her 34 on the table — the deepest bench in the game, even with Patt at #10 landing rank 18."
       },
       {
         "drafterId": "austin",
-        "text": "Austin got 18 points out of Eric at #16 and 16 from Carter, but at 44 and eliminated from contention, that's a great story with no ending."
+        "text": "Austin got +2 and still has Eric at 18 points with 18 on the table, but a 2 GPA and three names out means the Barnyard Therapy Collective is eliminated from contention."
       },
       {
         "drafterId": "kylie",
-        "text": "Kylie's Chaotic Jury Club lived up to the name — Cristian's blindside banked 17 points and dropped her to 0 still in, 0 on the table."
+        "text": "Kylie's Chaotic Jury Club lost Cristian Chavez tonight, the last torch standing, dropping her to 0 of 4 in and 0 on the table despite First Blood, Torch Collector, and Jury Duty on the shelf."
       },
       {
         "drafterId": "taylor",
-        "text": "Taylor posted +0 this episode because there was nobody left to score, and a 1.25 draft GPA is how you end up at 31."
+        "text": "Taylor posted +0 this episode, sits at 31 with a 1.25 GPA, and watched Kristin at #2 return rank 12 — Suplexes and Soundbites went quiet a long time ago."
       }
     ],
     "awards": [
       {
         "label": "Draft of the week",
         "drafterId": "tami",
-        "text": "Six points, an immunity necklace, a safety advantage ejection and a 4-2 blindside — Tami's Brain Trust authored the whole episode."
+        "text": "Six points, three castaways alive, and a #21 leftover named Sharonda calling the shots — Leftover Luck has never looked so loud."
       },
       {
         "label": "Ouch of the week",
         "drafterId": "kylie",
-        "text": "Losing Cristian for a single point took Kylie from alive to 0 of 4 still in and officially out of contention."
+        "text": "Cristian goes out 4-2 as the sixth jury member, and Kylie goes from a pulse to 0 on the table in one Tribal Council."
       }
     ],
-    "generatedAt": "2026-12-05T21:02:38.356Z",
+    "generatedAt": "2026-12-06T21:01:21.093Z",
     "model": "claude-opus-5",
-    "sourceHash": "aebcab1b5531"
+    "sourceHash": "10f30770d545"
   }
 }

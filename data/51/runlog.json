@@ -1254,6 +1254,18 @@
         "State of the Draft rewritten (Ep 11)"
       ],
       "episode": 11
+    },
+    {
+      "id": "2026-12-06T21:01:22.018Z",
+      "at": "2026-12-06T21:01:22.018Z",
+      "source": "pipeline",
+      "summary": "2 team summaries refreshed and the State of the Draft was rewritten.",
+      "details": [
+        "Team summary refreshed for Tami",
+        "Team summary refreshed for Taylor",
+        "State of the Draft rewritten (Ep 11)"
+      ],
+      "episode": 11
     }
   ],
   "state": {
@@ -1338,7 +1350,7 @@
       },
       {
         "slug": "rob-antonson",
-        "kind": "medevac",
+        "kind": "quit",
         "episode": 3,
         "jury": false
       },
@@ -1673,8 +1685,8 @@
     "teams": {
       "austin": "3f0c31640054",
       "kylie": "f5d50fbf2e87",
-      "tami": "0bb730b98c76",
-      "taylor": "a785e3217a13",
+      "tami": "2a916c0c4103",
+      "taylor": "d11731429a30",
       "tim": "6c4aaebf9f94"
     },
     "rundowns": {
@@ -1689,7 +1701,7 @@
       "8": "d2ebc516b24a",
       "9": "bcdf930cdefa",
       "10": "2dd9c2aa5aa9",
-      "11": "1e412f277d50"
+      "11": "d2a5ec53d344"
     },
     "events": [
       "extra-vote-brady-booker-advantage-found-3",
@@ -1785,6 +1797,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-05T21:02:39.244Z",
+  "lastCheckedAt": "2026-12-06T21:01:22.018Z",
   "quietChecks": 0
 }
