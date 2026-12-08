@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T02:42:38.735Z",
+  "syncedAt": "2026-12-08T23:51:14.870Z",
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Survivor_51",
     "survivorWiki": "https://survivor.fandom.com/wiki/Survivor_51"
@@ -296,6 +296,12 @@
       "number": 12,
       "title": "My Time Is Up",
       "airDate": "2026-12-09",
+      "aired": false
+    },
+    {
+      "number": 13,
+      "title": "Heavy is the Head That Wears the Crown",
+      "airDate": "2026-12-16",
       "aired": false
     }
   ],
