@@ -1276,6 +1276,27 @@
         "Ep 13 added — \"Heavy is the Head That Wears the Crown\", airing 2026-12-16"
       ],
       "episode": 11
+    },
+    {
+      "id": "2026-12-10T03:51:46.714Z",
+      "at": "2026-12-10T03:51:46.714Z",
+      "source": "pipeline",
+      "summary": "Ep 12 aired and Thien An was voted out. The voting table filled in, Jeff recapped Ep 12, and all 5 team summaries were refreshed.",
+      "details": [
+        "Thien An voted out in Ep 12, first jury member",
+        "Vote records: 399 → 420",
+        "Commentary written for Ep 12",
+        "Team summary refreshed for Austin",
+        "Team summary refreshed for Kylie",
+        "Team summary refreshed for Tami",
+        "Team summary refreshed for Taylor",
+        "Team summary refreshed for Tim",
+        "State of the Draft written (Ep 12)",
+        "Tim: 1st → 1st, 65 → 66 pts",
+        "Tami: 2nd → 2nd, 57 → 60 pts",
+        "Austin: 3rd → 3rd, 44 → 45 pts"
+      ],
+      "episode": 12
     }
   ],
   "state": {
@@ -1438,6 +1459,12 @@
         "kind": "voted-out",
         "episode": 11,
         "jury": true
+      },
+      {
+        "slug": "thien-an-nguyen",
+        "kind": "voted-out",
+        "episode": 12,
+        "jury": true
       }
     ],
     "merged": [
@@ -1473,14 +1500,14 @@
       "maggie-nestor": "Tovuto",
       "carter-krull": "Tovuto",
       "cristian-chavez": "Tovuto",
+      "thien-an-nguyen": "Tovuto",
       "sharonda-cox": "Tovuto",
       "jelly-loblack": "Tovuto",
       "eric-macksoud": "Tovuto",
-      "thien-an-nguyen": "Tovuto",
       "mike-pinsky": "Tovuto",
       "devin-way": "Tovuto"
     },
-    "votes": 399,
+    "votes": 420,
     "extras": {
       "aaliyah-puglia": {
         "birthdate": "2001-04-21",
@@ -1671,7 +1698,8 @@
       "8": "b008847409dc",
       "9": "cd954a091f7e",
       "10": "334a146c44d3",
-      "11": "b7111ea92e7e"
+      "11": "b7111ea92e7e",
+      "12": "1a680fcde042"
     },
     "profiles": {
       "aaliyah-puglia": "7fd3165dee72",
@@ -1697,11 +1725,11 @@
       "thien-an-nguyen": "91ee5e518c09"
     },
     "teams": {
-      "austin": "3f0c31640054",
-      "kylie": "f5d50fbf2e87",
-      "tami": "2a916c0c4103",
-      "taylor": "d11731429a30",
-      "tim": "6c4aaebf9f94"
+      "austin": "0a4e52d19ee9",
+      "kylie": "e25a7d90bfee",
+      "tami": "d29553f4aec5",
+      "taylor": "4d14fa9d00c9",
+      "tim": "b9ff31abb9a1"
     },
     "rundowns": {
       "0": "635052266722",
@@ -1715,7 +1743,8 @@
       "8": "d2ebc516b24a",
       "9": "bcdf930cdefa",
       "10": "2dd9c2aa5aa9",
-      "11": "d2a5ec53d344"
+      "11": "d2a5ec53d344",
+      "12": "8f838fd59d1a"
     },
     "events": [
       "extra-vote-brady-booker-advantage-found-3",
@@ -1756,17 +1785,17 @@
     "standings": [
       {
         "drafterId": "tim",
-        "total": 65,
+        "total": 66,
         "rank": 1
       },
       {
         "drafterId": "tami",
-        "total": 57,
+        "total": 60,
         "rank": 2
       },
       {
         "drafterId": "austin",
-        "total": 44,
+        "total": 45,
         "rank": 3
       },
       {
@@ -1811,6 +1840,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-08T23:51:19.461Z",
+  "lastCheckedAt": "2026-12-10T03:51:46.714Z",
   "quietChecks": 0
 }

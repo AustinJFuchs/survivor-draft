@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T23:51:14.870Z",
+  "syncedAt": "2026-12-10T03:50:03.009Z",
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Survivor_51",
     "survivorWiki": "https://survivor.fandom.com/wiki/Survivor_51"
@@ -135,6 +135,16 @@
       ],
       "merged": "Tovuto"
     },
+    "thien-an-nguyen": {
+      "original": "Toka",
+      "current": "Tovuto",
+      "history": [
+        "Toka",
+        "Toka",
+        "Tovuto"
+      ],
+      "merged": "Tovuto"
+    },
     "sharonda-cox": {
       "original": "Savu",
       "current": "Tovuto",
@@ -161,16 +171,6 @@
       "history": [
         "Savu",
         "Dina",
-        "Tovuto"
-      ],
-      "merged": "Tovuto"
-    },
-    "thien-an-nguyen": {
-      "original": "Toka",
-      "current": "Tovuto",
-      "history": [
-        "Toka",
-        "Toka",
         "Tovuto"
       ],
       "merged": "Tovuto"
@@ -296,7 +296,9 @@
       "number": 12,
       "title": "My Time Is Up",
       "airDate": "2026-12-09",
-      "aired": false
+      "aired": true,
+      "rewardWinners": "Jelly [Mike, Sharonda]",
+      "immunityWinners": "Mike"
     },
     {
       "number": 13,
@@ -439,6 +441,15 @@
       "placementText": "13th voted out 6th jury member",
       "juryMember": true,
       "episode": 11
+    },
+    {
+      "order": 16,
+      "contestantSlug": "thien-an-nguyen",
+      "day": 23,
+      "kind": "voted-out",
+      "placementText": "14th voted out 7th jury member",
+      "juryMember": true,
+      "episode": 12
     }
   ],
   "milestones": {
@@ -450,10 +461,10 @@
       "maggie-nestor",
       "carter-krull",
       "cristian-chavez",
+      "thien-an-nguyen",
       "sharonda-cox",
       "jelly-loblack",
       "eric-macksoud",
-      "thien-an-nguyen",
       "mike-pinsky",
       "devin-way"
     ],
@@ -473,7 +484,8 @@
       "lewis-kelly": 10,
       "maggie-nestor": 9,
       "carter-krull": 8,
-      "cristian-chavez": 7
+      "cristian-chavez": 7,
+      "thien-an-nguyen": 6
     },
     "mergeEpisode": 7
   },
@@ -969,7 +981,7 @@
     },
     "eric-macksoud": {
       "challengeWins": 6,
-      "votesAgainst": 8,
+      "votesAgainst": 10,
       "birthdate": "1991-10-05",
       "threeWords": [
         "animated",
@@ -1031,7 +1043,7 @@
       ]
     },
     "jelly-loblack": {
-      "challengeWins": 3,
+      "challengeWins": 4,
       "votesAgainst": 9,
       "birthdate": "1996-08-12",
       "threeWords": [
@@ -1401,7 +1413,7 @@
       ]
     },
     "mike-pinsky": {
-      "challengeWins": 9,
+      "challengeWins": 10,
       "votesAgainst": 1,
       "birthdate": "1993-05-10",
       "threeWords": [
@@ -1707,7 +1719,8 @@
     },
     "thien-an-nguyen": {
       "challengeWins": 7,
-      "votesAgainst": 4,
+      "votesAgainst": 8,
+      "daysLasted": "23/26",
       "birthdate": "2001-08-22",
       "threeWords": [
         "quick-witted",
@@ -1919,6 +1932,14 @@
         "voters": [],
         "tally": "4–2",
         "votedFor": "devin-way"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "eric-macksoud"
       }
     ],
     "eric-macksoud": [
@@ -2074,6 +2095,17 @@
         "voters": [],
         "tally": "4–2",
         "votedForText": "None"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 2,
+        "voters": [
+          "devin-way",
+          "thien-an-nguyen"
+        ],
+        "tally": "4–2",
+        "votedFor": "thien-an-nguyen"
       }
     ],
     "jelly-loblack": [
@@ -2216,6 +2248,14 @@
       {
         "episode": 11,
         "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "thien-an-nguyen"
+      },
+      {
+        "episode": 12,
+        "day": 23,
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2",
@@ -2363,6 +2403,14 @@
         "voters": [],
         "tally": "4–2",
         "votedFor": "cristian-chavez"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "thien-an-nguyen"
       }
     ],
     "sharonda-cox": [
@@ -2508,6 +2556,14 @@
         "voters": [],
         "tally": "4–2",
         "votedFor": "cristian-chavez"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2",
+        "votedFor": "thien-an-nguyen"
       }
     ],
     "thien-an-nguyen": [
@@ -2656,6 +2712,19 @@
         "voters": [],
         "tally": "4–2",
         "votedFor": "cristian-chavez"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 4,
+        "voters": [
+          "eric-macksoud",
+          "jelly-loblack",
+          "mike-pinsky",
+          "sharonda-cox"
+        ],
+        "tally": "4–2",
+        "votedFor": "eric-macksoud"
       }
     ],
     "cristian-chavez": [
@@ -2810,6 +2879,13 @@
         "voters": [],
         "tally": "4–2",
         "votedFor": "thien-an-nguyen"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "carter-krull": [
@@ -2952,6 +3028,13 @@
       {
         "episode": 11,
         "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
@@ -3098,6 +3181,13 @@
       {
         "episode": 11,
         "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
@@ -3261,6 +3351,13 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "danny-kilby": [
@@ -3411,6 +3508,13 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "kristin-flickinger": [
@@ -3545,6 +3649,13 @@
       {
         "episode": 11,
         "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
@@ -3695,6 +3806,13 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "ori-jean-charles": [
@@ -3833,6 +3951,13 @@
       {
         "episode": 11,
         "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
@@ -3989,6 +4114,13 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "alexis-levine": [
@@ -4129,6 +4261,13 @@
       {
         "episode": 11,
         "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
@@ -4277,6 +4416,13 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "patt-cannaday": [
@@ -4420,6 +4566,13 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "rob-antonson": [
@@ -4553,6 +4706,13 @@
       {
         "episode": 11,
         "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
@@ -4698,6 +4858,13 @@
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
       }
     ],
     "aaliyah-puglia": [
@@ -4837,6 +5004,13 @@
       {
         "episode": 11,
         "day": 21,
+        "votesAgainst": 0,
+        "voters": [],
+        "tally": "4–2"
+      },
+      {
+        "episode": 12,
+        "day": 23,
         "votesAgainst": 0,
         "voters": [],
         "tally": "4–2"

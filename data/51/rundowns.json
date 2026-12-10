@@ -525,5 +525,49 @@
     "generatedAt": "2026-12-06T21:01:21.093Z",
     "model": "claude-opus-5",
     "sourceHash": "10f30770d545"
+  },
+  "12": {
+    "key": "12",
+    "episode": 12,
+    "eliminations": 16,
+    "headline": "Five remain, two drafts alive, one lead hanging by a thread",
+    "overview": "Twelve episodes in, this draft has split into the haves and the have-nots. Tim sits on top at 66 points, but he banked a +3 while losing Thien An and has just one of four still in — 17 on the table. Tami, at 60 with a +6 swing, has three of five breathing and 31 points waiting; she wins 21 of 30 scenarios. Austin's 45 is respectable with Eric alive, but the math says eliminated from contention. Kylie (35) and Taylor (31) both posted +0 with zero castaways left. The lead is real. The cushion is not.",
+    "lines": [
+      {
+        "drafterId": "tim",
+        "text": "Barnyard and Broadway leads at 66 with the best draft GPA at 2.75, but losing Thien An leaves only Devin standing — and Tim's 9-of-30 path basically reads 'Devin wins or bust.'"
+      },
+      {
+        "drafterId": "tami",
+        "text": "The Tovuto Brain Trust is six points back with Jelly, Mike and Sharonda all still in, 31 on the table, and 21 of 30 scenarios in her pocket — and that leftover pick #21, Sharonda, is still the steal of the entire draft."
+      },
+      {
+        "drafterId": "austin",
+        "text": "Farmhands and Feelings added +2 and still has Eric with 17 on the table, but Carter's exit closed the door — mathematically eliminated from contention with a 2.0 draft GPA."
+      },
+      {
+        "drafterId": "kylie",
+        "text": "Chaos and Counsel got the points out of Cristian and Kilby, but drafting Aaliyah third and watching her go first is a weight 35 points can't lift — zero on the table now."
+      },
+      {
+        "drafterId": "taylor",
+        "text": "Crisis, Chaos & Clotheslines ends the week at 31 with a 1.25 draft GPA, 0 of 4 still in, and 0 of 30 scenarios — Brady at #19 for 11 points was the one real bargain."
+      }
+    ],
+    "awards": [
+      {
+        "label": "Draft of the week",
+        "drafterId": "tami",
+        "text": "A +6 week with three castaways alive, an immunity from Mike, and 21 of 30 finale scenarios — that's how you close."
+      },
+      {
+        "label": "Ouch of the week",
+        "drafterId": "tim",
+        "text": "Still first at 66, but Thien An's torch snuffed trimmed Tim's roster to Devin alone — the lead has never felt thinner."
+      }
+    ],
+    "generatedAt": "2026-12-10T03:51:45.794Z",
+    "model": "claude-opus-5",
+    "sourceHash": "417acd333137"
   }
 }
