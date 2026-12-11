@@ -1297,6 +1297,24 @@
         "Austin: 3rd → 3rd, 44 → 45 pts"
       ],
       "episode": 12
+    },
+    {
+      "id": "2026-12-11T06:18:20.263Z",
+      "at": "2026-12-11T06:18:20.263Z",
+      "source": "pipeline",
+      "summary": "4 castaways' wiki entries got touched up. Claude rewrote 4 castaway profiles and 1 team summary refreshed.",
+      "details": [
+        "Bio updated for Cristian",
+        "Trivia updated for Jelly",
+        "Bio updated for Lewis",
+        "Bio updated for Thien An",
+        "Profile rewritten for Cristian",
+        "Profile rewritten for Jelly",
+        "Profile rewritten for Lewis",
+        "Profile rewritten for Thien An",
+        "Team summary refreshed for Tami"
+      ],
+      "episode": 12
     }
   ],
   "state": {
@@ -1555,6 +1573,7 @@
       },
       "cristian-chavez": {
         "birthdate": "2000-05-10",
+        "bio": "fafd4165555e",
         "threeWords": "6a473d14090b",
         "trivia": "bf39cb468039",
         "qa": "591587a9d2b0",
@@ -1589,7 +1608,7 @@
       "jelly-loblack": {
         "birthdate": "1996-08-12",
         "threeWords": "e08dfee01ec3",
-        "trivia": "b7beb06f45cd",
+        "trivia": "1c2c8fef2f00",
         "qa": "c58c1f6b825f",
         "photos": 1,
         "alliances": 0
@@ -1613,7 +1632,7 @@
       },
       "lewis-kelly": {
         "birthdate": "1997-10-03",
-        "bio": "5f82cfc96a04",
+        "bio": "7689da3a114c",
         "threeWords": "979a3cd4c89a",
         "trivia": "1546b3c4e1d9",
         "qa": "fb7b2a2af3f6",
@@ -1680,6 +1699,7 @@
       },
       "thien-an-nguyen": {
         "birthdate": "2001-08-22",
+        "bio": "8738faca7753",
         "threeWords": "16c3d4ac71fc",
         "trivia": "2d0ed7f85302",
         "qa": "d793cb763812",
@@ -1707,14 +1727,14 @@
       "ana-sani": "7071af320a76",
       "brady-booker": "68da5ea74d01",
       "carter-krull": "e46e2ff50c71",
-      "cristian-chavez": "2c91d310c996",
+      "cristian-chavez": "c46a10d6b3c9",
       "danny-kilby": "b42ca527c7fb",
       "devin-way": "c72c49167687",
       "eric-macksoud": "5a73e38a101c",
-      "jelly-loblack": "d287fc5ca5c2",
+      "jelly-loblack": "f0d225342333",
       "jenna-doore": "583c76795c19",
       "kristin-flickinger": "4c5709cbe759",
-      "lewis-kelly": "73f0da62e84c",
+      "lewis-kelly": "53575bcc9ab5",
       "linnea-capobianco": "5494357bebc1",
       "maggie-nestor": "b5d0f82a2775",
       "mike-pinsky": "3a8c4f0e1adc",
@@ -1722,12 +1742,12 @@
       "patt-cannaday": "e0ca8ff270e1",
       "rob-antonson": "c4f687c69af9",
       "sharonda-cox": "55e8cc49e2be",
-      "thien-an-nguyen": "91ee5e518c09"
+      "thien-an-nguyen": "f771bf6a9116"
     },
     "teams": {
       "austin": "0a4e52d19ee9",
       "kylie": "e25a7d90bfee",
-      "tami": "d29553f4aec5",
+      "tami": "21a0bec40cb9",
       "taylor": "4d14fa9d00c9",
       "tim": "b9ff31abb9a1"
     },
@@ -1840,6 +1860,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-10T23:44:09.321Z",
-  "quietChecks": 3
+  "lastCheckedAt": "2026-12-11T06:18:20.263Z",
+  "quietChecks": 0
 }

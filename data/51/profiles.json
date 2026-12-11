@@ -66,16 +66,16 @@
   },
   "cristian-chavez": {
     "slug": "cristian-chavez",
-    "summary": "Cristian is a 26-year-old head of HR from Salt Lake City who calls himself fun, chaotic and loud. He grew up running backyard Survivor challenges with his dad, earned a master's degree at 21, and is now a dad himself. He loves competition and wants to be pushed past his breaking point.",
+    "summary": "Cristian is a 26-year-old HR head from Salt Lake City who calls himself fun, chaotic, and loud. He's a dad who loves competition, baking, philosophy, and feeding ducks, and he grew up running backyard challenges his father built for him. Warm with everyone, cutthroat when he decides he needs to be.",
     "bullets": [
-      "Bakes, studies philosophy, and feeds ducks in his free time",
-      "Wants to play like a mix of Tai, Cirie, Tony and Carolyn",
-      "First player to use a Shot in the Dark to save someone else",
-      "Credits his mom as his biggest inspiration; strongly dislikes worms"
+      "Earned his master's degree at 21, the accomplishment he's proudest of",
+      "Played his Shot in the Dark successfully and saved another player with it",
+      "Talked Carter out of his Hidden Immunity Idol, then was blindsided in 7th holding one",
+      "Strong aversion to worms; can't stand logical inconsistencies"
     ],
-    "generatedAt": "2026-11-12T20:33:39.448Z",
+    "generatedAt": "2026-12-11T06:17:47.799Z",
     "model": "claude-opus-5",
-    "sourceHash": "8f8677dace9f"
+    "sourceHash": "e82fca74a053"
   },
   "danny-kilby": {
     "slug": "danny-kilby",
@@ -118,16 +118,16 @@
   },
   "jelly-loblack": {
     "slug": "jelly-loblack",
-    "summary": "Angelica \"Jelly\" Loblack is a 29-year-old sociology professor who grew up watching Survivor with family and turned those questions into a career. She earned her PhD before 30 and sees her training in observation and analysis as her sharpest tool. Curious, warm, and ready to debate anything.",
+    "summary": "Jelly is a 29-year-old sociology professor who grew up watching Survivor with family and found her career in its questions. Curious and passionate, she treats the game as the social experiment she's trained to study. She values transparency, creative risk-taking, and a little sarcastic humor.",
     "bullets": [
-      "Afro-Caribbean and Choctaw descent, from Garland, TX, now living in Bloomington, IN",
+      "Earned her sociology PhD before turning 30",
+      "Of Afro-Caribbean and Choctaw descent, from Garland, Texas",
       "Won most comedic mascot at mascot camp as Webber the Bear",
-      "Her grandma — queer trailblazer and two-time breast cancer survivor — is her biggest inspiration",
-      "Pet peeves: bragging, black-and-white thinking, and loud eaters"
+      "Inspired by her grandma, a two-time breast cancer survivor who leads with love"
     ],
-    "generatedAt": "2026-09-27T17:22:28.533Z",
+    "generatedAt": "2026-12-11T06:17:43.853Z",
     "model": "claude-opus-5",
-    "sourceHash": "e73ff4dd4a9c"
+    "sourceHash": "cb549376a834"
   },
   "jenna-doore": {
     "slug": "jenna-doore",
@@ -157,16 +157,16 @@
   },
   "lewis-kelly": {
     "slug": "lewis-kelly",
-    "summary": "Lewis is a 28-year-old farmer from Dublin who now lives in Puerto Rico with his wife, Andrea, in a school bus they renovated together. Cheeky, devilish, and charming, he plays Survivor as a brand new American citizen chasing an opportunity he didn't want to waste. He likes chaos, loyalty, and a good bluff.",
+    "summary": "Lewis is a farmer from Dublin who now lives in Puerto Rico with his wife Andrea in a renovated school bus. Cheeky, devilish, and charming, he applied after becoming a US citizen because he figures you miss every shot you don't take. He lists lying among his hobbies and plays for chaos and fun.",
     "bullets": [
       "First Irish castaway ever to play Survivor",
-      "Volunteered for Exile Island, then became the swing vote that blindsided Patt",
-      "Says a trip to North Korea prepared him for isolation and uncertainty",
+      "Volunteered for Exile Island, then joined Toka and swung a blindside",
+      "Calls his wife Andrea his biggest inspiration and the reason he'd do well",
       "Called \"fire\" on the Million-Dollar Coin Flip; it landed water, 10th place"
     ],
-    "generatedAt": "2026-11-21T19:52:48.774Z",
+    "generatedAt": "2026-12-11T06:17:51.728Z",
     "model": "claude-opus-5",
-    "sourceHash": "2b5e49975e97"
+    "sourceHash": "af39a51f7cfc"
   },
   "linnea-capobianco": {
     "slug": "linnea-capobianco",
@@ -261,15 +261,15 @@
   },
   "thien-an-nguyen": {
     "slug": "thien-an-nguyen",
-    "summary": "An Nguyen, who goes by Thien An, is a 24-year-old medical student from Fort Worth and the youngest castaway of Survivor 51. Quick-witted and warm, he's drawn to the raw, authentic side of the game — new friends and the outdoors. His parents are his rocks, and fairness matters deeply to him.",
+    "summary": "A 24-year-old medical student from Fort Worth, Thien An is quick-witted, empathetic, and happiest making new friends outdoors. She came in wanting real connection and honest people, and she built it — strong bonds on Toka, a blindside she orchestrated, and a jury full of friends. Resilient, strategic, and warm all at once.",
     "bullets": [
-      "Former Boy Scout with early outdoor and survival skills",
-      "Back-to-back all-around intramural champion",
-      "Runs marathons on a whim, makes insultingly low Catan trades",
-      "Hopes to play like Kenzie: social, heartfelt, still strategic"
+      "Youngest castaway of Survivor 51, finishing 6th",
+      "Grew up in Boy Scouts, where she picked up survival skills early",
+      "Back-to-back all-around intramural champ; runs marathons on a whim",
+      "Pet peeves: unfairness, fake people, and confusing \"your\" with \"you're\""
     ],
-    "generatedAt": "2026-09-27T17:22:24.790Z",
+    "generatedAt": "2026-12-11T06:17:39.220Z",
     "model": "claude-opus-5",
-    "sourceHash": "c4f6eabfc09a"
+    "sourceHash": "e5bf3855cdee"
   }
 }
