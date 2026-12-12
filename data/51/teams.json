@@ -1,47 +1,47 @@
 {
   "austin": {
     "drafterId": "austin",
-    "nickname": "Farmhands and Feelings",
-    "summary": "Austin, drafting 5th and landing Eric at pick #16 — the number one scorer in this whole game at 19 pts — that's the steal of the draft, plain and simple. Carter backed him up with 16 pts and an A. But Linnea and Jenna went out in Ep 4 and Ep 5 for 4 pts and 6 pts, and that hole is deep. You sit rank 3 of 5 with 45 counted points, eliminated from contention, the leader at 66.",
+    "nickname": "Cattle, Camera & Counselor",
+    "summary": "Austin, drafting fifth means you pick last and wait longest — and you turned that wait into Eric at #16, who ranks 7. That's the steal of the draft. But Linnea and Jenna went early in the season, Carter's jury run ended in Ep 11, and your draft GPA of 2 tells the story. You sit rank 3 of 5 with 42 counted points, eliminated from contention with 17 points still on the table and the leader at 66. Pride's still available.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Eric, your last man standing, is ranked 1 of 21 with 19 pts — a mental health counselor reading the room better than anyone out there."
+        "text": "Carter Krull — the livestock farmer who made the jury in Ep 10 — banked 16 pts and a grade A, tied at rank 7 of 21 with your other ace, Eric."
       },
       {
         "label": "Cause for concern",
-        "text": "Jenna at pick #6 ranks 17 of 21 with 4 pts, gone 4th in Ep 4, and that reach helped drag your draft GPA down to 2."
+        "text": "Jenna at pick #6 is the reach that stings: 4 pts, rank 17 of 21, grade F, gone 4th in Ep 4 — and Linnea's 6 pts at pick #5 didn't soften the blow."
       },
       {
         "label": "Watch for",
-        "text": "There are 17 points still on the table and Eric's the one who can chase them — ride that run after your +8 in Ep 3 and that quiet +1 in Ep 11."
+        "text": "Eric is your last torch burning — 1 of 4 still in the game, 17 points still on the table, and every one of them runs through that mental health counselor from Rhode Island."
       }
     ],
-    "generatedAt": "2026-12-10T03:51:30.046Z",
+    "generatedAt": "2026-12-12T06:16:42.143Z",
     "model": "claude-opus-5",
-    "sourceHash": "0feeac9f70e5"
+    "sourceHash": "27bcb5ac5be6"
   },
   "kylie": {
     "drafterId": "kylie",
-    "nickname": "Chaos and Counsel",
-    "summary": "Kylie, you drafted third, swung big, and the island swung back. Four torches snuffed, 0 of 4 still in the game, 35 counted points, rank 4 of 5 while the leader sits at 66 — that's eliminated from contention with 0 points still on the table, and a 1.75 draft GPA to live with. But Ep 7 gave you +8, Kilby at pick #18 was a genuine steal, and your crew went down loud. Head high.",
+    "nickname": "Chaos, Table For Four",
+    "summary": "Kylie, you drafted third and the torch snuffer found you immediately — Aaliyah went home first, and First Blood is stamped on your record forever. Four picks, four snuffed torches, zero still in the game: 35 counted points, rank 4 of 5, nothing left on the table, and the leader sitting pretty on 66. But Kilby at pick #18 was flat-out larceny, and Ep 7 handed you your best haul at +8. You drafted chaos, and chaos delivered.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Cristian Chavez was your engine — 17 pts, rank 7 of 21, a grade C that felt like a lot more, lasting all the way to 13th voted out and the 6th jury seat."
+        "text": "Cristian Chavez was your engine — 17 pts, rank 6 of 21, a grade B, and he hung on all the way to 13th voted out as the 6th jury member."
       },
       {
         "label": "Cause for concern",
-        "text": "Aaliyah Puglia at pick #3 is the reach that defined your draft — 0 pts, rank 21 of 21, a grade F, and the First Blood badge that came with being the first castaway gone."
+        "text": "Aaliyah at pick #3 was the reach that stung the most, going out 1st in Ep 1 with 0 pts and a rank of 21 of 21 — and Ep 11 gave you a flat +0 to close things out."
       },
       {
         "label": "Watch for",
-        "text": "Kilby's fingerprints on the back half — he's sitting on that jury as the 1st and 2nd jury members from Ep 8, and a game designer watching the endgame is must-see television."
+        "text": "With the Torch Collector badge in hand and a 2 draft GPA on the board, watch how Kilby's steal-of-the-draft value at pick #18 reshapes the way you attack the back half of the next snake order."
       }
     ],
-    "generatedAt": "2026-12-10T03:51:11.001Z",
+    "generatedAt": "2026-12-12T06:16:23.539Z",
     "model": "claude-opus-5",
-    "sourceHash": "4a99687e4c30"
+    "sourceHash": "7f94540215b2"
   },
   "tami": {
     "drafterId": "tami",
@@ -89,24 +89,24 @@
   },
   "tim": {
     "drafterId": "tim",
-    "nickname": "Barnyard and Broadway",
-    "summary": "Tim, you drafted fourth and you've led wire-to-wire — 66 counted points, rank 1 of 5, and a leader board where the leader is you. Every single name on this roster made the merge, three of them are sitting on that jury, and Devin at pick #14 is the steal of the draft at rank 1 overall. Ep 7 gave you +16. With 17 points still on the table, you're very much in contention.",
+    "nickname": "The Tovuto Farm Crew",
+    "summary": "Tim, you drafted the whole bunch off one tribe and somehow turned that into first place — 66 counted points, every castaway made the merge, and you've led or co-led after every single elimination. Wire-to-Wire is no accident. Three of yours are sitting on the jury, which tells you they got deep and got respected. Devin at pick #14 ranking 1 of 21 is highway robbery. One left standing, 17 points still on the table. Hold on.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Devin Way, your 14th pick, is ranked 1 of 21 with 19 pts, still in the game, and still living the motto — Ways Always Win."
+        "text": "Devin Way — your steal at pick #14 — leads the entire draft pool with 19 pts and rank 1 of 21, and he's your last man in the game."
       },
       {
         "label": "Cause for concern",
-        "text": "Lewis Kelly at pick #4 is your reach, finishing rank 10 of 21 with 14 pts and a grade D, and Ep 12 only brought you +1."
+        "text": "Lewis Kelly was your pick #4 and finished rank 10 of 21 with 14 pts and a grade D, the reach that keeps your Draft GPA sitting at 2.75."
       },
       {
         "label": "Watch for",
-        "text": "You're down to 1 of 4 still in the game, so every point from here runs through Devin with 17 points still on the table."
+        "text": "After a +16 in Ep 7 and just +1 in Ep 12, the question is whether your 1 remaining castaway can squeeze value out of the 17 points still on the table."
       }
     ],
-    "generatedAt": "2026-12-10T03:51:21.585Z",
+    "generatedAt": "2026-12-12T06:16:30.742Z",
     "model": "claude-opus-5",
-    "sourceHash": "5dade051bf92"
+    "sourceHash": "a44c3b8dbe64"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T06:17:31.029Z",
+  "syncedAt": "2026-12-12T06:15:53.347Z",
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Survivor_51",
     "survivorWiki": "https://survivor.fandom.com/wiki/Survivor_51"
@@ -161,16 +161,6 @@
       "history": [
         "Toka",
         "Savu",
-        "Tovuto"
-      ],
-      "merged": "Tovuto"
-    },
-    "eric-macksoud": {
-      "original": "Savu",
-      "current": "Tovuto",
-      "history": [
-        "Savu",
-        "Dina",
         "Tovuto"
       ],
       "merged": "Tovuto"
@@ -464,7 +454,6 @@
       "thien-an-nguyen",
       "sharonda-cox",
       "jelly-loblack",
-      "eric-macksoud",
       "mike-pinsky",
       "devin-way"
     ],
@@ -906,7 +895,7 @@
       "trivia": [
         "Before appearing on Survivor, Kilby competed on the second real-life season of Sequester. He finished in 18th place.",
         "Kilby and Kristin Flickinger are the fifth and sixth castaways to be eliminated by a single vote, excluding 1-0 votes at a three-person Day 38 Tribal Council. They follow Lauren Rimmer in Survivor 35, Sandra Diaz-Twine in Survivor 40, Maddy Pomilla in Survivor 44, and Emily Flippen in Survivor 45.",
-        "Kilby is currently the only male castaway to achieve this feat."
+        "Kilby is the first man to achieve this feat."
       ],
       "pageUrl": "https://survivor.fandom.com/wiki/Danny_Kilby",
       "photos": [
@@ -1291,7 +1280,7 @@
       "votesAgainst": 12,
       "daysLasted": "10/26",
       "birthdate": "2000-04-29",
-      "bio": "Linnea formed strong social connections with Alexis Levine and Sharonda Cox on Savu and established herself within the tribe's majority alliance. Following the tribe swap, Linnea joined Dina, where she held a 4–2 numerical advantage alongside her original Savu tribemates. Confident in her alliance's control, Linnea targeted Lewis Kelly, unaware that Maggie Nestor had given Lewis and Danny Kilby an Extra Vote each to protect them and target the former instead. The resulting 4–4 tie remained deadlocked after the revote, with Kilby refusing to turn against his ally Lewis. Faced with the possibility of drawing rocks, Linnea's allies ultimately agreed to sacrifice her to avoid risking their own elimination, sending her home in a 15th-place finish.",
+      "bio": "Linnea formed strong social connections on Savu and established herself within the tribe's majority alliance. Following the tribe swap, Linnea joined Dina, where she held a 4–2 numerical advantage alongside her original Savu tribemates. Confident in her alliance's control, Linnea targeted Lewis Kelly, unaware that Maggie Nestor had given Lewis and Danny Kilby an Extra Vote each to protect them and target the former instead. The resulting 4–4 tie remained deadlocked after the revote, with Kilby refusing to turn against his ally Lewis. Faced with the possibility of drawing rocks, Linnea's allies ultimately agreed to sacrifice her to avoid risking their own elimination, sending her home in a 15th-place finish.",
       "threeWords": [
         "rational",
         "outgoing",
@@ -1357,7 +1346,7 @@
       "challengeWins": 6,
       "votesAgainst": 7,
       "daysLasted": "18/26",
-      "bio": "A member of Toka, Maggie indirectly contributed to the early elimination of Linnea Capobianco after giving extra votes to her allies Danny Kilby and Lewis Kelly. After the merge, Maggie remained a steadfast member of the Salt Alliance. However, after targeting Devin Way, Sharonda Cox was successfully able to turn Maggie's alliance against her, blindsiding her in 9th place.",
+      "bio": "A member of Toka, Maggie indirectly contributed to the early elimination of Linnea Capobianco after giving extra votes to her allies Danny Kilby and Lewis Kelly. After the merge, Maggie remained a steadfast member of the Salt Alliance. However, after targeting Devin Way for trying to deceive her with a fake Hidden Immunity Idol, Sharonda Cox was successfully able to turn Maggie's alliance against her, blindsiding her in 9th place.",
       "threeWords": [
         "joyful",
         "intentional",
@@ -5021,6 +5010,7 @@
     ]
   },
   "warnings": [
+    "Wikipedia: unmatched contestant name \"Aric Macksoud\"",
     "No episode found for elimination of kristin-flickinger"
   ]
 }

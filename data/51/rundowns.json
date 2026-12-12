@@ -530,44 +530,44 @@
     "key": "12",
     "episode": 12,
     "eliminations": 16,
-    "headline": "Five remain, two drafts alive, one lead hanging by a thread",
-    "overview": "Twelve episodes in, this draft has split into the haves and the have-nots. Tim sits on top at 66 points, but he banked a +3 while losing Thien An and has just one of four still in — 17 on the table. Tami, at 60 with a +6 swing, has three of five breathing and 31 points waiting; she wins 21 of 30 scenarios. Austin's 45 is respectable with Eric alive, but the math says eliminated from contention. Kylie (35) and Taylor (31) both posted +0 with zero castaways left. The lead is real. The cushion is not.",
+    "headline": "Five left, two drafts alive, one Tovuto trio looming",
+    "overview": "Family, the endgame is here and the gap is real. Tim still leads at 66 points, but he lost Thien An this week and he's down to Devin — one of four still in, 17 on the table. Tami sits at 60 with three of five alive, 31 on the table, and 21 of 30 scenarios in her pocket. Austin's 42 and Kylie's 35 and Taylor's 31 are all eliminated from contention, with Kylie and Taylor posting a flat +0 and zero on the table. Two drafts breathing, three drafts spectating. That's the state of this draft.",
     "lines": [
       {
         "drafterId": "tim",
-        "text": "Barnyard and Broadway leads at 66 with the best draft GPA at 2.75, but losing Thien An leaves only Devin standing — and Tim's 9-of-30 path basically reads 'Devin wins or bust.'"
+        "text": "Still number one at 66 with Merge Machine, Wire-to-Wire and Jury Duty on the wall, but losing Thien An leaves Devin as the whole ballgame — 9 of 30 scenarios, clinch if Devin wins."
       },
       {
         "drafterId": "tami",
-        "text": "The Tovuto Brain Trust is six points back with Jelly, Mike and Sharonda all still in, 31 on the table, and 21 of 30 scenarios in her pocket — and that leftover pick #21, Sharonda, is still the steal of the entire draft."
+        "text": "Sixty points, +6 this week, three of five still in, and that #21 leftover Sharonda steal turning into a rank-1 haul — the Tovuto Trifecta has 31 on the table and 21 of 30 scenarios."
       },
       {
         "drafterId": "austin",
-        "text": "Farmhands and Feelings added +2 and still has Eric with 17 on the table, but Carter's exit closed the door — mathematically eliminated from contention with a 2.0 draft GPA."
+        "text": "Forty-two points and 17 still on the table through Eric, but the math says eliminated from contention — those early exits from Jenna and Linnea at 4 and 6 points were too heavy to carry."
       },
       {
         "drafterId": "kylie",
-        "text": "Chaos and Counsel got the points out of Cristian and Kilby, but drafting Aaliyah third and watching her go first is a weight 35 points can't lift — zero on the table now."
+        "text": "First Blood and Torch Collector badges are nice souvenirs, but zero of four still in and 0 on the table means Chaos, Table For Four is officially eating alone."
       },
       {
         "drafterId": "taylor",
-        "text": "Crisis, Chaos & Clotheslines ends the week at 31 with a 1.25 draft GPA, 0 of 4 still in, and 0 of 30 scenarios — Brady at #19 for 11 points was the one real bargain."
+        "text": "A 1.25 draft GPA, 31 points, zero still in, zero on the table — Crisis, Chaos & Clotheslines got all three and none of the comeback."
       }
     ],
     "awards": [
       {
         "label": "Draft of the week",
         "drafterId": "tami",
-        "text": "A +6 week with three castaways alive, an immunity from Mike, and 21 of 30 finale scenarios — that's how you close."
+        "text": "Plus-six, Mike wearing immunity, Jelly on reward with Sharonda — Tami's whole top three ate while everybody else sat at camp."
       },
       {
         "label": "Ouch of the week",
         "drafterId": "tim",
-        "text": "Still first at 66, but Thien An's torch snuffed trimmed Tim's roster to Devin alone — the lead has never felt thinner."
+        "text": "Thien An's torch snuffed as the 14th out and 7th juror leaves the leader with exactly one name left to carry 66 points home."
       }
     ],
-    "generatedAt": "2026-12-10T03:51:45.794Z",
+    "generatedAt": "2026-12-12T06:16:55.897Z",
     "model": "claude-opus-5",
-    "sourceHash": "417acd333137"
+    "sourceHash": "2f642b6af9b7"
   }
 }

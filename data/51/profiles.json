@@ -79,16 +79,16 @@
   },
   "danny-kilby": {
     "slug": "danny-kilby",
-    "summary": "Kilby is a 30-year-old game designer from Mount Forest, Ontario, who calls himself wacky, chaotic and playful. A lifelong Survivor fan, he met his girlfriend and most of his best friends through the show's fan community. He leads with warmth and big swings, and wants to hear someone's real laugh before trusting them.",
+    "summary": "Kilby is a 30-year-old game designer from Mount Forest, Ontario, who calls himself wacky, chaotic and playful. A lifelong Survivor fan, he met his girlfriend and most of his best friends through the show's fan community. He leads with warmth and big, bold ideas, and says he wants to know someone's real laugh before trusting them.",
     "bullets": [
-      "First in his family to finish high school and go to university",
-      "Forced a 4–4 deadlock on Dina rather than turn on ally Lewis",
-      "Hobbies include improv, karaoke, Lego, dodgeball and Blood on the Clocktower",
-      "Eliminated 11th by a single vote, alongside Kristin Flickinger"
+      "First in his family to finish high school and university, with straight A's",
+      "Proudest of his mom, a teen mom who earned her own degree after his",
+      "Used an Extra Vote to force a 4-4 deadlock rather than betray ally Lewis",
+      "Hobbies include improv, karaoke, Lego, WWE events and Blood on the Clocktower"
     ],
-    "generatedAt": "2026-11-18T21:00:30.995Z",
+    "generatedAt": "2026-12-12T06:16:01.375Z",
     "model": "claude-opus-5",
-    "sourceHash": "01042d221d21"
+    "sourceHash": "fde5c4b8c78a"
   },
   "devin-way": {
     "slug": "devin-way",
@@ -170,29 +170,29 @@
   },
   "linnea-capobianco": {
     "slug": "linnea-capobianco",
-    "summary": "Linnea is a 25-year-old entrepreneur from Kearny, New Jersey, who runs her own business in NYC. She describes herself as rational, outgoing and optimistic, and credits her years studying and working in Washington, D.C. for teaching her how to build relationships across differences. She values friendship and calm heads over paranoia.",
+    "summary": "Linnea is a 25-year-old entrepreneur from Kearny, New Jersey, who runs her own business in New York City. She calls herself rational, outgoing and optimistic, and she says yes to anything uncomfortable in the name of growing. Her game ran on relationships: friendly, persuasive, and never the loudest leader in the room.",
     "bullets": [
-      "Owns a business in New York City, her proudest accomplishment",
-      "Shoots street photography, does Lagree, and goes to jazz shows",
+      "Studied and worked in D.C., where networking is survival",
+      "Shoots street photography and goes to jazz shows",
       "Gets uncontrollable laughing attacks at the worst possible moments",
-      "Inspired by war photographer Lynsey Addario, a voice for the voiceless"
+      "First castaway with two Extra Votes played against her at once"
     ],
-    "generatedAt": "2026-11-18T21:00:34.362Z",
+    "generatedAt": "2026-12-12T06:16:04.724Z",
     "model": "claude-opus-5",
-    "sourceHash": "8a24d84c4702"
+    "sourceHash": "683451984dd2"
   },
   "maggie-nestor": {
     "slug": "maggie-nestor",
-    "summary": "Maggie is a 40-year-old farmer from West Virginia who has waited 25 years for this chance. She calls herself joyful, intentional, and redneck, and she's happiest outdoors, with her husband, three kids, and faith at the center. On Toka, she played generously, handing out extra votes to her allies.",
+    "summary": "Maggie is a 40-year-old West Virginia farmer who waited 25 years for this shot, having fallen for Survivor at 15. She describes herself as joyful, intentional, and redneck, and she's proudest of the life she and her husband built with their three kids.",
     "bullets": [
-      "First Survivor castaway living in West Virginia during filming",
-      "First to hold two Extra Votes and give both away at once",
-      "Hobbies include pole vaulting, hunting, guitar, and teaching",
-      "Blindsided in 9th after Sharonda turned her alliance against her"
+      "First castaway to live in West Virginia during filming",
+      "First player to hold two Extra Votes at once — and gave both away",
+      "Hobbies run from pole vaulting and hunting to guitar and cooking",
+      "Loyal Salt Alliance member, blindsided in 9th place"
     ],
-    "generatedAt": "2026-12-03T15:25:03.711Z",
+    "generatedAt": "2026-12-12T06:16:08.048Z",
     "model": "claude-opus-5",
-    "sourceHash": "706783a55cb1"
+    "sourceHash": "6fcad4b84109"
   },
   "mike-pinsky": {
     "slug": "mike-pinsky",

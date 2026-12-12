@@ -1315,6 +1315,27 @@
         "Team summary refreshed for Tami"
       ],
       "episode": 12
+    },
+    {
+      "id": "2026-12-12T06:16:56.654Z",
+      "at": "2026-12-12T06:16:56.654Z",
+      "source": "pipeline",
+      "summary": "3 castaways' wiki entries got touched up. ⚠ Wikipedia: unmatched contestant name \"Aric Macksoud\".",
+      "details": [
+        "Trivia updated for Kilby",
+        "Bio updated for Linnea",
+        "Bio updated for Maggie",
+        "Profile rewritten for Kilby",
+        "Profile rewritten for Linnea",
+        "Profile rewritten for Maggie",
+        "Team summary refreshed for Austin",
+        "Team summary refreshed for Kylie",
+        "Team summary refreshed for Tim",
+        "State of the Draft rewritten (Ep 12)",
+        "⚠ Wikipedia: unmatched contestant name \"Aric Macksoud\""
+      ],
+      "episode": 12,
+      "trouble": true
     }
   ],
   "state": {
@@ -1491,7 +1512,6 @@
       "cristian-chavez",
       "danny-kilby",
       "devin-way",
-      "eric-macksoud",
       "jelly-loblack",
       "kristin-flickinger",
       "lewis-kelly",
@@ -1521,7 +1541,6 @@
       "thien-an-nguyen": "Tovuto",
       "sharonda-cox": "Tovuto",
       "jelly-loblack": "Tovuto",
-      "eric-macksoud": "Tovuto",
       "mike-pinsky": "Tovuto",
       "devin-way": "Tovuto"
     },
@@ -1584,7 +1603,7 @@
         "birthdate": "1996-02-11",
         "bio": "c71b38ecb52a",
         "threeWords": "27f2b1fe35f8",
-        "trivia": "4103265b4dc8",
+        "trivia": "795f411527e0",
         "qa": "88dc55900c8d",
         "photos": 1,
         "alliances": 0
@@ -1641,7 +1660,7 @@
       },
       "linnea-capobianco": {
         "birthdate": "2000-04-29",
-        "bio": "b5df1763b7d0",
+        "bio": "26e230f06a05",
         "threeWords": "706e3fba831d",
         "trivia": "f776cefa01fe",
         "qa": "24ff43f2a518",
@@ -1649,7 +1668,7 @@
         "alliances": 0
       },
       "maggie-nestor": {
-        "bio": "25be4e302966",
+        "bio": "6313a7c5af0d",
         "threeWords": "af5b396d7e6f",
         "trivia": "1690114a5392",
         "qa": "604032ca6694",
@@ -1728,15 +1747,15 @@
       "brady-booker": "68da5ea74d01",
       "carter-krull": "e46e2ff50c71",
       "cristian-chavez": "c46a10d6b3c9",
-      "danny-kilby": "b42ca527c7fb",
+      "danny-kilby": "46f8cb9c43d8",
       "devin-way": "c72c49167687",
       "eric-macksoud": "5a73e38a101c",
       "jelly-loblack": "f0d225342333",
       "jenna-doore": "583c76795c19",
       "kristin-flickinger": "4c5709cbe759",
       "lewis-kelly": "53575bcc9ab5",
-      "linnea-capobianco": "5494357bebc1",
-      "maggie-nestor": "b5d0f82a2775",
+      "linnea-capobianco": "fbbd480c15bd",
+      "maggie-nestor": "59842484b9d2",
       "mike-pinsky": "3a8c4f0e1adc",
       "ori-jean-charles": "50fa16d8ea48",
       "patt-cannaday": "e0ca8ff270e1",
@@ -1745,11 +1764,11 @@
       "thien-an-nguyen": "f771bf6a9116"
     },
     "teams": {
-      "austin": "0a4e52d19ee9",
-      "kylie": "e25a7d90bfee",
+      "austin": "02d903fb1640",
+      "kylie": "4dcf6808f350",
       "tami": "21a0bec40cb9",
       "taylor": "4d14fa9d00c9",
-      "tim": "b9ff31abb9a1"
+      "tim": "f0004d79a55f"
     },
     "rundowns": {
       "0": "635052266722",
@@ -1764,7 +1783,7 @@
       "9": "bcdf930cdefa",
       "10": "2dd9c2aa5aa9",
       "11": "d2a5ec53d344",
-      "12": "8f838fd59d1a"
+      "12": "1379efe13989"
     },
     "events": [
       "extra-vote-brady-booker-advantage-found-3",
@@ -1800,7 +1819,8 @@
       "corrections": 1
     },
     "warnings": [
-      "No episode found for elimination of kristin-flickinger"
+      "No episode found for elimination of kristin-flickinger",
+      "Wikipedia: unmatched contestant name \"Aric Macksoud\""
     ],
     "standings": [
       {
@@ -1815,7 +1835,7 @@
       },
       {
         "drafterId": "austin",
-        "total": 45,
+        "total": 42,
         "rank": 3
       },
       {
@@ -1860,6 +1880,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-11T06:18:20.263Z",
+  "lastCheckedAt": "2026-12-12T06:16:56.654Z",
   "quietChecks": 0
 }
