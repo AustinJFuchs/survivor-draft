@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T06:15:53.347Z",
+  "syncedAt": "2026-12-13T04:58:21.416Z",
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Survivor_51",
     "survivorWiki": "https://survivor.fandom.com/wiki/Survivor_51"
@@ -165,6 +165,16 @@
       ],
       "merged": "Tovuto"
     },
+    "eric-macksoud": {
+      "original": "Savu",
+      "current": "Tovuto",
+      "history": [
+        "Savu",
+        "Dina",
+        "Tovuto"
+      ],
+      "merged": "Tovuto"
+    },
     "mike-pinsky": {
       "original": "Toka",
       "current": "Tovuto",
@@ -270,6 +280,7 @@
       "number": 10,
       "title": "Sorting Hogs",
       "airDate": "2026-11-25",
+      "synopsis": "Following Lewis's elimination by coin flip, Devin becomes the primary target after his \"weaponized honesty\" is exposed. Sharonda, a member of the Helicopter Alliance, intervenes by actively persuading the tribe to redirect their votes, creating distrust within the opposing group and shifting the target onto Maggie. *Immunity / Reward Challenge: The first immunity challenge is an endurance contest in which castaways balance a ball on a plank using two ropes while standing on a beam that narrows at each interval. It also serves as a reward challenge, where the winner receives peanut-butter-and-jelly sandwiches, chips, lemonade, and chocolate brownies. Mike outlasts the field to win immunity. He choses Cristian, Maggie, and Sharonda to share the reward. Maggie is blindsided by Sharonda's maneuver and is voted out in a 7–1–1 vote, becoming the fourth member of the jury. Her closest ally, Thien-An, is left without her primary partner in the game. *Immunity Challenge: The second immunity challenge requires castaways to use only their feet to unwind a rope, release blocks, and stack them into a circle with a flag in the center. Cristian wins his first individual immunity of the season. Carter operates under the assumption that his alliance with Mike is secure. However, Sharonda's strategic persuasion convinces Mike to alter his vote. Carter is subsequently voted out in a 5–2–1 vote, becoming the fifth jury member. He departs the game with a Hidden Immunity Idol in his possession, which he never plays.",
       "aired": true,
       "rewardWinners": "Mike [Cristian, Maggie, Sharonda]",
       "immunityWinners": "Mike; Cristian"
@@ -278,6 +289,7 @@
       "number": 11,
       "title": "My Fangs Feel A Little Sharp Today",
       "airDate": "2026-12-02",
+      "synopsis": "Cristian reveals that he is in possession of Carter's Hidden Immunity Idol, which Carter had entrusted to him prior to his elimination. Fearing that the Knowledge Is Power advantage could be used to inquire whether he holds an idol, Cristian keeps the idol concealed while attempting to maneuver back into the majority. He informs Sharonda of the idol's existence. *Reward / Immunity Challenge: The reward and immunity challenge are combined. Castaways spin on a device until a buoy crosses a line, then navigate a net and balance beams while collecting letter blocks to solve a 15-letter word puzzle. The winner receives a hamburger meal with french fries and soft drinks. Sharonda wins, receiving the immunity necklace, the burger feast, and the Safety Without Choice advantage. She chooses Jelly and Devin to join her for the reward. Sharonda's victory intensifies discussions about breaking up her alliance. Cristian considers playing Carter's idol but ultimately holds back. At Tribal Council, the vote initially appears to be between Cristian and Thien-An. Eric then reveals Sharonda's plan to eliminate Cristian, causing chaos. Cristian, believing he is safe, does not play the idol and is voted out, becoming the sixth jury member, leaving Thien-An further isolated.",
       "aired": true,
       "rewardWinners": "Sharonda [Devin, Jelly]",
       "immunityWinners": "Sharonda [Devin]"
@@ -286,6 +298,7 @@
       "number": 12,
       "title": "My Time Is Up",
       "airDate": "2026-12-09",
+      "synopsis": "Following Sharonda's use of the Safety Without Choice advantage, Devin leaves Tribal Council but is denied a vote. He returns to camp furious, believing Jelly and Sharonda have broken their promise to follow his lead. His reaction creates tension within the alliance. *Reward Challenge: The reward challenge features a loved ones visit. Castaways follow a rope through an obstacle course, and the winner spends an afternoon with their loved one over a Mexican lunch. Jelly wins and chooses Mike and Sharonda to join her, excluding Devin, Thien-An, and Eric. The exclusion deepens Devin's resentment and prompts him to question his alliance's loyalty. Devin begins to target Mike, but Jelly and Sharonda resist the idea. *Immunity Challenge: The immunity challenge requires castaways to balance on a wobbly beam while using a pole to stack balls on a stand, starting over whenever the stack falls. Mike wins his third individual immunity challenge, securing his place in the final five. With Mike safe, Devin shifts his target to Eric. Jelly and Sharonda are reluctant to vote out Eric, but Devin's mid-Tribal Council tirade exposes alliance secrets, prompting them to abandon their commitment to him. Thien-An is voted out in a 4–2 vote and becomes the seventh jury member. This leaves Devin isolated, while Jelly and Sharonda emerge as the central power brokers.",
       "aired": true,
       "rewardWinners": "Jelly [Mike, Sharonda]",
       "immunityWinners": "Mike"
@@ -454,6 +467,7 @@
       "thien-an-nguyen",
       "sharonda-cox",
       "jelly-loblack",
+      "eric-macksoud",
       "mike-pinsky",
       "devin-way"
     ],
@@ -5010,7 +5024,6 @@
     ]
   },
   "warnings": [
-    "Wikipedia: unmatched contestant name \"Aric Macksoud\"",
     "No episode found for elimination of kristin-flickinger"
   ]
 }

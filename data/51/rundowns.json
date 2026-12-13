@@ -530,44 +530,44 @@
     "key": "12",
     "episode": 12,
     "eliminations": 16,
-    "headline": "Five left, two drafts alive, one Tovuto trio looming",
-    "overview": "Family, the endgame is here and the gap is real. Tim still leads at 66 points, but he lost Thien An this week and he's down to Devin — one of four still in, 17 on the table. Tami sits at 60 with three of five alive, 31 on the table, and 21 of 30 scenarios in her pocket. Austin's 42 and Kylie's 35 and Taylor's 31 are all eliminated from contention, with Kylie and Taylor posting a flat +0 and zero on the table. Two drafts breathing, three drafts spectating. That's the state of this draft.",
+    "headline": "Seven jurors, five castaways, and one draft still eating well",
+    "overview": "Family, the endgame is here and the gap is real. Tim sits on top with 66 points and a +3 week, but he's down to 1 of 4 still in and just lost Thien An. Tami is right behind at 60 with a +6 night and 3 of 5 still in — 31 on the table versus Tim's 17. Austin's 45 and Eric are alive in spirit only: eliminated from contention. Kylie's 35 and Taylor's 31 both posted +0 with 0 of 4 still in and nothing on the table. Two drafts playing, three watching.",
     "lines": [
       {
         "drafterId": "tim",
-        "text": "Still number one at 66 with Merge Machine, Wire-to-Wire and Jury Duty on the wall, but losing Thien An leaves Devin as the whole ballgame — 9 of 30 scenarios, clinch if Devin wins."
+        "text": "Still wire-to-wire at 66 points with the best draft GPA at 2.75, but Thien An's torch went out and Devin is the whole ballgame — 9 of 30 scenarios, clinched if he wins."
       },
       {
         "drafterId": "tami",
-        "text": "Sixty points, +6 this week, three of five still in, and that #21 leftover Sharonda steal turning into a rank-1 haul — the Tovuto Trifecta has 31 on the table and 21 of 30 scenarios."
+        "text": "The leftover pick Sharonda is a #21-to-rank-1 steal, Jelly, Mike and Sharonda are all still in, and 21 of 30 scenarios say the Trifecta is holding the keys."
       },
       {
         "drafterId": "austin",
-        "text": "Forty-two points and 17 still on the table through Eric, but the math says eliminated from contention — those early exits from Jenna and Linnea at 4 and 6 points were too heavy to carry."
+        "text": "Eric at 19 points is a terrific #16 steal, but at 45 with Linnea, Jenna and Carter gone, Counselors and Cattle are eliminated from contention."
       },
       {
         "drafterId": "kylie",
-        "text": "First Blood and Torch Collector badges are nice souvenirs, but zero of four still in and 0 on the table means Chaos, Table For Four is officially eating alone."
+        "text": "First Blood and Torch Collector badges are lovely, but 0 of 4 still in, 0 on the table and a 1.75 GPA is a Chaotic HR Department with nobody left to manage."
       },
       {
         "drafterId": "taylor",
-        "text": "A 1.25 draft GPA, 31 points, zero still in, zero on the table — Crisis, Chaos & Clotheslines got all three and none of the comeback."
+        "text": "Kristin at #2 producing 12 points and a 1.25 draft GPA is how you end up at 31 with 0 of 30 scenarios — crisis, chaos, and no clothesline left to hang on."
       }
     ],
     "awards": [
       {
         "label": "Draft of the week",
         "drafterId": "tami",
-        "text": "Plus-six, Mike wearing immunity, Jelly on reward with Sharonda — Tami's whole top three ate while everybody else sat at camp."
+        "text": "A +6 night, Mike's immunity win, Jelly's reward, and 31 points still on the table — that's a week."
       },
       {
         "label": "Ouch of the week",
         "drafterId": "tim",
-        "text": "Thien An's torch snuffed as the 14th out and 7th juror leaves the leader with exactly one name left to carry 66 points home."
+        "text": "Thien An goes out 14th as the 7th juror, leaving the 66-point leader with 1 of 4 still in."
       }
     ],
-    "generatedAt": "2026-12-12T06:16:55.897Z",
+    "generatedAt": "2026-12-13T04:59:13.434Z",
     "model": "claude-opus-5",
-    "sourceHash": "2f642b6af9b7"
+    "sourceHash": "48f726b055d5"
   }
 }

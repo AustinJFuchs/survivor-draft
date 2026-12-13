@@ -1336,6 +1336,20 @@
       ],
       "episode": 12,
       "trouble": true
+    },
+    {
+      "id": "2026-12-13T04:59:14.036Z",
+      "at": "2026-12-13T04:59:14.036Z",
+      "source": "pipeline",
+      "summary": "3 team summaries refreshed and the State of the Draft was rewritten. The pipeline is working again.",
+      "details": [
+        "Team summary refreshed for Austin",
+        "Team summary refreshed for Kylie",
+        "Team summary refreshed for Tim",
+        "State of the Draft rewritten (Ep 12)",
+        "Resolved: Wikipedia: unmatched contestant name \"Aric Macksoud\""
+      ],
+      "episode": 12
     }
   ],
   "state": {
@@ -1512,6 +1526,7 @@
       "cristian-chavez",
       "danny-kilby",
       "devin-way",
+      "eric-macksoud",
       "jelly-loblack",
       "kristin-flickinger",
       "lewis-kelly",
@@ -1541,6 +1556,7 @@
       "thien-an-nguyen": "Tovuto",
       "sharonda-cox": "Tovuto",
       "jelly-loblack": "Tovuto",
+      "eric-macksoud": "Tovuto",
       "mike-pinsky": "Tovuto",
       "devin-way": "Tovuto"
     },
@@ -1764,11 +1780,11 @@
       "thien-an-nguyen": "f771bf6a9116"
     },
     "teams": {
-      "austin": "02d903fb1640",
-      "kylie": "4dcf6808f350",
+      "austin": "3a58ccd16d50",
+      "kylie": "762fa531e383",
       "tami": "21a0bec40cb9",
       "taylor": "4d14fa9d00c9",
-      "tim": "f0004d79a55f"
+      "tim": "f4a8517f48d3"
     },
     "rundowns": {
       "0": "635052266722",
@@ -1783,7 +1799,7 @@
       "9": "bcdf930cdefa",
       "10": "2dd9c2aa5aa9",
       "11": "d2a5ec53d344",
-      "12": "1379efe13989"
+      "12": "64cb1c9ac42a"
     },
     "events": [
       "extra-vote-brady-booker-advantage-found-3",
@@ -1819,8 +1835,7 @@
       "corrections": 1
     },
     "warnings": [
-      "No episode found for elimination of kristin-flickinger",
-      "Wikipedia: unmatched contestant name \"Aric Macksoud\""
+      "No episode found for elimination of kristin-flickinger"
     ],
     "standings": [
       {
@@ -1835,7 +1850,7 @@
       },
       {
         "drafterId": "austin",
-        "total": 42,
+        "total": 45,
         "rank": 3
       },
       {
@@ -1880,6 +1895,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-12T06:16:56.654Z",
+  "lastCheckedAt": "2026-12-13T04:59:14.036Z",
   "quietChecks": 0
 }
