@@ -1362,6 +1362,19 @@
         "Team summary refreshed for Tami"
       ],
       "episode": 12
+    },
+    {
+      "id": "2026-12-15T10:27:05.934Z",
+      "at": "2026-12-15T10:27:05.934Z",
+      "source": "pipeline",
+      "summary": "1 castaway's wiki entry got touched up. Claude rewrote 1 castaway profile, 1 team summary refreshed, and the State of the Draft was rewritten.",
+      "details": [
+        "Trivia updated for Mike",
+        "Profile rewritten for Mike",
+        "Team summary refreshed for Tami",
+        "State of the Draft rewritten (Ep 12)"
+      ],
+      "episode": 12
     }
   ],
   "state": {
@@ -1706,7 +1719,7 @@
       "mike-pinsky": {
         "birthdate": "1993-05-10",
         "threeWords": "8de39432348c",
-        "trivia": "ba211af37255",
+        "trivia": "6c12a728efe8",
         "qa": "b47fe8d83d9d",
         "photos": 1,
         "alliances": 0
@@ -1785,7 +1798,7 @@
       "lewis-kelly": "53575bcc9ab5",
       "linnea-capobianco": "fbbd480c15bd",
       "maggie-nestor": "59842484b9d2",
-      "mike-pinsky": "e84b5156d733",
+      "mike-pinsky": "c7d6665e66d0",
       "ori-jean-charles": "50fa16d8ea48",
       "patt-cannaday": "e0ca8ff270e1",
       "rob-antonson": "c4f687c69af9",
@@ -1795,7 +1808,7 @@
     "teams": {
       "austin": "3a58ccd16d50",
       "kylie": "762fa531e383",
-      "tami": "a4093454ac8e",
+      "tami": "79c98fd693fc",
       "taylor": "4d14fa9d00c9",
       "tim": "f4a8517f48d3"
     },
@@ -1812,7 +1825,7 @@
       "9": "bcdf930cdefa",
       "10": "2dd9c2aa5aa9",
       "11": "d2a5ec53d344",
-      "12": "64cb1c9ac42a"
+      "12": "c4dbec1deff2"
     },
     "events": [
       "extra-vote-brady-booker-advantage-found-3",
@@ -1908,6 +1921,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-14T04:03:11.865Z",
+  "lastCheckedAt": "2026-12-15T10:27:05.934Z",
   "quietChecks": 0
 }

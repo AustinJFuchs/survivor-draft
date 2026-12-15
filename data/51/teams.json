@@ -45,25 +45,25 @@
   },
   "tami": {
     "drafterId": "tami",
-    "nickname": "The Tovuto Trifecta",
-    "summary": "Tami, you took the first pick and then quietly stacked three Tovuto players, and look at you now — rank 2 of 5 with 60 counted points, raw 62, Rob dropped under the best-4 rule. Jelly, Mike and Sharonda are all sitting at 19 pts, rank 1 of 21. Your badges tell the story: 5 necklaces, 3 idols and advantages found. Ep 7 gave you +12. Still 3 of 5 in the game. That's a contender.",
+    "nickname": "Tovuto Brain Trust",
+    "summary": "Tami, you drafted first and you stacked a Tovuto wing — Jelly, Mike, and Sharonda all sitting at 19 pts, all ranked 1 of 21. That's 60 counted points, rank 2 of 5, three of five still in the game, and the leader only sitting at 66. Your roster owns the hardware too: 5 necklaces and 3 idols and advantages found. Ep 7 gave you +12. You are absolutely still in this.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Sharonda — your leftover at pick #21 — is tied at the top with 19 pts and a grade A, and she's the steal of this entire draft."
+        "text": "Sharonda — the leftover at pick #21, graded A, 19 pts, rank 1 of 21 — is the steal of this entire draft and she's hauling your scoreboard."
       },
       {
         "label": "Cause for concern",
-        "text": "Patt at pick #10 was the reach, going 3rd voted out in Ep 3 with 3 pts and a grade F, and Rob's quit left you leaning on a best-4 safety net."
+        "text": "Patt at pick #10 was a reach, 3 pts and a grade of F after going 3rd voted out in Ep 3, and Rob's 2 pts is the dropped score under the best-4 rule — that's a 2.4 draft GPA talking."
       },
       {
         "label": "Watch for",
-        "text": "There are 31 points still on the table and the leader sits at 66 — keep your eyes on that Tovuto trio and those idol hunts."
+        "text": "31 points still on the table with the leader at 66, so every necklace and every advantage your three in the game dig up matters now."
       }
     ],
-    "generatedAt": "2026-12-14T04:03:10.715Z",
+    "generatedAt": "2026-12-15T10:26:48.681Z",
     "model": "claude-opus-5",
-    "sourceHash": "938426ca6b27"
+    "sourceHash": "9355f58b54ba"
   },
   "taylor": {
     "drafterId": "taylor",
