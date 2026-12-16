@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T10:26:33.514Z",
+  "syncedAt": "2026-12-16T06:12:46.686Z",
   "events": [
     {
       "id": "hidden-immunity-idol-history-rob-antonson-idol-found-1",
@@ -351,8 +351,8 @@
     }
   ],
   "claude": {
-    "sourceHash": "5264c71b246f",
-    "generatedAt": "2026-12-10T03:50:10.768Z",
+    "sourceHash": "c4739c9646fb",
+    "generatedAt": "2026-12-16T06:12:46.685Z",
     "model": "claude-opus-5"
   },
   "warnings": []
