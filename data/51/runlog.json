@@ -1375,6 +1375,27 @@
         "State of the Draft rewritten (Ep 12)"
       ],
       "episode": 12
+    },
+    {
+      "id": "2026-12-17T09:25:49.108Z",
+      "at": "2026-12-17T09:25:49.108Z",
+      "source": "pipeline",
+      "summary": "Ep 13 aired and Mike was voted out and Jelly was lost at fire and Sharonda won Survivor 51. Tami took the lead and Tim slid to 2nd.",
+      "details": [
+        "Mike voted out in Ep 13, first jury member",
+        "Jelly lost at fire in Ep 13, first jury member",
+        "Sole Survivor: Sharonda",
+        "Vote records: 420 → 462",
+        "Bio updated for Sharonda",
+        "Trivia updated for Sharonda",
+        "Commentary written for Ep 13",
+        "Profile rewritten for Sharonda",
+        "Team summary refreshed for Tami",
+        "Tami: 2nd → 1st, 60 → 78 pts",
+        "Tim: 1st → 2nd, 66 → 73 pts",
+        "Austin: 3rd → 3rd, 45 → 52 pts"
+      ],
+      "episode": 13
     }
   ],
   "state": {
@@ -1543,6 +1564,18 @@
         "kind": "voted-out",
         "episode": 12,
         "jury": true
+      },
+      {
+        "slug": "mike-pinsky",
+        "kind": "voted-out",
+        "episode": 13,
+        "jury": true
+      },
+      {
+        "slug": "jelly-loblack",
+        "kind": "fire",
+        "episode": 13,
+        "jury": true
       }
     ],
     "merged": [
@@ -1561,7 +1594,12 @@
       "thien-an-nguyen"
     ],
     "mergeEpisode": 7,
-    "finalists": [],
+    "finalists": [
+      "devin-way",
+      "eric-macksoud",
+      "sharonda-cox"
+    ],
+    "winner": "sharonda-cox",
     "tribes": {
       "aaliyah-puglia": "Toka",
       "ana-sani": "Savu",
@@ -1579,13 +1617,13 @@
       "carter-krull": "Tovuto",
       "cristian-chavez": "Tovuto",
       "thien-an-nguyen": "Tovuto",
-      "sharonda-cox": "Tovuto",
+      "mike-pinsky": "Tovuto",
       "jelly-loblack": "Tovuto",
       "eric-macksoud": "Tovuto",
-      "mike-pinsky": "Tovuto",
-      "devin-way": "Tovuto"
+      "devin-way": "Tovuto",
+      "sharonda-cox": "Tovuto"
     },
-    "votes": 420,
+    "votes": 462,
     "extras": {
       "aaliyah-puglia": {
         "birthdate": "2001-04-21",
@@ -1752,8 +1790,9 @@
       },
       "sharonda-cox": {
         "birthdate": "1991-09-30",
+        "bio": "07687567d1c9",
         "threeWords": "539670f32cc1",
-        "trivia": "533960bb8309",
+        "trivia": "590c28467b05",
         "qa": "7a7714f77f76",
         "photos": 1,
         "alliances": 0
@@ -1780,7 +1819,8 @@
       "9": "cd954a091f7e",
       "10": "334a146c44d3",
       "11": "b7111ea92e7e",
-      "12": "1a680fcde042"
+      "12": "1a680fcde042",
+      "13": "5c95738ef0ba"
     },
     "profiles": {
       "aaliyah-puglia": "7fd3165dee72",
@@ -1802,13 +1842,13 @@
       "ori-jean-charles": "50fa16d8ea48",
       "patt-cannaday": "e0ca8ff270e1",
       "rob-antonson": "c4f687c69af9",
-      "sharonda-cox": "55e8cc49e2be",
+      "sharonda-cox": "8ab9094dcbd1",
       "thien-an-nguyen": "f771bf6a9116"
     },
     "teams": {
       "austin": "3a58ccd16d50",
       "kylie": "762fa531e383",
-      "tami": "79c98fd693fc",
+      "tami": "d8f4dc881788",
       "taylor": "4d14fa9d00c9",
       "tim": "f4a8517f48d3"
     },
@@ -1865,18 +1905,18 @@
     ],
     "standings": [
       {
-        "drafterId": "tim",
-        "total": 66,
+        "drafterId": "tami",
+        "total": 78,
         "rank": 1
       },
       {
-        "drafterId": "tami",
-        "total": 60,
+        "drafterId": "tim",
+        "total": 73,
         "rank": 2
       },
       {
         "drafterId": "austin",
-        "total": 45,
+        "total": 52,
         "rank": 3
       },
       {
@@ -1921,6 +1961,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-16T21:28:17.750Z",
-  "quietChecks": 2
+  "lastCheckedAt": "2026-12-17T09:25:49.108Z",
+  "quietChecks": 0
 }
