@@ -574,44 +574,44 @@
     "key": "13",
     "episode": 13,
     "eliminations": 18,
-    "headline": "Two torches snuffed, one queen standing, and the lead still holds",
-    "overview": "Family, the gap at the top just got loud. Tami banked +21 this episode — more than everyone else combined — to sit at 78, and even after losing Mike Pinsky and Angelica Loblack she's the only one with an outlook that still reads alive. Tim's 68 and Austin's 47 each added +3 and each have 5 on the table, but both are eliminated from contention. Kylie's 35 and Taylor's 31 posted +0 with 0 of 4 still in — their boards are blank, their torches are out, and all they can do now is watch Sharonda.",
+    "headline": "Two torches snuffed, one leftover queen still standing tall",
+    "overview": "Family, the gap is real. Tami sits at 78 points after a monster +21, and here's the kicker — she lost Angelica Loblack and Mike Pinsky this episode and still gained ground, because Sharonda, the #21 leftover, is at 36 points and still in. Tim's 68 and Austin's 47 each got +3 and each have 5 on the table, but both are listed eliminated from contention. Kylie (35) and Taylor (31) took zeroes with nobody left standing. Five drafts, one with a castaway who keeps winning immunity. That's the whole column.",
     "lines": [
       {
         "drafterId": "tami",
-        "text": "She lost two castaways and still gained +21 — that's Sharonda at 36 pts with immunity around her neck, and the leftover pick #21 that became rank 1."
+        "text": "Tami lost two torches in one night and still banked +21 — that's what a 36-point leftover named Sharonda does for a draft, badges and all."
       },
       {
         "drafterId": "tim",
-        "text": "A 2.75 draft GPA, the Merge Machine badge, and Devin at 21 pts still breathing with 5 on the table — but the math says eliminated from contention at 68."
+        "text": "Tim's Tovuto Farmhands sit at 68 with Devin (21 pts) still alive and 5 on the table, but the outlook says eliminated from contention — the math got there before the torches did."
       },
       {
         "drafterId": "austin",
-        "text": "Eric grabbed immunity and keeps 5 on the table, yet 47 points and a 2.0 draft GPA mean Livestock & Lifelines is playing for pride."
+        "text": "Austin's Eric wore immunity and kept the lights on at 47 points, and that #16 steal is still the smartest thing on his card at a 2 draft GPA."
       },
       {
         "drafterId": "kylie",
-        "text": "Zero of four still in, +0 this episode, 0 on the table — the Casserole went cold the moment Kilby's torch hit the sand."
+        "text": "Kylie posted +0 with 0 of 4 still in, and taking Aaliyah at #3 for a 21st-ranked finish is a scar the Chaotic Good Casserole will be reheating all offseason."
       },
       {
         "drafterId": "taylor",
-        "text": "A 1.25 draft GPA, 31 points, and Ana at 1 pt — the Suplexes got reversed early and never got back up."
+        "text": "Taylor's 31 points and 1.25 draft GPA are the basement of this season, though Brady at #19 for 11 points proves the eye was occasionally open."
       }
     ],
     "awards": [
       {
         "label": "Draft of the week",
         "drafterId": "tami",
-        "text": "Two castaways snuffed and she still posts +21 — that's what Idol Whisperer and Immunity Hoarder look like on the same scorecard."
+        "text": "Dropping Rob's 2 points, surviving two eliminations, and still adding 21 — the Leftover Dynasty earned the name."
       },
       {
         "label": "Ouch of the week",
         "drafterId": "kylie",
-        "text": "Aaliyah at #3 went out first for 0 pts, and this week delivered +0 to match — nothing on the table, nothing left to root for."
+        "text": "Zero points, zero castaways left, and zero on the table — the casserole is officially cold."
       }
     ],
-    "generatedAt": "2026-12-17T13:57:57.733Z",
+    "generatedAt": "2026-12-17T18:10:06.368Z",
     "model": "claude-opus-5",
-    "sourceHash": "786c8d34b705"
+    "sourceHash": "64d3e37df57b"
   }
 }

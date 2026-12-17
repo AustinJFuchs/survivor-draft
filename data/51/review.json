@@ -1,10 +1,10 @@
 {
-  "headline": "Tami's Leftover Gamble Becomes a Crown: 78 Points, One Champion",
-  "howItWent": "Family, this draft season started the way Survivor always does — with somebody's dream dying in the first three days. Aaliyah, the third pick overall, went out first voted out and left Kylie staring at a zero she never recovered from. That's the game. Tami, meanwhile, did the thing nobody does: she took the leftover, pick twenty-one, an OB/GYN resident named Sharonda Cox, and that 'extra' body became the engine of the entire season. Tim built the Tovuto Farmhands into a genuine machine — Merge Machine, Jury Duty, a 2.75 draft GPA, 68 points and Devin still breathing. Austin's livestock crew hung around at 47 with Eric alive. Taylor and Kylie were out of torches long before the smoke cleared. The turning point? Episode 13. Tami lost Mike Pinsky and then Angelica Loblack in one brutal stretch — two torches, one night — and still banked plus-twenty-one, because Sharonda kept winning immunity, kept winning reward, kept doing exactly what Thien An warned us about on her way to the jury. Five badges. Torch Collector, Leftover Luck, Kingmaker, Immunity Hoarder, Idol Whisperer. Doctors, Lawyers and Gate Agents takes the family prize at 78, and the woman who drafted last laughs loudest.",
-  "mvpLine": "Sharonda Cox — 36 points, immunity around her neck, and the only castaway in this draft who turned a season into a coronation.",
-  "pickLine": "Sharonda at number twenty-one, the leftover nobody wanted, graded out as the number one pick of the entire draft — that's Leftover Luck, and that's a championship.",
-  "bustLine": "Aaliyah went third overall and first out the door, zero points, dead last in value — Kylie got First Blood as a badge and a wound as a season.",
-  "signoff": "Grab your torches, family — the tribe has spoken.",
+  "headline": "Tami's Leftover Dynasty: the 21st pick wore the crown",
+  "howItWent": "Five families, twenty-one names, one season that refused to behave. It opened with Aaliyah's torch — first vote, first blood, Kylie's first wound — and it never slowed down. Taylor lost Ana second and spent thirteen episodes climbing a hill that kept getting steeper. Austin banked solid Tovuto points and still finished 47. Tim built the Farmhands into a genuine threat, 68 points strong, and came within five of the board he needed — eliminated from contention with the math, not the heart, against him.\n\nAnd then there's Tami. A 2.2 draft GPA. Patt at #10 who went third. Rob who quit for two points and got dropped. On paper, a mess. In practice, a dynasty — because the leftover pick nobody wanted, Sharonda at #21, became the best castaway in the game, and Jelly and Mike carried her there as nine jurors filled the bench.\n\nThe turning point? Call it the double boot of Kilby and Kristin, call it Brady withdrawing from the jury, call it Thien An's warning on her way out that nobody acted on. By \"Heavy is the Head That Wears the Crown,\" Tami added 21 points in one night, reached 78, and clinched with nothing left on anyone's table. Five badges. One champion. The Leftover Dynasty takes the family prize.",
+  "mvpLine": "Sharonda Cox — 36 points, immunity when it mattered, and still standing with three left: the most valuable castaway of Survivor 51.",
+  "pickLine": "Sharonda at #21, the leftover nobody drafted on purpose, finished the season ranked first — the greatest value pick this family has ever stumbled into.",
+  "bustLine": "Aaliyah went third overall and first out the door, zero points for Kylie, and a 21st-place finish that no casserole could fix.",
+  "signoff": "Grab your torch, family — see you at the next draft.",
   "champion": [
     "tami"
   ],
@@ -21,7 +21,7 @@
     "pick": 3,
     "rank": 21
   },
-  "generatedAt": "2026-12-17T13:58:13.015Z",
+  "generatedAt": "2026-12-17T18:10:25.263Z",
   "model": "claude-opus-5",
-  "sourceHash": "fd025856a463"
+  "sourceHash": "b87732147e7a"
 }

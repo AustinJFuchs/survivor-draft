@@ -1,25 +1,25 @@
 {
   "austin": {
     "drafterId": "austin",
-    "nickname": "Livestock & Lifelines",
-    "summary": "Austin, you drafted last and still landed the steal of the season — Eric at pick #16, now 21 pts and rank 2 of 21. Carter backed him up with 16 pts and a grade A. But Linnea and Jenna both went early, and two F's is a weight you can't carry. You sit rank 3 of 5 with 47 counted points, the leader at 78, eliminated from contention with 5 points still on the table. Ep 3 gave you +8; Ep 11 gave you +1.",
+    "nickname": "Counselors and Cattle",
+    "summary": "Austin, drafting fifth means you take what the board gives you, and the board gave you Eric at pick #16 — rank 2 of 21, 21 pts, the steal of this whole draft. Trouble is, Linnea and Jenna went out in Eps 5 and 4 and left you digging out of a hole all season. You sit rank 3 of 5 with 47 counted points, eliminated from contention with 5 points still on the table and the leader at 78. Ep 3 gave you +8; Ep 11 gave you +1. That's the story.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Eric Macksoud, the mental health counselor from pick #16, is still in the game at 21 pts and rank 2 of 21 — the best value on this board."
+        "text": "Eric Macksoud, your pick #16 mental health counselor, is still in the game at 21 pts and rank 2 of 21 — he won the Final Immunity Challenge and finished runner-up from the underdog seat."
       },
       {
         "label": "Cause for concern",
-        "text": "Jenna at pick #6 was the reach, going 4th out in Ep 4 for 4 pts and rank 17 of 21, with Linnea's 6 pts right behind her."
+        "text": "Jenna at pick #6 was the reach of the draft — ranked 17 of 21 with 4 pts after going out 4th in Ep 4 — and with Linnea gone in Ep 5 for 6 pts, half your roster was ash by the midpoint."
       },
       {
         "label": "Watch for",
-        "text": "With 1 of 4 still in the game and 5 points still on the table, every move Eric makes is the only story left on your card."
+        "text": "Those last 5 points on the table and whether Eric can pad that rank-2 total before the credits roll — plus Carter's grade-A 16 pts as proof your late picks were the real draft."
       }
     ],
-    "generatedAt": "2026-12-17T13:57:41.558Z",
+    "generatedAt": "2026-12-17T18:09:50.888Z",
     "model": "claude-opus-5",
-    "sourceHash": "a22f9e6667d6"
+    "sourceHash": "af9debbbd5b5"
   },
   "kylie": {
     "drafterId": "kylie",
@@ -45,25 +45,25 @@
   },
   "tami": {
     "drafterId": "tami",
-    "nickname": "Doctors, Lawyers and Gate Agents",
-    "summary": "Tami, you drafted first and you finished first — 78 counted points, rank 1 of 5, with 0 points still on the table. And here's the kicker: the leftover, Sharonda at pick #21, became the Sole Survivor. Your badge shelf is absurd — Kingmaker, Torch Collector with 4 torches snuffed, Immunity Hoarder with 6 necklaces, Idol Whisperer with 3 found. A 2.2 draft GPA, and you still ran the table. Outstanding.",
+    "nickname": "The Leftover Dynasty",
+    "summary": "Tami, you had the first pick in the snake and you still won this draft with the last one. Sharonda, pick #21, the leftover nobody wanted, 36 pts and rank 1 of 21 and the Sole Survivor title — that's Kingmaker, that's Leftover Luck, that's a 78 counted points lead from the top of the board. Add 4 torches snuffed, 6 necklaces, 3 idols found. Draft GPA 2.2. Who cares. You're rank 1 of 5.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Sharonda Cox, the OB/GYN resident nobody wanted at pick #21, posted 36 pts and ranked 1 of 21 on her way to Sole Survivor."
+        "text": "Sharonda — the quiet OB/GYN resident who let louder allies take the spotlight — delivered 36 pts, rank 1 of 21, and the crown."
       },
       {
         "label": "Cause for concern",
-        "text": "Patt was your reach at pick #10 and went out 3rd in Ep 3 for 3 pts, rank 18 of 21, while Rob quit that same episode with 2 pts and became your dropped score under the best-4 rule."
+        "text": "Patt at pick #10 went out 3rd voted out in Ep 3 for 3 pts and a grade F, and Rob's 2 pts got dropped under the best-4 rule — ugly, but it didn't cost you a thing."
       },
       {
         "label": "Watch for",
-        "text": "Jelly at 20 pts and Mike at 19 pts both made it to Ep 13 as jurors — watch how that Tovuto trio powered your Ep 13 high of +18 after your Ep 4 low of +3."
+        "text": "With 0 points still on the table and the leader sitting at 78, there's nothing left to watch but the receipts — Ep 13's +18 was your masterpiece, Ep 4's +3 your low point."
       }
     ],
-    "generatedAt": "2026-12-17T13:57:24.387Z",
+    "generatedAt": "2026-12-17T18:09:30.462Z",
     "model": "claude-opus-5",
-    "sourceHash": "889c6a3404f7"
+    "sourceHash": "abe268054691"
   },
   "taylor": {
     "drafterId": "taylor",
@@ -90,23 +90,23 @@
   "tim": {
     "drafterId": "tim",
     "nickname": "The Tovuto Farmhands",
-    "summary": "Tim, you went all-in on Tovuto and it nearly paid off. Every single one of your four made the merge — Merge Machine — and three of them are sitting on that jury. You're rank 2 of 5 with 68 counted points, the leader has 78, and with only 5 points still on the table, the math has closed the door on contention. Devin at pick #14 was flat-out larceny. Ep 7's +16 was your night.",
+    "summary": "Tim, you built an all-Tovuto outfit and every single one of them made the merge — that's a Merge Machine badge and a Jury Duty badge with 3 jurors warming that bench. You sit 2 of 5 with 68 counted points, the leader has 78, and with only 5 points still on the table, contention has slipped away. Ep 7 gave you +16; Ep 12 gave you +1. A 2.75 draft GPA, and Devin at pick #14 was flat-out larceny.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Devin Way, your pick #14 steal, is your last one standing with 21 pts and a rank of 2 of 21 — grade A, charming, playful, loyal, and still writing his story."
+        "text": "Devin Way, the 'weaponized honesty' actor you grabbed at #14, has piled up 21 pts and ranks 2 of 21 — and he's your last torch still burning."
       },
       {
         "label": "Cause for concern",
-        "text": "Lewis Kelly at pick #4 was the reach of your draft, going out as the 3rd jury member in Ep 9 with 14 pts and a grade D, and Ep 12's +1 was a long, quiet night."
+        "text": "Lewis Kelly at pick #4 was the reach, finishing with 14 pts, rank 10 of 21, and a grade D before becoming the 3rd jury member in Ep 9."
       },
       {
         "label": "Watch for",
-        "text": "Devin's run to the end with that jury of your own castaways — Lewis, Maggie and Thien An — watching every move he makes."
+        "text": "Devin's run with 5 points still on the table, and three of your castaways — Lewis, Maggie, and Thien An — sitting on that jury with opinions to cast."
       }
     ],
-    "generatedAt": "2026-12-17T13:57:35.103Z",
+    "generatedAt": "2026-12-17T18:09:41.101Z",
     "model": "claude-opus-5",
-    "sourceHash": "b1f3531bd9e6"
+    "sourceHash": "5f20f3ed62e7"
   }
 }

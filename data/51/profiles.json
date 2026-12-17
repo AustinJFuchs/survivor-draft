@@ -92,42 +92,42 @@
   },
   "devin-way": {
     "slug": "devin-way",
-    "summary": "Devin is a 33-year-old actor from Lufkin, Texas, now living in Los Angeles, and he's thrilled just to be here. Charming, playful, and loyal, he values honesty above all and takes his cues from his grandmother, MoeMoe, the toughest, most loving fighter he knows. His motto: \"Ways Always Win.\"",
+    "summary": "Devin is a 33-year-old actor from Lufkin, Texas, now in Los Angeles, who plays loud, loyal, and openly. He calls his approach \"weaponized honesty\": tell the truth, stay with your people, and stir up a little mischief along the way. Charming and playful, he credits his grandmother MoeMoe as his model for strength.",
     "bullets": [
-      "Number 7 of 13 siblings",
-      "Weekly Dungeons & Dragons player who believes in rolling the dice",
-      "Line dances, does spoken word, sings karaoke, reads comics",
+      "Built the Helicopter Alliance with Jelly and stuck with her to the end",
+      "Weekly Dungeons & Dragons player who trusts the roll and the team",
+      "One of 13 siblings — number 7 in the lineup",
       "Had the very first confessional of Survivor 51"
     ],
-    "generatedAt": "2026-12-03T15:24:53.387Z",
+    "generatedAt": "2026-12-17T18:09:08.284Z",
     "model": "claude-opus-5",
-    "sourceHash": "758509ab1a34"
+    "sourceHash": "6414ef25d997"
   },
   "eric-macksoud": {
     "slug": "eric-macksoud",
-    "summary": "Eric is a mental health counselor from Rhode Island who sees Survivor as a celebration of what makes people tick. Animated and warm, he leans on emotional intelligence and quick, genuine bonds — the same skill that makes him fast friends in every community theater cast.",
+    "summary": "Eric is a 34-year-old mental health counselor from Lincoln, Rhode Island, who sees Survivor as a celebration of the human experience. Animated, charismatic, and empathic, he builds bonds fast and isn't afraid to be the odd one out. He played from the underdog seat, won the Final Immunity Challenge, and finished runner-up.",
     "bullets": [
-      "Community theater regular who bonds fast with any new group",
-      "Trained in Muay Thai; competitive swimmer from age 8 through college",
-      "Passed his LMHC licensing exam on the fourth try and never quit",
-      "Models his game on Domenick Abbate: charming, honest, calculated risks"
+      "Community theater actor who makes close friends in every new cast",
+      "Trained in Muay Thai and swam competitively from age 8 through college",
+      "Passed his tough counseling licensing exam on the fourth try",
+      "Took Sharonda to the end after winning final immunity; jury voted 9-0-0"
     ],
-    "generatedAt": "2026-12-03T15:24:56.846Z",
+    "generatedAt": "2026-12-17T18:09:12.081Z",
     "model": "claude-opus-5",
-    "sourceHash": "2685d318a1ab"
+    "sourceHash": "050f64231429"
   },
   "jelly-loblack": {
     "slug": "jelly-loblack",
-    "summary": "Jelly is a 29-year-old sociology professor who grew up watching Survivor with family and found her career in its questions. Curious and passionate, she treats the game as the social experiment she's trained to study. She values transparency, creative risk-taking, and a little sarcastic humor.",
+    "summary": "Jelly is a 29-year-old sociology professor who earned her PhD before 30 and treats Survivor as the social experiment she's trained for. Curious and passionate, she plays with loyalty and a willingness to question anyone's plan, including her closest ally's. She watched the show with family long before she studied people for a living.",
     "bullets": [
-      "Earned her sociology PhD before turning 30",
-      "Of Afro-Caribbean and Choctaw descent, from Garland, Texas",
-      "Won most comedic mascot at mascot camp as Webber the Bear",
-      "Inspired by her grandma, a two-time breast cancer survivor who leads with love"
+      "Played a Hidden Immunity Idol that negated eight votes against her",
+      "Finished 4th after losing a fire-making challenge to ally Devin",
+      "Of Afro-Caribbean and Choctaw descent; grandmother is her biggest inspiration",
+      "Once won most comedic mascot at mascot camp as Webber the Bear"
     ],
-    "generatedAt": "2026-12-11T06:17:43.853Z",
+    "generatedAt": "2026-12-17T18:09:01.407Z",
     "model": "claude-opus-5",
-    "sourceHash": "cb549376a834"
+    "sourceHash": "25ea3e5ab887"
   },
   "jenna-doore": {
     "slug": "jenna-doore",
@@ -196,16 +196,16 @@
   },
   "mike-pinsky": {
     "slug": "mike-pinsky",
-    "summary": "Mike is a 32-year-old baseball executive from New York City who has loved Survivor since playing it in apartment hallways at age 8. He trades in information for a living and plans to do the same on the beach, carrying his mom's words with him: everyone has something to offer.",
+    "summary": "Mike is a New York baseball executive who has loved Survivor since playing it in apartment hallways at age 8. He treats information like currency, the way a front office does, and carries his late mother's reminder that everyone has something to offer. Enthusiastic, strategic, and happy to downplay all of it.",
     "bullets": [
-      "Works for the Yankees, itching to be the player instead of the evaluator",
-      "Proposed to wife Becky using a Probst catchphrase",
+      "Proposed to his wife Becky using a Probst catchphrase",
+      "Won three individual immunities before a unanimous vote out in 5th",
       "Home cook, improv comic, and owner of a dachshund named Pookie",
       "Turned 33 on Day 23 out in Fiji"
     ],
-    "generatedAt": "2026-12-15T10:26:37.862Z",
+    "generatedAt": "2026-12-17T18:09:15.637Z",
     "model": "claude-opus-5",
-    "sourceHash": "a32813351020"
+    "sourceHash": "cbf86ad8d82f"
   },
   "ori-jean-charles": {
     "slug": "ori-jean-charles",
@@ -248,16 +248,16 @@
   },
   "sharonda-cox": {
     "slug": "sharonda-cox",
-    "summary": "Sharonda is an OB/GYN resident from Pompano Beach who credits her grandparents and a hardworking single-parent household for everything she has. She plays for her family and for kids who start out with less, looking for loyal partners who can change plans five minutes before Tribal. Charismatic, resilient, reliable — and the Sole Survivor of Survivor 51.",
+    "summary": "Sharonda is an OB/GYN resident from Pompano Beach who grew up in a single-parent household and credits her grandparents for everything. She came to Survivor to meet a bolder version of herself and show kids from places like hers what's possible. Warm, steady, and quietly sharp, she let louder allies take the spotlight.",
     "bullets": [
-      "Won with every jury vote and no votes against her: a Perfect Game",
+      "Sole Survivor of Survivor 51, winning a unanimous 9–0–0 vote",
       "First woman and first person of color to play a Perfect Game",
-      "First castaway to obtain and use the Safety Without Choice advantage",
-      "Former first-chair violinist, science nerd, and lifelong NASA fan"
+      "Kept her Day 1 Helicopter Alliance promise while orchestrating back-to-back blindsides",
+      "First chair violinist who played at Disney; also a NASA-loving science nerd"
     ],
-    "generatedAt": "2026-12-17T13:57:14.360Z",
+    "generatedAt": "2026-12-17T18:09:19.728Z",
     "model": "claude-opus-5",
-    "sourceHash": "4b1a4bea2006"
+    "sourceHash": "81f00f6e475a"
   },
   "thien-an-nguyen": {
     "slug": "thien-an-nguyen",
