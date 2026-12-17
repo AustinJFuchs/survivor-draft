@@ -1396,6 +1396,22 @@
         "Austin: 3rd → 3rd, 45 → 52 pts"
       ],
       "episode": 13
+    },
+    {
+      "id": "2026-12-17T11:30:27.778Z",
+      "at": "2026-12-17T11:30:27.778Z",
+      "source": "pipeline",
+      "summary": "The season in review arrived. 4 team summaries refreshed and a new State of the Draft went up.",
+      "details": [
+        "Season in review shipped (review.json)",
+        "Team summary refreshed for Austin",
+        "Team summary refreshed for Kylie",
+        "Team summary refreshed for Taylor",
+        "Team summary refreshed for Tim",
+        "State of the Draft written (Ep 13)",
+        "Season in review generated"
+      ],
+      "episode": 13
     }
   ],
   "state": {
@@ -1406,6 +1422,7 @@
       "events.json",
       "overrides.json",
       "profiles.json",
+      "review.json",
       "rundowns.json",
       "scraped.json",
       "season.json",
@@ -1846,11 +1863,11 @@
       "thien-an-nguyen": "f771bf6a9116"
     },
     "teams": {
-      "austin": "3a58ccd16d50",
-      "kylie": "762fa531e383",
+      "austin": "d36f77f3df6a",
+      "kylie": "f6c82653357f",
       "tami": "d8f4dc881788",
-      "taylor": "4d14fa9d00c9",
-      "tim": "f4a8517f48d3"
+      "taylor": "57ebb6eca3c8",
+      "tim": "94909d618dd5"
     },
     "rundowns": {
       "0": "635052266722",
@@ -1865,7 +1882,8 @@
       "9": "bcdf930cdefa",
       "10": "2dd9c2aa5aa9",
       "11": "d2a5ec53d344",
-      "12": "c4dbec1deff2"
+      "12": "c4dbec1deff2",
+      "13": "022c9ef38dfe"
     },
     "events": [
       "extra-vote-brady-booker-advantage-found-3",
@@ -1894,6 +1912,7 @@
       "shot-in-the-dark-kristin-flickinger-shot-in-the-dark-8",
       "shot-in-the-dark-ori-jean-charles-shot-in-the-dark-6"
     ],
+    "review": "f299c0b5a145",
     "overrides": {
       "notes": 0,
       "quotes": 0,
@@ -1961,6 +1980,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-17T09:25:49.108Z",
+  "lastCheckedAt": "2026-12-17T11:30:27.778Z",
   "quietChecks": 0
 }

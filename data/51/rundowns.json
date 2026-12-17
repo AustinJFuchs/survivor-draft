@@ -569,5 +569,49 @@
     "generatedAt": "2026-12-15T10:27:05.287Z",
     "model": "claude-opus-5",
     "sourceHash": "651b3127366d"
+  },
+  "13": {
+    "key": "13",
+    "episode": 13,
+    "eliminations": 18,
+    "headline": "Two torches snuffed, one leftover queen still standing tall",
+    "overview": "Family, look at this board: Tami sits at 78 points after a monster +21 — on the same night she LOST Angelica Loblack and Mike Pinsky. That's the only draft still listed alive, with Sharonda at 36 points and immunity around her neck. Tim's Tovuto Farmhands Collective is right there at 73 with Devin in at 26, but the outlook says eliminated from contention. Austin's 52 rides Eric, also 26, also immune, also out of contention. And then there's the bottom: Kylie at 35 and Taylor at 31, both +0, both 0 of 4 still in. The crown is wobbling — but it's still on one head.",
+    "lines": [
+      {
+        "drafterId": "tami",
+        "text": "Tami, you watched two of your players get snuffed and still banked +21 — that's Leftover Luck, that's the #21 steal Sharonda at rank 1, and that's a draft GPA of 2.2 somehow leading the entire family."
+      },
+      {
+        "drafterId": "tim",
+        "text": "Tim, the best GPA in the game at 2.75 and 73 points, Devin alive at 26 — and the outlook still reads eliminated from contention, which has to be the most painful second place I've ever read aloud."
+      },
+      {
+        "drafterId": "austin",
+        "text": "Austin, Eric at 26 points with immunity is a beautiful #16 steal, but Linnea's 6 and Jenna's 4 dug a 52-point hole you can't climb out of now."
+      },
+      {
+        "drafterId": "kylie",
+        "text": "Kylie, Chaotic Good Casserole went +0 with 0 of 4 still in — Aaliyah at #3 scoring zero points as the first torch snuffed is a wound that never stopped bleeding."
+      },
+      {
+        "drafterId": "taylor",
+        "text": "Taylor, 31 points, a 1.25 GPA, and Ana at 1 point — Voice Actors and Suplexes got pinned in the first round and never got back up."
+      }
+    ],
+    "awards": [
+      {
+        "label": "Draft of the week",
+        "drafterId": "tami",
+        "text": "Tami is the only drafter who scored at all this episode, adding +21 while her own picks were being eliminated."
+      },
+      {
+        "label": "Ouch of the week",
+        "drafterId": "tim",
+        "text": "Tim's 73 points and 2.75 GPA deserved better than an outlook that reads eliminated from contention with 0 on the table."
+      }
+    ],
+    "generatedAt": "2026-12-17T11:30:10.889Z",
+    "model": "claude-opus-5",
+    "sourceHash": "89112dabf75d"
   }
 }

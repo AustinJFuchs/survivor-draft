@@ -1,0 +1,27 @@
+{
+  "headline": "Tami's leftover gamble becomes a crown: Sharonda carries the season",
+  "howItWent": "Family, this draft was won at the very bottom of the board. Kylie drew first blood when Aaliyah went out first — zero points from a number three pick, and she never climbed out of that hole, finishing fifth... no, fourth, at 35. Taylor's voice actors and suplexes took 31 and a single badge. Austin built Counselors and Cattle on Tovuto muscle and hung at 52 with Eric still breathing. And for a long stretch, Tim's Farmhands Collective looked like the story of the season — Merge Machine, Jury Duty, four picks who kept showing up at tribal and kept paying him off, 73 points at the end. But Tami, with a draft GPA of 2.2 and a roster that included a quit and a third boot, had the one thing nobody else had: the leftover. Pick twenty-one. Sharonda. Thirty-six points and counting. On the night the crown got heavy — Mike's torch snuffed, Angelica's right behind it, both of them Tami's — she still banked twenty-one points, because immunity and reward kept landing on the same neck. Five badges. Seventy-eight points. Nothing left on the table and nobody able to catch her. Tami takes the family prize.",
+  "mvpLine": "Sharonda Cox was the engine of this entire season — 36 points, immunity when it mattered, the endgame threat everyone saw coming and nobody moved on.",
+  "pickLine": "The leftover at #21 finished as the number one castaway on the board, which means Tami won this draft with the pick nobody wanted.",
+  "bustLine": "Aaliyah went third overall and first out the door — zero points, rank 21, and a hole Kylie could never dig out of.",
+  "signoff": "Grab your torches, family. Draft night comes again.",
+  "champion": [
+    "tami"
+  ],
+  "mvp": "sharonda-cox",
+  "pickOfYear": {
+    "drafterId": "tami",
+    "contestantSlug": "sharonda-cox",
+    "pick": 21,
+    "rank": 1
+  },
+  "bustOfYear": {
+    "drafterId": "kylie",
+    "contestantSlug": "aaliyah-puglia",
+    "pick": 3,
+    "rank": 21
+  },
+  "generatedAt": "2026-12-17T11:30:27.398Z",
+  "model": "claude-opus-5",
+  "sourceHash": "e9d76d639792"
+}
