@@ -1453,6 +1453,28 @@
         "Season in review generated"
       ],
       "episode": 13
+    },
+    {
+      "id": "2026-12-18T17:58:20.696Z",
+      "at": "2026-12-18T17:58:20.696Z",
+      "source": "pipeline",
+      "summary": "4 castaways' wiki entries got touched up. Claude rewrote 4 castaway profiles, 3 team summaries refreshed, and the State of the Draft was rewritten.",
+      "details": [
+        "Bio updated for Cristian",
+        "Trivia updated for Devin",
+        "Bio updated for Maggie",
+        "Trivia updated for Sharonda",
+        "Profile rewritten for Cristian",
+        "Profile rewritten for Devin",
+        "Profile rewritten for Maggie",
+        "Profile rewritten for Sharonda",
+        "Team summary refreshed for Kylie",
+        "Team summary refreshed for Tami",
+        "Team summary refreshed for Tim",
+        "State of the Draft rewritten (Ep 13)",
+        "Season in review generated"
+      ],
+      "episode": 13
     }
   ],
   "state": {
@@ -1688,7 +1710,7 @@
         "trivia": "a0356c9e5763",
         "qa": "534f0268e86e",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "alexis-levine": {
         "birthdate": "1992-03-27",
@@ -1714,7 +1736,7 @@
         "trivia": "5862f95dd57e",
         "qa": "2cc42f03772a",
         "photos": 1,
-        "alliances": 0
+        "alliances": 2
       },
       "carter-krull": {
         "birthdate": "2001-05-20",
@@ -1723,16 +1745,16 @@
         "trivia": "f5503088e76e",
         "qa": "f412ab424734",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "cristian-chavez": {
         "birthdate": "2000-05-10",
-        "bio": "fafd4165555e",
+        "bio": "2b98d952d144",
         "threeWords": "6a473d14090b",
         "trivia": "bf39cb468039",
         "qa": "591587a9d2b0",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "danny-kilby": {
         "birthdate": "1996-02-11",
@@ -1741,16 +1763,16 @@
         "trivia": "795f411527e0",
         "qa": "88dc55900c8d",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "devin-way": {
         "birthdate": "1992-05-31",
         "bio": "90be25c66dd7",
         "threeWords": "e4f8afbfe0a9",
-        "trivia": "89f5725f6b71",
+        "trivia": "1cf7c8fd5008",
         "qa": "84246fe05788",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "eric-macksoud": {
         "birthdate": "1991-10-05",
@@ -1759,7 +1781,7 @@
         "trivia": "bf25aabcb2c0",
         "qa": "e8c0d284f23c",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "jelly-loblack": {
         "birthdate": "1996-08-12",
@@ -1768,7 +1790,7 @@
         "trivia": "1c2c8fef2f00",
         "qa": "c58c1f6b825f",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "jenna-doore": {
         "birthdate": "1995-04-27",
@@ -1776,7 +1798,7 @@
         "threeWords": "4023a392b640",
         "qa": "602c86c8bdb1",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "kristin-flickinger": {
         "birthdate": "1977-04-05",
@@ -1794,7 +1816,7 @@
         "trivia": "1546b3c4e1d9",
         "qa": "fb7b2a2af3f6",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "linnea-capobianco": {
         "birthdate": "2000-04-29",
@@ -1806,12 +1828,12 @@
         "alliances": 0
       },
       "maggie-nestor": {
-        "bio": "6313a7c5af0d",
+        "bio": "da51c8b518bc",
         "threeWords": "af5b396d7e6f",
         "trivia": "1690114a5392",
         "qa": "604032ca6694",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "mike-pinsky": {
         "birthdate": "1993-05-10",
@@ -1820,7 +1842,7 @@
         "trivia": "6c12a728efe8",
         "qa": "b47fe8d83d9d",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "ori-jean-charles": {
         "birthdate": "1998-12-31",
@@ -1829,7 +1851,7 @@
         "trivia": "c95a6a554a70",
         "qa": "07619a424d17",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "patt-cannaday": {
         "birthdate": "1992-12-08",
@@ -1837,7 +1859,7 @@
         "threeWords": "c3d0e847dd2a",
         "qa": "0a91d61ae07d",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "rob-antonson": {
         "birthdate": "1985-11-18",
@@ -1852,10 +1874,10 @@
         "birthdate": "1991-09-30",
         "bio": "4b78f9ea692a",
         "threeWords": "539670f32cc1",
-        "trivia": "1662d0422e81",
+        "trivia": "fecb61d52ae1",
         "qa": "7a7714f77f76",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       },
       "thien-an-nguyen": {
         "birthdate": "2001-08-22",
@@ -1864,7 +1886,7 @@
         "trivia": "2d0ed7f85302",
         "qa": "d793cb763812",
         "photos": 1,
-        "alliances": 0
+        "alliances": 1
       }
     },
     "commentary": {
@@ -1888,29 +1910,29 @@
       "ana-sani": "7071af320a76",
       "brady-booker": "68da5ea74d01",
       "carter-krull": "e46e2ff50c71",
-      "cristian-chavez": "c46a10d6b3c9",
+      "cristian-chavez": "c519f40ed5d4",
       "danny-kilby": "46f8cb9c43d8",
-      "devin-way": "92dc6dcf869f",
+      "devin-way": "09d8fabaa29a",
       "eric-macksoud": "88525650d437",
       "jelly-loblack": "e0c71da0899c",
       "jenna-doore": "583c76795c19",
       "kristin-flickinger": "4c5709cbe759",
       "lewis-kelly": "53575bcc9ab5",
       "linnea-capobianco": "fbbd480c15bd",
-      "maggie-nestor": "59842484b9d2",
+      "maggie-nestor": "eee523cdf41c",
       "mike-pinsky": "40285dfa9789",
       "ori-jean-charles": "50fa16d8ea48",
       "patt-cannaday": "e0ca8ff270e1",
       "rob-antonson": "c4f687c69af9",
-      "sharonda-cox": "4a715645a839",
+      "sharonda-cox": "abe906cd9953",
       "thien-an-nguyen": "f771bf6a9116"
     },
     "teams": {
       "austin": "1a99deaa237b",
-      "kylie": "f6c82653357f",
-      "tami": "884d2b7c8ae0",
+      "kylie": "b4fbed7fc0a1",
+      "tami": "43dd2cf2ad7e",
       "taylor": "57ebb6eca3c8",
-      "tim": "0ae886fc26ec"
+      "tim": "bd5453412432"
     },
     "rundowns": {
       "0": "635052266722",
@@ -1926,7 +1948,7 @@
       "10": "2dd9c2aa5aa9",
       "11": "d2a5ec53d344",
       "12": "c4dbec1deff2",
-      "13": "4240e5a7333e"
+      "13": "8cf0762f53e3"
     },
     "events": [
       "extra-vote-brady-booker-advantage-found-3",
@@ -1955,7 +1977,7 @@
       "shot-in-the-dark-kristin-flickinger-shot-in-the-dark-8",
       "shot-in-the-dark-ori-jean-charles-shot-in-the-dark-6"
     ],
-    "review": "9ad607bdd4c9",
+    "review": "447b0b380c83",
     "overrides": {
       "notes": 0,
       "quotes": 0,
@@ -2023,6 +2045,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-17T18:10:25.577Z",
+  "lastCheckedAt": "2026-12-18T17:58:20.696Z",
   "quietChecks": 0
 }

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T18:08:53.863Z",
+  "syncedAt": "2026-12-18T17:56:46.978Z",
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Survivor_51",
     "survivorWiki": "https://survivor.fandom.com/wiki/Survivor_51"
@@ -524,6 +524,9 @@
       "votesAgainst": 6,
       "daysLasted": "3/26",
       "birthdate": "2001-04-21",
+      "alliances": [
+        "Helicopter Alliance"
+      ],
       "bio": "After losing the first Immunity Challenge, Aaliyah targeted outsider Jenna Doore while also suggesting potentially going against Brady Booker for his intense personality. This information quickly found its way back to Brady, who swiftly turned the target back onto Aaliyah, leading to her getting voted out on Day 3 in 21st place.",
       "threeWords": [
         "confident",
@@ -688,6 +691,10 @@
       "votesAgainst": 9,
       "daysLasted": "14/26",
       "birthdate": "1998-12-10",
+      "alliances": [
+        "Helicopter Alliance (affiliated)",
+        "Salt of the Earth (affiliated)"
+      ],
       "bio": "Brady Booker, also known by his professional name Bodhi Hayward, is a castaway from Survivor 51.\n\nBrady began on the Toka tribe, where he was blindsided when his close ally Patt Cannaday was eliminated. After remaining on Toka during the tribe swap, his controlling gameplay strained his relationships with several tribemates, including his ally Mike Pinsky. At the merge, he attempted to reunite the original Toka members but his aggressive personality and broken alliances made him the primary target by the majority. Ultimately, he was given the boot in a vote of 9–4, finishing in 13th place. He then elected to withdraw from the jury to tend on his injured thumb.",
       "threeWords": [
         "enthusiastic",
@@ -752,6 +759,9 @@
       "votesAgainst": 6,
       "daysLasted": "19/26",
       "birthdate": "2001-05-20",
+      "alliances": [
+        "Salt of the Earth"
+      ],
       "bio": "After losing both of his closest allies by Day 6, Carter chose to mutiny from Savu to Toka. After the merge, Carter attempted to cobble together a majority alliance. However, they quickly found their numbers decimated by the game's twists. After betraying Maggie Nestor and Thien An Nguyen to try and appease the majority alliance, Carter found himself voted out in 8th place for being the largest physical threat remaining.",
       "threeWords": [
         "adventurous",
@@ -822,7 +832,10 @@
       "votesAgainst": 5,
       "daysLasted": "21/26",
       "birthdate": "2000-05-10",
-      "bio": "On Savu, Cristian established close bonds with Sharonda Cox and Kristin Flickinger, later positioning himself between the Salt and Helicopter alliances at the merge. Cristian leveraged his social connections to successfully obtain Carter Krull's Hidden Immunity Idol while relaying information to Sharonda. However, his perceived threat level and unwavering loyalty to Sharonda ultimately proved to be his undoing, as his attempts to acquire additional advantages raised suspicions among his allies, resulting in his blindside in 7th place with an idol in his possession.",
+      "alliances": [
+        "Salt of the Earth"
+      ],
+      "bio": "On Savu, Cristian established close bonds with Sharonda Cox and Kristin Flickinger, later positioning himself between the Salt of the Earth and Helicopter alliances at the merge. Cristian leveraged his social connections to successfully obtain Carter Krull's Hidden Immunity Idol while relaying information to Sharonda. However, his perceived threat level and unwavering loyalty to Sharonda ultimately proved to be his undoing, as his attempts to acquire additional advantages raised suspicions among his allies, resulting in his blindside in 7th place with an idol in his possession.",
       "threeWords": [
         "fun",
         "chaotic",
@@ -888,6 +901,9 @@
       "votesAgainst": 6,
       "daysLasted": "15/26",
       "birthdate": "1996-02-11",
+      "alliances": [
+        "Salt of the Earth"
+      ],
       "bio": "Starting on Toka, Kilby formed close relationships with several of his tribemates. Following the tribe switch, Kilby moved to Dina and found himself outnumbered by the Savu majority. After Maggie Nestor visited and gave him an Extra Vote, Kilby orchestrated a 4–4 deadlock and adamantly refused to turn against his ally Lewis Kelly, forcing the opposing alliance to sacrifice Linnea Capobianco. Kilby entered the merge and reconnected with his original allies, forming a majority where they targeted Devin Way and Jelly Loblack during the Double Duo twist. However, after Jelly successfully played her idol and Cristian Chavez's Shot in the Dark play also successfully saved him and Carter Krull, Devin's lone remaining vote eliminated Kilby and Kristin Flickinger, with Kilby placing 11th.",
       "threeWords": [
         "wacky",
@@ -950,6 +966,9 @@
       "votesAgainst": 10,
       "daysLasted": "26/26",
       "birthdate": "1992-05-31",
+      "alliances": [
+        "Helicopter Alliance"
+      ],
       "bio": "Devin quickly formed an inseparable bond with Jelly Loblack and established the Helicopter Alliance, employing a strategy he dubbed \"weaponized honesty\" to navigate the game. Though his outspoken nature and close partnership with Jelly made him a target at the merge, her successful Hidden Immunity Idol play propelled their alliance into a position of power. Devin's attempts to assert his strategic independence in the endgame were repeatedly undermined by Jelly and Sharonda Cox, who perceived his actions as jury pandering. Nevertheless, Devin remained loyal to the alliance and reached the Final Tribal Council after defeating Jelly in the fire-making challenge. There, Devin defended his confrontational gameplay as a deliberate combination of honesty, loyalty, and strategic mischief, citing his role in Lewis Kelly's elimination. However, the jury ultimately favored Sharonda's superior social and strategic maneuvering over Devin's approach, resulting in him tying with Eric Macksoud for a runners-up finish in a 9–0–0 vote.",
       "threeWords": [
         "charming",
@@ -1001,7 +1020,8 @@
       "trivia": [
         "Devin had the first confessional of Survivor 51.",
         "Devin is the first castaway whose sole vote caused the elimination of two other castaways in a single Tribal Council.",
-        "Devin is the first victim of the Safety Without Choice advantage."
+        "Devin is the first victim of the Safety Without Choice advantage.",
+        "Devin is the highest-placing member of the original Toka tribe."
       ],
       "pageUrl": "https://survivor.fandom.com/wiki/Devin_Way",
       "photos": [
@@ -1016,6 +1036,9 @@
       "votesAgainst": 11,
       "daysLasted": "26/26",
       "birthdate": "1991-10-05",
+      "alliances": [
+        "Helicopter Alliance (affiliated)"
+      ],
       "bio": "Starting on the Savu tribe, Eric's eccentric personality quickly alienated several of his tribemates, though his relationships with Alexis Levine and Sharonda Cox allowed him to survive his first Tribal Council. Following the merge, Eric frequently found himself on the outskirts of the majority alliance, relying on his social connections and perceived lack of win equity to remain in the game. His unsuccessful attempt to target Jelly Loblack strained his relationship with Sharonda, further diminishing his strategic agency. Nevertheless, Eric capitalized on his underdog status and surprisingly won the Final Immunity Challenge, electing to take Sharonda to the end. At the Final Tribal Council, Eric emphasized his social awareness, authenticity, and deliberate efforts to downplay his threat level. However, the jury remained unconvinced of his strategic influence, resulting in him tying with Devin Way for second place in a 9–0–0 vote, with Sharonda clinching the victory instead.",
       "threeWords": [
         "animated",
@@ -1080,6 +1103,9 @@
       "votesAgainst": 9,
       "daysLasted": "25/26",
       "birthdate": "1996-08-12",
+      "alliances": [
+        "Helicopter Alliance"
+      ],
       "bio": "Early on, Jelly established a close alliance with Devin Way, though a series of blindsides left her in a precarious position during the pre-merge. Her conspicuous partnership with Devin made them a prime target following the merge, prompting Jelly to successfully play her Hidden Immunity Idol, negating eight votes and orchestrating the eliminations of Danny Kilby and Kristin Flickinger instead. Alongside Devin and Sharonda Cox, Jelly gained control of the game through the Helicopter Alliance, demonstrating her strategic independence by occasionally going against Devin's wishes. However, after Eric Macksoud won the Final Immunity Challenge and elected to take Sharonda to the end, Jelly was forced to compete against Devin in a historic fire-making challenge, ultimately falling short of the Final Tribal Council and finishing in 4th place.",
       "threeWords": [
         "curious",
@@ -1146,6 +1172,9 @@
       "votesAgainst": 6,
       "daysLasted": "9/26",
       "birthdate": "1995-04-27",
+      "alliances": [
+        "Salt of the Earth (affiliated)"
+      ],
       "bio": "On Toka, Jenna's reserved personality made her an early target, particularly for Devin Way. However, she survived her first Tribal Council by successfully shifting the target onto Aaliyah Puglia. Following the tribe switch, Jenna joined Savu, where she attempted to keep the original Toka united. However, she was unaware of Devin and Jelly Loblack's secret alliance with Ori Jean-Charles, ultimately leading to her blindside in a 4–1 vote, finishing in 17th place.",
       "threeWords": [
         "empathetic",
@@ -1267,6 +1296,9 @@
       "votesAgainst": 8,
       "daysLasted": "17/26",
       "birthdate": "1997-10-03",
+      "alliances": [
+        "Salt of the Earth"
+      ],
       "bio": "Lewis began the game by volunteering for Exile Island, where he failed to obtain a Hidden Immunity Idol before joining Toka. There, he became a pivotal swing vote in blindsiding Patt Cannaday. After switching to Dina, Lewis found himself outnumbered but a play of two Extra Votes and his ally Danny Kilby's adamant refusal to turn against him forced a deadlock that eliminated Linnea Capobianco. At the merge, Lewis emerged as a challenge threat and subsequently a major target. Knowing he was in danger, Lewis volunteered for the Million-Dollar Coin Flip, which could grant him immunity and an idol or immediately eliminate him. He called “fire,” but the coin landed on “water,” ending his game in 10th place.",
       "threeWords": [
         "cheeky",
@@ -1391,7 +1423,10 @@
       "challengeWins": 6,
       "votesAgainst": 7,
       "daysLasted": "18/26",
-      "bio": "A member of Toka, Maggie indirectly contributed to the early elimination of Linnea Capobianco after giving extra votes to her allies Danny Kilby and Lewis Kelly. After the merge, Maggie remained a steadfast member of the Salt Alliance. However, after targeting Devin Way for trying to deceive her with a fake Hidden Immunity Idol, Sharonda Cox was successfully able to turn Maggie's alliance against her, blindsiding her in 9th place.",
+      "alliances": [
+        "Salt of the Earth"
+      ],
+      "bio": "A member of Toka, Maggie indirectly contributed to the early elimination of Linnea Capobianco after giving extra votes to her allies Danny Kilby and Lewis Kelly. After the merge, Maggie remained a steadfast member of the Salt of the Earth Alliance. However, after targeting Devin Way for trying to deceive her with a fake Hidden Immunity Idol, Sharonda Cox was successfully able to turn Maggie's alliance against her, blindsiding her in 9th place.",
       "threeWords": [
         "joyful",
         "intentional",
@@ -1453,6 +1488,9 @@
       "votesAgainst": 5,
       "daysLasted": "24/26",
       "birthdate": "1993-05-10",
+      "alliances": [
+        "Helicopter Alliance (affiliated)"
+      ],
       "bio": "Initially on Toka, Mike found himself in a comfortable position within the Big Five alliance before the blindside of Patt Cannaday left him in the minority. Despite his rigid strategic approach alienating several of his tribemates, Mike emerged as a pivotal swing vote at the merge, turning against his former ally Brady Booker and eventually aligning himself with Sharonda Cox at the expense of Carter Krull. His newfound allegiances and three individual immunity wins allowed him to navigate the latter stages of the game. However, his challenge prowess ultimately proved to be his downfall, as the remaining castaways deemed him too dangerous to keep heading into the Final Immunity Challenge, resulting in his unanimous elimination in 5th place.",
       "threeWords": [
         "enthusiastic",
@@ -1513,6 +1551,9 @@
       "votesAgainst": 2,
       "daysLasted": "12/26",
       "birthdate": "1998-12-31",
+      "alliances": [
+        "Helicopter Alliance"
+      ],
       "bio": "Ori began on the Savu tribe, where his calm personality and physical strength made him a valuable tribemate. He formed a close alliance with Sharonda Cox while maintaining connections with Devin Way and Jelly Loblack through their Day 1 Helicopter Alliance. Following the tribe swap, Ori remained on Savu and reunited with Devin and Jelly, successfully working with them to eliminate the outsiders. However, after a series of Immunity Challenge losses left Savu with only three members, Ori found himself on the bottom. Despite attempting to turn Devin and Jelly against each other, Ori failed to shift the target away from him. His Shot in the Dark play was unsuccessful, resulting in his 2–0 elimination, placing 14th.",
       "threeWords": [
         "consistent",
@@ -1578,6 +1619,9 @@
       "votesAgainst": 6,
       "daysLasted": "7/26",
       "birthdate": "1992-12-08",
+      "alliances": [
+        "Helicopter Alliance (affiliated)"
+      ],
       "bio": "Patt began the game on the Toka tribe, where her outgoing personality and approachable nature quickly secured a comfortable position within a five-person alliance. After Toka lost the Immunity Challenge, Patt and her allies attempted to eliminate Danny Kilby, unaware that he and Thien An Nguyen had rallied the opposing faction to overturn their majority. With the swing-votes siding against her, Patt's previously secure position collapsed, resulting in her elimination in a 6–5 blindside, finishing in 18th place.",
       "threeWords": [
         "goofy",
@@ -1700,6 +1744,9 @@
       "votesAgainst": 0,
       "daysLasted": "26/26",
       "birthdate": "1991-09-30",
+      "alliances": [
+        "Helicopter Alliance"
+      ],
       "bio": "Sharonda Renee Cox is the Sole Survivor of Survivor 51.\n\nSharonda established herself as a socially adept player, forming strong relationships with her tribemates while maintaining her Day 1 commitment to the Helicopter Alliance. Following the merge, Sharonda emerged as the strategic centerpiece of the alliance, leveraging her relationships to gather information and orchestrate consecutive blindsides Despite her considerable strategic influence, Sharonda managed to evade detection by allowing her more outspoken allies to serve as shields. Her willingness to prioritize her own game was further demonstrated by her use of the Safety Without Choice advantage and her decision to blindside Thien An Nguyen against Devin Way's wishes. Her strong social game ultimately culminated in Eric Macksoud taking her to the Final Tribal Council, where she articulated how she capitalized on being underestimated to dictate the game's direction without drawing attention to herself. The jury recognized her strategic dominance and social maneuverability, unanimously awarding her the title of Sole Survivor in a 9–0–0 vote, making her the first woman in Survivor history to play a perfect game.",
       "threeWords": [
         "charismatic",
@@ -1749,12 +1796,10 @@
         }
       ],
       "trivia": [
-        "Sharonda is the highest-placing woman from the original Savu tribe.",
-        "She is also the highest-placing woman from the post-expansion Dina tribe.",
         "Sharonda is the first castaway to obtain, and by extension the first to use, the Safety Without Choice advantage.",
         "Sharonda is the seventh Black Sole Survivor, following Vecepia Towery, Earl Cole, Jeremy Collins, Wendell Holland, Maryanne Oketch, and Kyle Fraser.",
-        "Sharonda is the sixth winner to receive every jury vote, after Earl, J.T. Thomas, John Cochran, Jeremy, and Adam Klein.",
-        "She is the first woman to receive every jury vote.",
+        "Sharonda is the sixth winner to receive every jury vote on Survivor, following Earl Cole, J.T. Thomas, John Cochran, Jeremy Collins, and Adam Klein.",
+        "She is the first woman to achieve this feat.",
         "She is also the third person to play a Perfect Game, receiving every jury vote and having no votes cast against her, after J.T. and Cochran.",
         "She is the first woman and first person of color to play a Perfect Game.",
         "Sharonda holds the record for the most Jury votes received by a woman in a single season, with 9."
@@ -1772,6 +1817,9 @@
       "votesAgainst": 8,
       "daysLasted": "23/26",
       "birthdate": "2001-08-22",
+      "alliances": [
+        "Salt of the Earth"
+      ],
       "bio": "Starting on the Toka tribe, Thien An built strong social bonds with several of her tribemates, leveraging these relationships to orchestrate the blindside of Patt Cannaday. Despite her early strategic success, Thien An found herself relegated to the minority following the merge as her allies were systematically eliminated. Her resilience, challenge prowess, and numerous connections on the jury ultimately made her a threatening endgame opponent, prompting Jelly Loblack and Sharonda Cox to turn against her, leading to a 6th place finish.",
       "threeWords": [
         "quick-witted",

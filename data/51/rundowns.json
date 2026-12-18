@@ -574,44 +574,44 @@
     "key": "13",
     "episode": 13,
     "eliminations": 18,
-    "headline": "Two torches snuffed, one leftover queen still standing tall",
-    "overview": "Family, the gap is real. Tami sits at 78 points after a monster +21, and here's the kicker — she lost Angelica Loblack and Mike Pinsky this episode and still gained ground, because Sharonda, the #21 leftover, is at 36 points and still in. Tim's 68 and Austin's 47 each got +3 and each have 5 on the table, but both are listed eliminated from contention. Kylie (35) and Taylor (31) took zeroes with nobody left standing. Five drafts, one with a castaway who keeps winning immunity. That's the whole column.",
+    "headline": "Two torches snuffed, one leftover reigns, and the crown still wobbles",
+    "overview": "Five drafts, one night, and the gap just became a canyon. Tami sits at 78 points after a monstrous +21, the only drafter whose outlook reads alive, even with 0 on the table and two torches lost this episode. Tim holds 68 with a +3 and 5 on the table, but the outlook says eliminated from contention. Austin's 47 tells the same story — Eric alive, 5 on the table, no path. Kylie's 35 and Taylor's 31 both posted +0 with 0 of 4 still in and 0 on the table. Four drafts are spectating. One is still playing.",
     "lines": [
       {
         "drafterId": "tami",
-        "text": "Tami lost two torches in one night and still banked +21 — that's what a 36-point leftover named Sharonda does for a draft, badges and all."
+        "text": "She lost Mike Pinsky AND Angelica Loblack and still banked +21 — because Sharonda, the leftover pick #21 who graded out as rank 1, is sitting on 36 points with immunity around her neck."
       },
       {
         "drafterId": "tim",
-        "text": "Tim's Tovuto Farmhands sit at 68 with Devin (21 pts) still alive and 5 on the table, but the outlook says eliminated from contention — the math got there before the torches did."
+        "text": "Sixty-eight points, a 2.75 draft GPA, Merge Machine and Jury Duty badges — and an outlook that says eliminated from contention, with Devin and 5 points on the table as the only thing left to play for."
       },
       {
         "drafterId": "austin",
-        "text": "Austin's Eric wore immunity and kept the lights on at 47 points, and that #16 steal is still the smartest thing on his card at a 2 draft GPA."
+        "text": "Eric at #16 graded out as rank 2 and he's still in the game with 21 points, but 47 total and a 2.0 GPA means Jenna at #6 for 4 points is still sitting in the cooler."
       },
       {
         "drafterId": "kylie",
-        "text": "Kylie posted +0 with 0 of 4 still in, and taking Aaliyah at #3 for a 21st-ranked finish is a scar the Chaotic Good Casserole will be reheating all offseason."
+        "text": "Zero points this episode, zero of four still in, zero on the table — Chaos, Counsel & Cuisine served everything early and Aaliyah going out first for 0 points is a wound that never closed."
       },
       {
         "drafterId": "taylor",
-        "text": "Taylor's 31 points and 1.25 draft GPA are the basement of this season, though Brady at #19 for 11 points proves the eye was occasionally open."
+        "text": "A 1.25 draft GPA, 31 points, and Kristin taken at #2 grading out as rank 12 — Taylor's entire roster is on the jury bench or already home."
       }
     ],
     "awards": [
       {
         "label": "Draft of the week",
         "drafterId": "tami",
-        "text": "Dropping Rob's 2 points, surviving two eliminations, and still adding 21 — the Leftover Dynasty earned the name."
+        "text": "Twenty-one points in a single episode and the last live outlook in the family — Leftover Luck is doing heavy lifting."
       },
       {
         "label": "Ouch of the week",
-        "drafterId": "kylie",
-        "text": "Zero points, zero castaways left, and zero on the table — the casserole is officially cold."
+        "drafterId": "taylor",
+        "text": "Last place at 31 points with a +0, nobody left in the game, and nothing on the table."
       }
     ],
-    "generatedAt": "2026-12-17T18:10:06.368Z",
+    "generatedAt": "2026-12-18T17:58:03.174Z",
     "model": "claude-opus-5",
-    "sourceHash": "64d3e37df57b"
+    "sourceHash": "fec327133d22"
   }
 }

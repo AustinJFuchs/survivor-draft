@@ -66,16 +66,16 @@
   },
   "cristian-chavez": {
     "slug": "cristian-chavez",
-    "summary": "Cristian is a 26-year-old HR head from Salt Lake City who calls himself fun, chaotic, and loud. He's a dad who loves competition, baking, philosophy, and feeding ducks, and he grew up running backyard challenges his father built for him. Warm with everyone, cutthroat when he decides he needs to be.",
+    "summary": "Cristian is a 26-year-old HR head from Salt Lake City who describes himself as fun, chaotic, and loud. He's a dad who earned his master's at 21, bakes, loves philosophy, and feeds ducks. He grew up running backyard challenges his father built for him, and he still loves competing.",
     "bullets": [
-      "Earned his master's degree at 21, the accomplishment he's proudest of",
-      "Played his Shot in the Dark successfully and saved another player with it",
-      "Talked Carter out of his Hidden Immunity Idol, then was blindsided in 7th holding one",
-      "Strong aversion to worms; can't stand logical inconsistencies"
+      "First player to use a Shot in the Dark to save someone else",
+      "Talked Carter Krull's hidden immunity idol out of him using social bonds",
+      "Blindsided in 7th place with an idol still in his pocket",
+      "Wants to play like a mix of Tai, Cirie, Tony and Carolyn"
     ],
-    "generatedAt": "2026-12-11T06:17:47.799Z",
+    "generatedAt": "2026-12-18T17:56:55.599Z",
     "model": "claude-opus-5",
-    "sourceHash": "e82fca74a053"
+    "sourceHash": "3f05bc0d2f37"
   },
   "danny-kilby": {
     "slug": "danny-kilby",
@@ -92,16 +92,16 @@
   },
   "devin-way": {
     "slug": "devin-way",
-    "summary": "Devin is a 33-year-old actor from Lufkin, Texas, now in Los Angeles, who plays loud, loyal, and openly. He calls his approach \"weaponized honesty\": tell the truth, stay with your people, and stir up a little mischief along the way. Charming and playful, he credits his grandmother MoeMoe as his model for strength.",
+    "summary": "Devin is an actor from Lufkin, Texas, who plays with joy, loyalty, and a strategy he calls \"weaponized honesty.\" The seventh of thirteen siblings, he credits his grandmother MoeMoe as his inspiration and weekly D&D for teaching him to roll the dice and adapt.",
     "bullets": [
-      "Built the Helicopter Alliance with Jelly and stuck with her to the end",
-      "Weekly Dungeons & Dragons player who trusts the roll and the team",
-      "One of 13 siblings — number 7 in the lineup",
-      "Had the very first confessional of Survivor 51"
+      "Formed the Helicopter Alliance with his close partner Jelly Loblack",
+      "Won fire-making against Jelly to reach Final Tribal Council",
+      "Tied with Eric Macksoud as runner-up in a 9–0–0 vote",
+      "Line dances, does spoken word, reads comics, and loves karaoke"
     ],
-    "generatedAt": "2026-12-17T18:09:08.284Z",
+    "generatedAt": "2026-12-18T17:57:00.168Z",
     "model": "claude-opus-5",
-    "sourceHash": "6414ef25d997"
+    "sourceHash": "96bbcff026e7"
   },
   "eric-macksoud": {
     "slug": "eric-macksoud",
@@ -183,16 +183,16 @@
   },
   "maggie-nestor": {
     "slug": "maggie-nestor",
-    "summary": "Maggie is a 40-year-old West Virginia farmer who waited 25 years for this shot, having fallen for Survivor at 15. She describes herself as joyful, intentional, and redneck, and she's proudest of the life she and her husband built with their three kids.",
+    "summary": "Maggie is a 40-year-old farmer from West Virginia who has waited 25 years for this chance. She describes herself as joyful, intentional, and redneck, and credits her faith, her husband, and her three kids as the heart of her life. On the island, she plays generously and boldly.",
     "bullets": [
-      "First castaway to live in West Virginia during filming",
-      "First player to hold two Extra Votes at once — and gave both away",
-      "Hobbies run from pole vaulting and hunting to guitar and cooking",
-      "Loyal Salt Alliance member, blindsided in 9th place"
+      "First Survivor contestant living in West Virginia during filming",
+      "First player to hold two Extra Votes at once — and give both away",
+      "Hobbies range from pole vaulting and hunting to guitar and cooking",
+      "Identifies most with Parvati; blindsided in 9th place"
     ],
-    "generatedAt": "2026-12-12T06:16:08.048Z",
+    "generatedAt": "2026-12-18T17:57:03.646Z",
     "model": "claude-opus-5",
-    "sourceHash": "6fcad4b84109"
+    "sourceHash": "a3f92873d4fa"
   },
   "mike-pinsky": {
     "slug": "mike-pinsky",
@@ -248,16 +248,16 @@
   },
   "sharonda-cox": {
     "slug": "sharonda-cox",
-    "summary": "Sharonda is an OB/GYN resident from Pompano Beach who grew up in a single-parent household and credits her grandparents for everything. She came to Survivor to meet a bolder version of herself and show kids from places like hers what's possible. Warm, steady, and quietly sharp, she let louder allies take the spotlight.",
+    "summary": "Sharonda is an OB/GYN resident from Pompano Beach who credits her grandparents and a hardworking single mother for everything she has. She came to Survivor to meet a bolder version of herself and to show kids from her hometown what's possible. Warm, steady, and quietly strategic, she won Survivor 51 in a unanimous 9–0 vote.",
     "bullets": [
-      "Sole Survivor of Survivor 51, winning a unanimous 9–0–0 vote",
       "First woman and first person of color to play a Perfect Game",
-      "Kept her Day 1 Helicopter Alliance promise while orchestrating back-to-back blindsides",
-      "First chair violinist who played at Disney; also a NASA-loving science nerd"
+      "Played violin at Disney as first chair in orchestra; also a NASA nerd",
+      "First castaway to find and use the Safety Without Choice advantage",
+      "Fishes, reads, and watches sports with her husband; cannot stand loud chewers"
     ],
-    "generatedAt": "2026-12-17T18:09:19.728Z",
+    "generatedAt": "2026-12-18T17:57:07.994Z",
     "model": "claude-opus-5",
-    "sourceHash": "81f00f6e475a"
+    "sourceHash": "77300ae80231"
   },
   "thien-an-nguyen": {
     "slug": "thien-an-nguyen",
