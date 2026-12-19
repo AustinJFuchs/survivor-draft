@@ -1475,6 +1475,18 @@
         "Season in review generated"
       ],
       "episode": 13
+    },
+    {
+      "id": "2026-12-19T17:24:48.416Z",
+      "at": "2026-12-19T17:24:48.416Z",
+      "source": "pipeline",
+      "summary": "1 castaway's wiki entry got touched up. Claude rewrote 1 castaway profile and 1 team summary refreshed.",
+      "details": [
+        "Bio updated for Carter",
+        "Profile rewritten for Carter",
+        "Team summary refreshed for Austin"
+      ],
+      "episode": 13
     }
   ],
   "state": {
@@ -1740,7 +1752,7 @@
       },
       "carter-krull": {
         "birthdate": "2001-05-20",
-        "bio": "94f6b6a78ba6",
+        "bio": "1076d2913974",
         "threeWords": "4a7fee5fc36a",
         "trivia": "f5503088e76e",
         "qa": "f412ab424734",
@@ -1909,7 +1921,7 @@
       "alexis-levine": "a24ad41e9ce7",
       "ana-sani": "7071af320a76",
       "brady-booker": "68da5ea74d01",
-      "carter-krull": "e46e2ff50c71",
+      "carter-krull": "d61756227283",
       "cristian-chavez": "c519f40ed5d4",
       "danny-kilby": "46f8cb9c43d8",
       "devin-way": "09d8fabaa29a",
@@ -1928,7 +1940,7 @@
       "thien-an-nguyen": "f771bf6a9116"
     },
     "teams": {
-      "austin": "1a99deaa237b",
+      "austin": "4ed7947ff861",
       "kylie": "b4fbed7fc0a1",
       "tami": "43dd2cf2ad7e",
       "taylor": "57ebb6eca3c8",
@@ -2045,6 +2057,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-18T17:58:20.696Z",
+  "lastCheckedAt": "2026-12-19T17:24:48.416Z",
   "quietChecks": 0
 }

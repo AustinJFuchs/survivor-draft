@@ -2,24 +2,24 @@
   "austin": {
     "drafterId": "austin",
     "nickname": "Counselors and Cattle",
-    "summary": "Austin, drafting fifth means you take what the board gives you, and the board gave you Eric at pick #16 — rank 2 of 21, 21 pts, the steal of this whole draft. Trouble is, Linnea and Jenna went out in Eps 5 and 4 and left you digging out of a hole all season. You sit rank 3 of 5 with 47 counted points, eliminated from contention with 5 points still on the table and the leader at 78. Ep 3 gave you +8; Ep 11 gave you +1. That's the story.",
+    "summary": "Austin, drafting fifth, you waited and you pounced — Eric at pick #16 ranks 2, and that's the steal of this whole draft. He's your one still in the game, 1 of 4. The rest? Jenna at pick #6 ranking 17 stung, and two early exits left you at 47 counted points, rank 3 of 5, eliminated from contention with the leader at 78. Ep 3 gave you +8. Pride intact.",
     "bullets": [
       {
         "label": "Carrying the load",
-        "text": "Eric Macksoud, your pick #16 mental health counselor, is still in the game at 21 pts and rank 2 of 21 — he won the Final Immunity Challenge and finished runner-up from the underdog seat."
+        "text": "Eric, the animated counselor from Windsor Locks, is your engine with 21 pts and a rank of 2 of 21 — an A grade and the only name you have left standing."
       },
       {
         "label": "Cause for concern",
-        "text": "Jenna at pick #6 was the reach of the draft — ranked 17 of 21 with 4 pts after going out 4th in Ep 4 — and with Linnea gone in Ep 5 for 6 pts, half your roster was ash by the midpoint."
+        "text": "The front of your draft collapsed: Linnea went 6th voted out in Ep 5 for 6 pts and Jenna went 4th voted out in Ep 4 for 4 pts, two F grades sitting at the top of your board."
       },
       {
         "label": "Watch for",
-        "text": "Those last 5 points on the table and whether Eric can pad that rank-2 total before the credits roll — plus Carter's grade-A 16 pts as proof your late picks were the real draft."
+        "text": "You've got 5 points still on the table and only Eric to grab them — after a worst week of +1 in Ep 11, every move he makes is your whole scoreboard."
       }
     ],
-    "generatedAt": "2026-12-17T18:09:50.888Z",
+    "generatedAt": "2026-12-19T17:24:47.228Z",
     "model": "claude-opus-5",
-    "sourceHash": "af9debbbd5b5"
+    "sourceHash": "001eb48a87e6"
   },
   "kylie": {
     "drafterId": "kylie",

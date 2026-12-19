@@ -53,16 +53,16 @@
   },
   "carter-krull": {
     "slug": "carter-krull",
-    "summary": "Carter is a 24-year-old livestock farmer from Rock Rapids, Iowa, who calls himself adventurous, competitive and determined. He chases projects for the fun of them — a snow cone truck, a moving company, epoxy river tables — and credits his parents for teaching him to work hard and keep going.",
+    "summary": "Carter is a 24-year-old livestock farmer from Rock Rapids, Iowa, who calls himself adventurous, competitive, and determined. He credits his parents for teaching him to work hard and chase things down, and he keeps a bucket list he's actually checking off. Warm, busy, and always building something — whether it's a business or a table.",
     "bullets": [
-      "Builds epoxy river tables, inspired by a grandpa who built his own house",
-      "Co-founded a cross-country moving company named MOVE MOVE MOVE",
-      "Mutinied from Savu to Toka by Day 6; voted out in 8th",
-      "First player ever saved by someone else's Shot in the Dark"
+      "Started a moving company with a buddy, named MOVE MOVE MOVE",
+      "Makes epoxy river tables, inspired by his Grandpa Shaffer and a shop teacher",
+      "Also opened a snow cone truck, which he says got him in a tropical mood",
+      "Mutinied from Savu to Toka; finished 8th on Survivor 51"
     ],
-    "generatedAt": "2026-12-03T15:24:49.222Z",
+    "generatedAt": "2026-12-19T17:24:31.809Z",
     "model": "claude-opus-5",
-    "sourceHash": "7d0b1fce2bc2"
+    "sourceHash": "980cb77a68a9"
   },
   "cristian-chavez": {
     "slug": "cristian-chavez",
