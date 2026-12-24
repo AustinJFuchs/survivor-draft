@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T19:24:17.714Z",
+  "syncedAt": "2026-12-24T09:57:15.659Z",
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Survivor_51",
     "survivorWiki": "https://survivor.fandom.com/wiki/Survivor_51"
@@ -307,6 +307,7 @@
       "number": 13,
       "title": "Heavy is the Head That Wears the Crown",
       "airDate": "2026-12-16",
+      "synopsis": "The five castaways remaining (Sharonda, Jelly, Eric, Mike, and Devin) begin the finale after Thien An’s elimination. Devin’s “weaponized honesty” has again caused friction within the Helicopter Alliance, leaving him uncertain of his standing. He and Jelly then speak privately; Jelly apologizes and reaffirms that Devin is the most important person to her in the game, restoring the alliance’s core before the first immunity challenge. *Reward/Immunity Challenge: The first immunity challenge also carries a reward of steak, wine, and cheesecake. Sharonda wins immunity and chooses Jelly to share the meal. Over dinner, Sharonda and Jelly discuss whether Mike or Eric should be the next elimination. After this, the alliance holds firm at Tribal Council, and Mike is voted out, becoming the final member of the jury before the final four. *Immunity Challenge: The final immunity challenge is a multi-stage obstacle course that includes a tower, a crow’s nest, rolling a log, breaking a crate, finding a key, a teeter-totter net, untying robes, and a large whale puzzle. Eric, who has not previously won an individual immunity challenge, takes an early lead and completes the puzzle first, securing the necklace. He chooses Sharonda to join him in the final three, forcing Jelly and Devin into the fire-making challenge. *Firemaking Challenge: The fire-making duel becomes the longest in the show’s history: neither castaway burns through the rope after one hour and thirty-eight minutes, and both exhaust their materials, forcing an unprecedented restart. In the second round, Devin prevails, and Jelly becomes the final jury member. At Final Tribal Council, Eric frames his game around relationships and authenticity, citing his experience as a mental health counselor. Sharonda compares her gameplay to her profession as an OB-GYN, noting that scrubs do not reveal whether a person is a doctor, nurse, or custodial worker. Devin cites his loyalty to the Helicopter Alliance and his grandmother’s advice to protect their people. Jury questioning addresses how each finalist believes the jury perceives them, what parts of themselves they refuse to compromise, and when they have felt fearless in the game. After this, the jury votes, and Sharonda is named Sole Survivor in a unanimous decision, winning every vote cast. The result makes Sharonda the first champion of the Open Era and one of only three players to achieve a “perfect game” by never receiving a vote to be eliminated and then receiving all jury votes.",
       "aired": true,
       "rewardWinners": "Sharonda [Jelly]",
       "immunityWinners": "Sharonda; Eric [Sharonda]"
@@ -1423,6 +1424,7 @@
       "challengeWins": 6,
       "votesAgainst": 7,
       "daysLasted": "18/26",
+      "birthdate": "1985-09-21",
       "alliances": [
         "Salt of the Earth"
       ],
