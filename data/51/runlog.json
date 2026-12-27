@@ -1497,6 +1497,20 @@
         "Birthday added for Maggie"
       ],
       "episode": 13
+    },
+    {
+      "id": "2026-12-27T18:18:51.774Z",
+      "at": "2026-12-27T18:18:51.774Z",
+      "source": "pipeline",
+      "summary": "1 castaway's wiki entry got touched up. Claude rewrote 1 castaway profile, 1 team summary refreshed, and the State of the Draft was rewritten.",
+      "details": [
+        "Questionnaire updated for Kristin",
+        "Profile rewritten for Kristin",
+        "Team summary refreshed for Taylor",
+        "State of the Draft rewritten (Ep 13)",
+        "Season in review generated"
+      ],
+      "episode": 13
     }
   ],
   "state": {
@@ -1827,7 +1841,7 @@
         "bio": "6ee896bee7bb",
         "threeWords": "a729d1d36214",
         "trivia": "8f0897f21073",
-        "qa": "289a2803c835",
+        "qa": "9b75450fdce8",
         "photos": 1,
         "alliances": 0
       },
@@ -1939,7 +1953,7 @@
       "eric-macksoud": "88525650d437",
       "jelly-loblack": "e0c71da0899c",
       "jenna-doore": "583c76795c19",
-      "kristin-flickinger": "4c5709cbe759",
+      "kristin-flickinger": "5fc4d564b623",
       "lewis-kelly": "53575bcc9ab5",
       "linnea-capobianco": "fbbd480c15bd",
       "maggie-nestor": "eee523cdf41c",
@@ -1954,7 +1968,7 @@
       "austin": "4ed7947ff861",
       "kylie": "b4fbed7fc0a1",
       "tami": "43dd2cf2ad7e",
-      "taylor": "57ebb6eca3c8",
+      "taylor": "43d6d2f38544",
       "tim": "bd5453412432"
     },
     "rundowns": {
@@ -1971,7 +1985,7 @@
       "10": "2dd9c2aa5aa9",
       "11": "d2a5ec53d344",
       "12": "c4dbec1deff2",
-      "13": "8cf0762f53e3"
+      "13": "2f0553a0ce16"
     },
     "events": [
       "extra-vote-brady-booker-advantage-found-3",
@@ -2000,7 +2014,7 @@
       "shot-in-the-dark-kristin-flickinger-shot-in-the-dark-8",
       "shot-in-the-dark-ori-jean-charles-shot-in-the-dark-6"
     ],
-    "review": "447b0b380c83",
+    "review": "81944a9d2ac3",
     "overrides": {
       "notes": 0,
       "quotes": 0,
@@ -2068,6 +2082,6 @@
       "austin": "Austin"
     }
   },
-  "lastCheckedAt": "2026-12-26T17:53:24.225Z",
-  "quietChecks": 5
+  "lastCheckedAt": "2026-12-27T18:18:51.774Z",
+  "quietChecks": 0
 }

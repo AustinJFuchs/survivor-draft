@@ -574,44 +574,44 @@
     "key": "13",
     "episode": 13,
     "eliminations": 18,
-    "headline": "Two torches snuffed, one leftover reigns, and the crown still wobbles",
-    "overview": "Five drafts, one night, and the gap just became a canyon. Tami sits at 78 points after a monstrous +21, the only drafter whose outlook reads alive, even with 0 on the table and two torches lost this episode. Tim holds 68 with a +3 and 5 on the table, but the outlook says eliminated from contention. Austin's 47 tells the same story — Eric alive, 5 on the table, no path. Kylie's 35 and Taylor's 31 both posted +0 with 0 of 4 still in and 0 on the table. Four drafts are spectating. One is still playing.",
+    "headline": "Two torches snuffed, one leftover steal still wearing the crown",
+    "overview": "Family, gather 'round: Tami lost two castaways this episode — Angelica Loblack and Mike Pinsky — and still banked +21 to sit on 78 points, because leftover pick #21 Sharonda grabbed immunity, grabbed reward, and grabbed this draft by the throat. Tim's 68 and Austin's 47 each moved +3 with Devin and Eric alive and 5 on the table, but both are officially eliminated from contention. Kylie (35) and Taylor (31) posted goose eggs, zero of four still in, zero on the table. Five drafts, three castaways left, one torch still burning brightest.",
     "lines": [
       {
         "drafterId": "tami",
-        "text": "She lost Mike Pinsky AND Angelica Loblack and still banked +21 — because Sharonda, the leftover pick #21 who graded out as rank 1, is sitting on 36 points with immunity around her neck."
+        "text": "She lost Jelly AND Mike and somehow gained 21 points — that's a 2.2 draft GPA carried entirely by a leftover pick, and the Torch Collector, Leftover Luck, Kingmaker, Immunity Hoarder, Idol Whisperer badge rack says Tami is still standing."
       },
       {
         "drafterId": "tim",
-        "text": "Sixty-eight points, a 2.75 draft GPA, Merge Machine and Jury Duty badges — and an outlook that says eliminated from contention, with Devin and 5 points on the table as the only thing left to play for."
+        "text": "Best draft GPA in the family at 2.75, Devin alive at 21 points, 5 on the table — and still eliminated from contention, which is the cruelest sentence in this column."
       },
       {
         "drafterId": "austin",
-        "text": "Eric at #16 graded out as rank 2 and he's still in the game with 21 points, but 47 total and a 2.0 GPA means Jenna at #6 for 4 points is still sitting in the cooler."
+        "text": "Eric's immunity necklace was the difference between the fire and the jury bench, so Austin banks +3 and keeps 5 on the table, but 47 points is a long walk from 78."
       },
       {
         "drafterId": "kylie",
-        "text": "Zero points this episode, zero of four still in, zero on the table — Chaos, Counsel & Cuisine served everything early and Aaliyah going out first for 0 points is a wound that never closed."
+        "text": "Zero points, zero of four still in, zero on the table — Aaliyah at pick #3 going out first is the kind of reach that haunts a drafter all season."
       },
       {
         "drafterId": "taylor",
-        "text": "A 1.25 draft GPA, 31 points, and Kristin taken at #2 grading out as rank 12 — Taylor's entire roster is on the jury bench or already home."
+        "text": "The Snuffed Torch Hustlers earned the name honestly: four castaways, all out, 31 points, and a 1.25 draft GPA that's officially the floor of this family."
       }
     ],
     "awards": [
       {
         "label": "Draft of the week",
         "drafterId": "tami",
-        "text": "Twenty-one points in a single episode and the last live outlook in the family — Leftover Luck is doing heavy lifting."
+        "text": "Losing two castaways and still posting +21 because Sharonda took immunity and reward is the most Survivor thing that's happened all season."
       },
       {
         "label": "Ouch of the week",
-        "drafterId": "taylor",
-        "text": "Last place at 31 points with a +0, nobody left in the game, and nothing on the table."
+        "drafterId": "kylie",
+        "text": "A +0 episode with nobody left in the game and nothing on the table is the quietest night at Tribal there is."
       }
     ],
-    "generatedAt": "2026-12-18T17:58:03.174Z",
+    "generatedAt": "2026-12-27T18:18:34.762Z",
     "model": "claude-opus-5",
-    "sourceHash": "fec327133d22"
+    "sourceHash": "72be386def7e"
   }
 }
