@@ -1,10 +1,10 @@
 {
-  "headline": "Tami Builds a Dynasty on a Leftover Pick",
-  "howItWent": "Family, this is the story of a draft season that turned on the very last name left in the pile. It started with Kylie drawing First Blood — Aaliyah, taken third overall, snuffed first out, zero points, the kind of opening night that follows you for thirty-nine days. Taylor never recovered either; Kristin at number two gave her twelve, Ana gave her one, and the Snuffed Torch Hustlers finished on 31. For a long stretch this was a race. Tim's Farmers, Actors, Jurors stacked merge bonuses and jury checks and climbed to 68. Austin rode Carter and Eric to 47. But Tami had the hand nobody saw coming: Sharonda, the leftover pick at number 21, who finished the regular season as the number one castaway in this draft with 36 points — immunity, reward, and a seat at the end. Tami's episode 13 was a paradox: she lost Mike and lost Jelly, watched two of her own torches hit the sand, and still banked plus-21. That's what happens when you hold five, count four, and drop Rob's quit like it never happened. Final tally: 78 points, five badges, and the family prize. Tami, the Tovuto Torch Collectors, are your champions.",
-  "mvpLine": "Sharonda Cox was the engine of this entire season — 36 points, immunity when it mattered, the endgame threat Thien An named on her way out and nobody dared move on.",
-  "pickLine": "Sharonda at pick 21 — the leftover nobody wanted — finished as the number one castaway in the draft, and that single name is the whole championship.",
-  "bustLine": "Aaliyah went third overall and first out the door: zero points, rank 21, and a hole Kylie spent thirteen episodes trying to climb out of.",
-  "signoff": "Torches snuffed, crown awarded — I'll see you next season.",
+  "headline": "Tami's Leftover Gamble Wins It All: The Brain Trust Reigns",
+  "howItWent": "Family, gather round the fire one last time. This draft season started with a snuff heard round the living room — Aaliyah, taken third overall, went out first, and Kylie's board was wounded before the water boiled. Taylor never recovered from Ana going second out, and Austin's early investments in Jenna and Linnea burned off before the merge. Meanwhile, two managers were playing a different game. Tim loaded up on Tovuto — Lewis, Maggie, Thien An, Devin — collected Merge Machine and Jury Duty, and rode the longest string of jury checks in the family to 68 points. Respectable. Relentless. Not enough. Because Tami, with the very last name on the board, pick twenty-one, leftover, an afterthought — took Sharonda Cox. Thirty-six points. Rank one. The best value this family has ever drafted. Tami built the Tovuto Brain Trust around her: Jelly, Mike, Patt, and yes, Rob's quit, which stung for exactly as long as it took to remember only her best four counted. Rob got dropped. The machine kept humming. Then came 'Heavy is the Head That Wears the Crown' — Mike out fifteenth, Jelly out ninth juror, Tami losing two torches in one night and still banking twenty-one points. Final tally: 78, five badges, one champion. Tami wins the family prize.",
+  "mvpLine": "Sharonda Cox: 36 points, immunity and reward in the same breath, the endgame threat Thien An warned everybody about and nobody moved on.",
+  "pickLine": "Sharonda at #21 — the leftover scrap that finished as the number one castaway in the draft, and the single reason Tami is wearing the crown.",
+  "bustLine": "Aaliyah at #3 finished rank 21 with zero points, first voted out — the earliest, cruelest, most expensive snuff of Kylie's season.",
+  "signoff": "The tribe has spoken. See you next season, family.",
   "champion": [
     "tami"
   ],
@@ -21,7 +21,7 @@
     "pick": 3,
     "rank": 21
   },
-  "generatedAt": "2026-12-27T18:18:51.474Z",
+  "generatedAt": "2026-12-28T23:07:47.570Z",
   "model": "claude-opus-5",
-  "sourceHash": "459cb2dd6bca"
+  "sourceHash": "5428420cc72a"
 }
